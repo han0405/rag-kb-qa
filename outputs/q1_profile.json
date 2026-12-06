@@ -1,0 +1,132 @@
+{
+ "rows": 111,
+ "articles": 101,
+ "versions_per_article": {
+  "1": 92,
+  "2": 8,
+  "3": 1
+ },
+ "status_by_source": {
+  "active": {
+   "community": 10,
+   "official": 92
+  },
+  "draft": {
+   "community": 0,
+   "official": 1
+  },
+  "retired": {
+   "community": 0,
+   "official": 8
+  }
+ },
+ "words": {
+  "count": 111.0,
+  "mean": 61.6,
+  "std": 43.1,
+  "min": 13.0,
+  "25%": 31.0,
+  "50%": 40.0,
+  "75%": 123.0,
+  "max": 143.0
+ },
+ "words_by_category": {
+  "account": 32.0,
+  "other": 30.0,
+  "product": 34.0,
+  "refund": 129.0,
+  "shipping": 53.0
+ },
+ "exact_duplicate_bodies": [],
+ "near_duplicates_cross_article": 7,
+ "near_examples": [
+  [
+   [
+    "A-1003",
+    1
+   ],
+   [
+    "A-1023",
+    2
+   ],
+   0.819
+  ],
+  [
+   [
+    "A-1010",
+    1
+   ],
+   [
+    "A-1020",
+    1
+   ],
+   0.835
+  ],
+  [
+   [
+    "A-1011",
+    1
+   ],
+   [
+    "A-1021",
+    1
+   ],
+   0.832
+  ],
+  [
+   [
+    "A-1012",
+    1
+   ],
+   [
+    "A-1022",
+    1
+   ],
+   0.84
+  ],
+  [
+   [
+    "A-1013",
+    1
+   ],
+   [
+    "A-1023",
+    1
+   ],
+   0.831
+  ],
+  [
+   [
+    "A-1014",
+    1
+   ],
+   [
+    "A-1024",
+    1
+   ],
+   0.84
+  ],
+  [
+   [
+    "A-1015",
+    1
+   ],
+   [
+    "A-1025",
+    1
+   ],
+   0.843
+  ]
+ ],
+ "near_duplicates_within_article": 7,
+ "ticket_categories": {
+  "refund": 712,
+  "product": 610,
+  "shipping": 585,
+  "other": 254,
+  "account": 239
+ },
+ "tickets": 2400,
+ "html_bodies": 11,
+ "footer_bodies": 100
+}

@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+q3/data/raw/
+spark-warehouse/
+.ipynb_checkpoints/

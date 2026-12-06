@@ -1,0 +1,15 @@
+{
+ "stride_tokens": 350,
+ "chunks_per_article": 4,
+ "chunks_per_ticket": 1,
+ "article_chunks": 200000,
+ "ticket_chunks": 2000000,
+ "total_chunks": 2200000,
+ "vector_bytes": 6758400000,
+ "vector_GB": 6.7584,
+ "changed_articles_per_day": 1500,
+ "reembed_without_hash_chunks": 2200000,
+ "reembed_without_hash_tokens": 880000000,
+ "reembed_with_hash_chunks_upper": 6000,
+ "reembed_with_hash_tokens_upper": 2400000
+}

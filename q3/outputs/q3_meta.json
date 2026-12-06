@@ -1,0 +1,19 @@
+{
+ "docs": 29899,
+ "docs_by_kind": {
+  "station_month": 27042,
+  "station_name": 2493,
+  "day": 364
+ },
+ "quarantined_station_months": 428,
+ "quarantine_rules": {
+  "outside_file_window": 428
+ },
+ "build_seconds_all_four": 127.7,
+ "golden": 31,
+ "golden_by_type": {
+  "answerable": 18,
+  "unanswerable": 9,
+  "stale_trap": 4
+ }
+}

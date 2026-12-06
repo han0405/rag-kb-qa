@@ -1,0 +1,13 @@
+event_id,ts,op,article,version,effective,status,rechunked,reembedded,full_rebuild_chunks,note,ms
+EV-0001,2026-10-03T14:05:00Z,upsert,A-1001,2.0,2026-10-15,applied_scheduled,7,1,2762,stored; current from 2026-10-15,678.2161579999979
+EV-0002,2026-10-05T09:30:00Z,upsert,A-3010,2.0,2026-10-12,applied_scheduled,2,1,2764,stored; current from 2026-10-12,708.9602589999942
+EV-0003,2026-10-06T11:00:00Z,delete,C-9003,,,applied_delete,0,0,2764,tombstone; versions kept for audit,738.309134000005
+EV-0001,2026-10-03T14:05:00Z,upsert,A-1001,2.0,2026-10-15,skipped_duplicate,0,0,2764,event_id already processed; late: ts < 2026-10-06T11:00:00Z,0.005733999998369654
+EV-0004,2026-10-10T16:20:00Z,upsert,A-2131,1.0,2026-10-10,applied_upsert,3,3,2767,,679.8837340000006
+EV-0005,2026-10-12T08:45:00Z,upsert,A-2071,2.0,2026-10-12,applied_upsert,2,1,2769,,668.8160050000107
+EV-0007,2026-10-15T10:00:00Z,upsert,A-5014,1.0,2026-11-01,applied_scheduled,1,1,2770,stored; current from 2026-11-01,661.1383519999947
+EV-0006,2026-10-14T13:10:00Z,upsert,A-2103,2.0,2026-10-14,applied_upsert,3,2,2773,late: ts < 2026-10-15T10:00:00Z,671.9541530000015
+EV-0008,2026-10-17T12:00:00Z,upsert,A-5015,1.0,2026-10-17,quarantined,0,0,2773,empty_body,0.09436199999868222
+EV-0009,2026-10-20T15:30:00Z,upsert,A-1010,2.0,2026-12-01,applied_scheduled,7,1,2780,stored; current from 2026-12-01,668.0993030000053
+EV-0010,2026-10-22T09:00:00Z,delete,C-9007,,,applied_delete,0,0,2780,tombstone; versions kept for audit,676.5334299999921
+EV-0011,2026-10-24T17:45:00Z,upsert,A-5003,2.0,2026-10-24,applied_upsert,2,1,2782,,678.9492810000013

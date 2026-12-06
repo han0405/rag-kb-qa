@@ -1,0 +1,71 @@
+{
+ "months": {
+  "2025-09": {
+   "rows": 618,
+   "content_hash": "ed8d7e19c5c8ee8d"
+  },
+  "2025-10": {
+   "rows": 4728471,
+   "content_hash": "accba8ec09051f9a"
+  },
+  "2025-11": {
+   "rows": 3413540,
+   "content_hash": "fd55bf4ac386475c"
+  },
+  "2025-12": {
+   "rows": 2090075,
+   "content_hash": "99c961087b6393c8"
+  },
+  "2026-01": {
+   "rows": 1814270,
+   "content_hash": "a26eed8a05f383b2"
+  },
+  "2026-02": {
+   "rows": 1218025,
+   "content_hash": "9ce55f4dd4807f65"
+  },
+  "2026-03": {
+   "rows": 2943012,
+   "content_hash": "dd161e95dfdeb63e"
+  },
+  "2026-04": {
+   "rows": 3857666,
+   "content_hash": "1e24c9e3d8974aac"
+  },
+  "2026-05": {
+   "rows": 4691642,
+   "content_hash": "c06e3b87b1bf2f69"
+  },
+  "2026-06": {
+   "rows": 5380314,
+   "content_hash": "dbc7d696fa9fa68b"
+  },
+  "2026-07": {
+   "rows": 4989567,
+   "content_hash": "9aadce56c4d78509"
+  },
+  "2026-08": {
+   "rows": 5241197,
+   "content_hash": "b2fa55ac0ae6f2b7"
+  },
+  "2026-09": {
+   "rows": 4978351,
+   "content_hash": "baaac6cad9aa26d0"
+  }
+ },
+ "seconds": 147.3,
+ "files": [
+  "202510.parquet",
+  "202511.parquet",
+  "202512.parquet",
+  "202601.parquet",
+  "202602.parquet",
+  "202603.parquet",
+  "202604.parquet",
+  "202605.parquet",
+  "202606.parquet",
+  "202607.parquet",
+  "202608.parquet",
+  "202609.parquet"
+ ]
+}

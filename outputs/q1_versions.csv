@@ -1,0 +1,10 @@
+article_id,versions,n_active,n_in_force_claims,current_on_as_of
+A-1000,v1 retired 2024-03-01; v2 active 2025-08-01; v3 active 2026-04-01,2,3,A-1000@v3
+A-1002,v1 active 2024-06-01; v2 draft 2027-01-01,1,1,A-1002@v1
+A-1012,v1 retired 2024-05-01; v2 active 2026-06-01,1,2,A-1012@v2
+A-1023,v1 retired 2024-04-01; v2 active 2026-05-01,1,2,A-1023@v2
+A-1031,v1 retired 2024-01-15; v2 active 2025-11-01,1,2,A-1031@v2
+A-3000,v1 retired 2024-01-10; v2 active 2026-01-15,1,2,A-3000@v2
+A-4001,v1 retired 2024-01-01; v2 active 2026-03-10,1,2,A-4001@v2
+A-4100,v1 retired 2024-01-01; v2 active 2026-03-01,1,2,A-4100@v2
+A-5002,v1 retired 2023-05-01; v2 active 2025-06-01,1,2,A-5002@v2

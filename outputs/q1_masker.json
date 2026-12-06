@@ -1,0 +1,44 @@
+{
+ "masker": {
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1": 1.0,
+  "tp": 416,
+  "fp": 0,
+  "fn": 0
+ },
+ "email_only": {
+  "precision": 1.0,
+  "recall": 0.22115384615384615,
+  "f1": 0.3622047244094488,
+  "tp": 92,
+  "fp": 0,
+  "fn": 324
+ },
+ "missed_on_sample": [],
+ "ticket_fields": 4800,
+ "ticket_fields_with_leak": 0,
+ "ticket_leak_examples": [],
+ "probes": [
+  {
+   "text": "kwame will pick it up tomorrow, he is my brother",
+   "spans": [],
+   "masked": "kwame will pick it up tomorrow, he is my brother",
+   "leak_detector": []
+  },
+  {
+   "text": "Reach me on 646 555 0142 after six.",
+   "spans": [],
+   "masked": "Reach me on 646 555 0142 after six.",
+   "leak_detector": []
+  },
+  {
+   "text": "Ship it to Mr. Lindqvist at the side door.",
+   "spans": [],
+   "masked": "Ship it to Mr. Lindqvist at the side door.",
+   "leak_detector": [
+    "NAME"
+   ]
+  }
+ ]
+}

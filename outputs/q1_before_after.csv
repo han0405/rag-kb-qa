@@ -1,0 +1,13 @@
+qid,note,as_of,state,top3,gold,gold_at_1
+D019,EV-0002,2026-10-29,before,"A-3010@v1, A-1003@v1, A-1004@v2",A-3010@v2,False
+D019,EV-0002,2026-10-29,after,"A-3010@v2, A-1003@v1, A-1004@v2",A-3010@v2,True
+D020,EV-0001,2026-10-29,before,"A-1001@v1, A-1003@v1, A-1004@v2",A-1001@v2,False
+D020,EV-0001,2026-10-29,after,"A-1001@v2, A-1003@v1, A-1004@v2",A-1001@v2,True
+D021,EV-0009 scheduled; not effective yet,2026-10-29,before,"A-1010@v1, A-2022@v1, A-2012@v1",A-1010@v1,True
+D021,EV-0009 scheduled; not effective yet,2026-10-29,after,"A-1010@v1, A-2012@v1, A-2022@v1",A-1010@v1,True
+D022,EV-0009 effective,2026-12-05,before,"A-1010@v1, A-1013@v1, A-1011@v1",A-1010@v2,False
+D022,EV-0009 effective,2026-12-05,after,"A-1010@v2, A-1013@v1, A-1011@v1",A-1010@v2,True
+D043,EV-0006 made it official; tickets also support it,2026-10-29,before,"A-2102@v1, A-2101@v1, T-101800","A-2103@v2, T-100791, T-102013, T-100866",False
+D043,EV-0006 made it official; tickets also support it,2026-10-29,after,"A-2103@v2, A-2102@v1, A-2101@v1","A-2103@v2, T-100791, T-102013, T-100866",True
+D044,EV-0004,2026-10-29,before,"A-1012@v2, A-1002@v1, A-1022@v1",A-2131@v1,False
+D044,EV-0004,2026-10-29,after,"A-2131@v1, A-1012@v2, A-1002@v1",A-2131@v1,True

@@ -1,0 +1,6 @@
+type,recall@1,recall@3,recall@5,rr@5,n
+answerable,0.867,0.933,1.0,0.909,30
+conflict,0.75,1.0,1.0,0.833,4
+injection,1.0,1.0,1.0,1.0,2
+multi_hop,0.75,1.0,1.0,0.875,4
+stale_trap,0.5,1.0,1.0,0.75,14

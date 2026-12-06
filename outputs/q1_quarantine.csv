@@ -1,0 +1,63 @@
+article_id,version,title,category,body,effective_date,status,source,violation
+,1,Untitled,other,"## Draft
+TBD",2025-04-01,draft,official,missing_article_id
+A-1001,1,Returns and refunds: Apparel (US),refund,"## Overview
+This article explains returns for clothing (jackets, base layers, pants and accessories) bought from Northbeam Outfitters and delivered to the United States.
+
+## Return window
+You can return eligible apparel within 30 days of delivery for a full refund to the original payment method.
+
+## Condition
+Items must be unwashed and unworn, with tags attached.
+
+## Restocking fee
+There is no restocking fee for this product line.
+
+## Return shipping
+Return shipping is free: print the prepaid label from your order page.
+
+## Refund timing
+Refunds are issued within 5 business days after the warehouse receives your return.
+
+## How to start a return
+Sign in, open Order History, choose the order and select Start a return. Have your order number ready.
+
+---
+Northbeam Outfitters Help Center. Last reviewed by the Customer Care team.",2024-03-01,active,official,duplicate_exact
+A-1004,1,Returns and refunds: Electronics (US),refund,"<h2>Overview
+This article explains returns for electronics (GPS watches, headlamps and power banks) bought from Northbeam Outfitters and delivered to the United States.</h2>
+<h2>Return window
+You can return eligible electronics within 15 days of delivery for a full refund to the original payment method.</h2>
+<h2>Condition
+Items must be complete with all accessories, cables and packaging.</h2>
+<h2>Restocking fee
+Opened electronics are subject to a 15% restocking fee. Unopened items have no fee.</h2>
+<h2>Return shipping
+Return shipping is free: print the prepaid label from your order page.</h2>
+<h2>Refund timing
+Refunds are normally issued within 5 business days after the warehouse receives your return.</h2>
+<h2>How to start a return
+Sign in, open Order History, choose the order and select Start a return. Have your order number ready.</h2>
+<p>---<br>Northbeam Outfitters Help Center.&nbsp; Last reviewed by the Customer Care team.</p>",2024-02-01,retired,official,duplicate_key_conflict
+A-1004,1,Returns and refunds: Electronics (US),refund,"<h2>Overview
+This article explains returns for electronics (GPS watches, headlamps and power banks) bought from Northbeam Outfitters and delivered to the United States.</h2>
+<h2>Return window
+You can return eligible electronics within 15 days of delivery for a full refund to the original payment method.</h2>
+<h2>Condition
+Items must be complete with all accessories, cables and packaging.</h2>
+<h2>Restocking fee
+Opened electronics are subject to a 15% restocking fee. Unopened items have no fee.</h2>
+<h2>Return shipping
+Return shipping is free: print the prepaid label from your order page.</h2>
+<h2>Refund timing
+Refunds are issued within 5 business days after the warehouse receives your return.</h2>
+<h2>How to start a return
+Sign in, open Order History, choose the order and select Start a return. Have your order number ready.</h2>
+<p>---<br>Northbeam Outfitters Help Center.&nbsp; Last reviewed by the Customer Care team.</p>",2024-02-01,retired,official,duplicate_key_conflict
+A-5010,1,Gift wrapping,other,,2025-11-01,active,official,empty_body
+A-5011,1,Corporate orders,other,"## Bulk orders
+Contact sales for orders of 50+ units.",2026-02-30,active,official,invalid_date
+A-5012,1,Bike fitting,other,"## Fitting
+Bike fitting is available at select stores.",2025-04-01,actve,official,invalid_status
+A-5013,1,Rental program,promo,"## Rentals
+Pilot rental program details to come.",2025-04-01,draft,official,invalid_category

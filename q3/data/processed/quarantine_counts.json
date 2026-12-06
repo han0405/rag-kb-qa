@@ -1,0 +1,8 @@
+{
+ "ends_before_start": 482,
+ "over_24h": 10256,
+ "valid": 45346748,
+ "missing_start_station": 26115,
+ "duplicate_ride_id": 495,
+ "under_60s": 9
+}

@@ -1,0 +1,14 @@
+qid,type,question,rank,top_docs,gold
+D007,answerable,"After the warehouse gets my return in France, how long until I see the refund?",5,"['A-1034@v1', 'A-1030@v1', 'A-1033@v1', 'A-1031@v1', 'A-1031@v2']",['A-1031@v2']
+D010,stale_trap,How long is the return window for hiking boots in the US?,2,"['A-1000@v2', 'A-1000@v3', 'A-1000@v1', 'A-1020@v1', 'A-1010@v1']",['A-1000@v3']
+D013,stale_trap,What's the return window for a fleece in Germany?,2,"['A-1031@v1', 'A-1031@v2', 'A-1034@v1', 'A-1030@v1', 'A-1033@v1']",['A-1031@v2']
+D016,stale_trap,How long is a password reset link valid?,2,"['A-4001@v1', 'A-4001@v2', 'T-102335', 'T-102061', 'T-101834']",['A-4001@v2']
+D019,stale_trap,How much is expedited shipping in the US now?,2,"['A-3010@v1', 'A-3010@v2', 'A-3210@v1', 'A-3900@v1', 'A-1000@v2']",['A-3010@v2']
+D020,stale_trap,I bought a jacket in the US. How many days do I have to return it?,2,"['A-1001@v1', 'A-1001@v2', 'A-1003@v1', 'A-1000@v2', 'A-1004@v2']",['A-1001@v2']
+D021,stale_trap,How long do I have to return hiking boots in Canada?,2,"['A-1010@v2', 'A-1010@v1', 'A-1020@v1', 'A-1000@v2', 'A-1000@v1']",['A-1010@v1']
+D023,stale_trap,What is the return window for tents in the US?,2,"['A-1002@v2', 'A-1002@v1', 'A-1022@v1', 'A-1012@v2', 'A-1012@v1']",['A-1002@v1']
+D037,answerable,How should I wash my Summit Down Jacket?,2,"['A-2032@v1', 'A-2031@v1', 'A-2033@v1', 'T-101262', 'T-100744']",['A-2031@v1']
+D039,answerable,How long is the warranty on the Basecamp 2 Tent?,4,"['A-2052@v1', 'A-2051@v1', 'A-2131@v1', 'A-2053@v1', 'A-1012@v1']",['A-2053@v1']
+D040,answerable,My Ember Stove won't light. What should I do?,3,"['A-2122@v1', 'A-2121@v1', 'A-2123@v1', 'A-1015@v1', 'A-1005@v1']",['A-2123@v1']
+D045,multi_hop,I bought the TrailRunner GTX and live in Canada. How long do I have to return it?,2,"['A-2011@v1', 'A-2012@v1', 'A-2013@v1', 'A-1013@v1', 'A-1014@v1']","['A-2012@v1', 'A-1010@v1']"
+D050,conflict,How long is the warranty on the Orbit GPS Watch?,3,"['A-2092@v1', 'A-2091@v1', 'A-2093@v1', 'A-2900@v1', 'A-1014@v1']","['A-2093@v1', 'A-2900@v1']"

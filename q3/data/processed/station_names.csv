@@ -1,0 +1,2494 @@
+station_id,name,first_month,last_month,months
+1234.56,Morgan HCT Charging,2025-10,2026-09,12
+1964.01,101 St & Fort Hamilton Pkwy,2025-11,2026-09,11
+2009.04,Shore Rd & 4 Ave,2025-11,2026-09,11
+2042.01,4 Ave & 99 St,2025-11,2026-09,11
+2086.07,99 St & 3 Ave,2025-11,2026-09,11
+2118.13,Fort Hamilton Pkwy & 95 St,2025-11,2026-09,11
+2127.03,Shore Rd & 97 St,2025-11,2026-09,11
+2158.08,4 Ave & 94 St,2025-11,2026-09,11
+2190.08,Fort Hamilton Pkwy & 92 St,2025-11,2026-09,11
+2200.07,96 St & Marine Ave,2025-11,2026-09,11
+2231.10,3 Ave & 92 St,2025-11,2026-09,11
+2240.06,Shore Rd & Oliver St,2025-11,2026-09,11
+2261.04,5 Ave & 88 St,2025-10,2026-09,12
+2303.05,4 Ave & 87 St,2025-11,2026-09,11
+2312.02,Colonial Rd & 89 St,2025-10,2026-09,12
+2335.08,Fort Hamilton Pkwy & 85 St,2025-11,2026-09,11
+2345.04,Ridge Blvd & 89 St,2025-11,2026-09,11
+2345.05,89 St & 3 Ave,2025-11,2026-09,11
+2354.03,Shore Rd & Narrows Ave,2026-03,2026-09,7
+2377.01,4 Ave & 85 St,2025-11,2026-09,11
+2387.07,86 St & Ridge Blvd,2025-10,2026-09,12
+2419.03,84 St & 3 Ave,2025-10,2026-09,12
+2453.05,4 Ave & 81 St,2025-10,2026-09,12
+2463.04,Ridge Blvd & 82 St,2025-10,2026-09,12
+2472.02,Shore Rd & 86 St,2025-11,2026-09,11
+2488.09,6 Ave & 78 St,2025-10,2026-09,12
+2497.07,3 Ave & 81 St,2025-10,2026-09,12
+2506.10,83 St & Narrows Ave,2025-10,2026-09,12
+2506.11,Colonial Rd & 83 St,2025-10,2026-09,12
+2533.04,79 St & 5 Ave,2025-10,2026-09,12
+2569.07,6 Ave & 74 St,2025-11,2026-09,11
+2578.16,3 Ave & 77 St,2025-10,2026-09,12
+2578.17,4 Ave & 76 St,2025-11,2026-09,11
+2615.05,Bay Ridge Pkwy & 5 Ave,2025-10,2026-09,12
+2625.01,78 St & Ridge Blvd,2025-10,2026-09,12
+2635.08,Shore Rd & 80 St,2025-10,2026-09,12
+2660.09,4 Ave & 72 St,2025-10,2026-09,12
+2671.05,77 St & Colonial Rd,2025-11,2026-09,11
+2698.07,68 St & 5 Ave,2025-10,2026-09,12
+2708.07,73 St & Ridge Blvd,2025-10,2026-09,12
+2717.06,Shore Rd & 74 St,2025-10,2026-09,12
+2733.03,67 St & Erik Pl,2025-10,2026-09,12
+2743.04,68 St & 4 Ave,2025-10,2026-09,12
+2754.05,Colonial Rd & 71 St,2025-11,2026-09,11
+2782.02,5 Ave & 67 St,2025-10,2026-09,12
+2793.07,Ovington Ave & 3 Ave,2025-09,2026-09,13
+2803.04,Narrows Ave & MacKay Pl,2026-01,2026-09,9
+2818.01,Ditmas Ave & McDonald Ave,2025-11,2026-09,11
+2821.05,7 Ave & 62 St,2025-10,2026-09,12
+2832.03,4 Ave & Shore Road Dr,2025-10,2026-09,12
+2843.01,Colonial Rd & 68 St,2025-10,2026-09,12
+2843.13,70 St & Ridge Blvd,2025-10,2026-09,12
+2861.02,57 St & 7 Ave,2025-10,2026-09,12
+2868.03,15 Ave & 37 St,2025-11,2026-09,11
+2872.02,63 St & 5 Ave,2025-10,2026-09,12
+2883.03,3 Ave & Wakeman Pl,2025-10,2026-09,12
+2898.01,Cortelyou Rd & Stratford Rd,2025-10,2026-09,12
+2908.02,E 3 St & Cortelyou Rd,2025-10,2026-09,12
+2912.08,6 Ave & 60 St,2025-10,2026-09,12
+2923.01,62 St & 4 Ave,2025-10,2026-09,12
+2932.03,Wakeman Pl & Ridge Blvd,2025-10,2026-09,12
+2942.07,Shore Pkwy Greenway & Bay Ridge Ave,2025-10,2026-09,12
+2947.05,Cortelyou Rd & E 8 St,2025-10,2026-09,12
+2951.05,55 St & 7 Ave,2025-10,2026-09,12
+2957.08,Ave C & McDonald Ave,2025-11,2026-09,11
+2961.05,59 St & 5 Ave,2025-10,2026-09,12
+2971.02,64 St & 3 Ave,2025-10,2026-09,12
+2981.03,Colonial Rd & Wakeman Pl,2025-10,2026-09,12
+2984.04,Cortelyou Rd & Argyle Rd,2025-09,2026-09,13
+2996.05,Ocean Pkwy & Ave C,2025-10,2026-09,12
+3000.08,6 Ave & 55 St,2025-10,2026-09,12
+3007.05,Church Ave & Story St,2025-10,2026-09,12
+3011.03,59 St & 4 Ave,2025-09,2026-09,13
+3019.02,65 St & 2 Ave,2025-10,2026-09,12
+3019.03,Keegan Rd & 2 Ave,2025-10,2026-09,12
+3022.01,Cortelyou Rd & E 19 St,2025-10,2026-09,12
+3022.05,E 19 St & Cortelyou Rd,2026-09,2026-09,1
+3034.02,Matthews Ct & Coney Island Ave,2025-10,2026-08,11
+3038.08,50 St & 7 Ave,2025-10,2026-09,12
+3046.03,E 3 St & Church Ave,2025-10,2026-09,12
+3050.03,55 St & 5 Ave,2025-10,2026-09,12
+3056.05,12 Ave & 36 St,2025-10,2026-09,12
+3056.07,37 St & 13 Ave,2025-10,2026-09,12
+3070.04,E 16 St & Cortelyou Rd,2025-10,2026-09,12
+3080.01,E 8 St & Beverley Rd,2025-10,2026-09,12
+3084.05,52 St & 6 Ave,2025-10,2026-09,12
+3087.01,Cortelyou Rd & E 34 St,2025-10,2026-09,12
+3090.06,Church Ave & McDonald Ave,2025-10,2026-09,12
+3093.07,57 St & 4 Ave,2025-10,2026-09,12
+3099.01,37 St & Fort Hamilton Pkwy,2025-10,2026-09,12
+3113.06,Rugby Rd & Beverley Rd,2025-10,2026-09,12
+3113.10,Stratford Rd & Beverley Rd,2025-10,2026-09,12
+3117.05,46 St & 7 Ave,2025-10,2026-09,12
+3121.01,Cortelyou Rd & Albany Ave,2025-10,2026-09,12
+3125.09,Ocean Pkwy & Church Ave,2025-10,2026-09,12
+3129.08,53 St & 5 Ave,2025-10,2026-09,12
+3132.09,Beverley Rd & Nostrand Ave,2025-10,2026-09,12
+3135.04,Chester Ave & 12 Ave,2025-10,2026-09,12
+3138.03,56 St & 2 Ave,2025-10,2026-09,12
+3140.09,Bedford Ave & Beverley Rd,2025-10,2026-09,12
+3148.08,E 17 St & Beverley Rd,2025-10,2026-09,12
+3148.09,E 19 St & Beverley Rd,2025-10,2026-09,12
+3155.01,Schenectady Ave & Cortelyou Rd,2025-10,2026-09,12
+3157.08,Turner Pl & Coney Island Ave,2025-10,2026-09,12
+3161.02,46 St & 6 Ave,2025-10,2026-09,12
+3164.04,Brooklyn Ave & Beverley Rd,2025-09,2026-09,13
+3166.03,Albemarle Rd & McDonald Ave,2025-10,2026-09,12
+3169.07,53 St & 4 Ave,2025-09,2026-09,13
+3172.01,Tilden Ave & Nostrand Ave,2025-10,2026-09,10
+3178.02,57 St & 1 Ave,2025-10,2026-09,12
+3180.02,Beverley Rd & Flatbush Ave,2025-10,2026-09,12
+3180.09,Albemarle Rd & E 21 St,2025-10,2026-09,12
+3184.07,New Utrecht Ave & 9 Ave,2025-11,2026-09,11
+3184.07_OLD,New Utrecht Ave & 9 Ave,2026-06,2026-06,1
+3187.01,Beverley Rd & E 49 St,2025-10,2026-09,12
+3188.04,Rugby Rd & Albemarle Rd,2025-10,2026-09,12
+3192.05,7 Ave & 41 St,2025-10,2026-09,12
+3199.01,Caton Ave & E 7 St,2025-10,2026-07,10
+3202.06,48 St & 5 Ave,2025-10,2026-09,12
+3205.06,Brooklyn Ave & Tilden Ave,2025-10,2026-09,12
+3208.07,Dahill Rd & 12 Ave,2025-10,2026-09,12
+3211.06,53 St & 2 Ave,2025-10,2026-09,12
+3214.04,Tilden Ave & Lott St,2025-10,2026-09,12
+3220.01,58 St & Pier 4,2025-10,2026-09,12
+3223.07,Ocean Ave & Tennis Ct,2025-10,2026-09,12
+3229.07,E 48 St & Tilden Ave,2025-10,2026-09,12
+3230.01,Caton Ave & E 10 St,2025-10,2026-09,12
+3233.02,5 Ave & 44 St,2025-10,2026-09,12
+3240.15,Fort Hamilton Pkwy & E 5 St,2025-10,2026-09,12
+3243.02,47 St & 3 Ave,2025-10,2026-09,12
+3246.06,New York Ave & Snyder Ave,2025-10,2026-09,12
+3253.01,52 St & 1 Ave,2025-10,2026-09,12
+3256.04,Bedford Ave & Albemarle Rd,2025-10,2026-09,12
+3263.01,E 18 St & Church Ave,2025-10,2026-09,12
+3266.01,7 Ave & 40 St,2025-10,2026-09,12
+3272.01,E 8 St & Caton Ave,2025-10,2026-09,12
+3275.03,45 St & 4 Ave,2025-10,2026-09,12
+3278.07,Brooklyn Ave & Snyder Ave,2025-10,2026-09,12
+3280.04,Fort Hamilton Pkwy & E 2 St,2025-10,2026-09,12
+3283.05,48 St & 2 Ave,2025-10,2026-09,12
+3286.07,Rogers Ave & Snyder Ave,2025-10,2026-09,12
+3294.03,E 21 St & Church Ave,2025-10,2026-09,12
+3300.04,E 49 St & Church Ave,2025-10,2026-09,12
+3300.06,Snyder Ave & Schenectady Ave,2025-10,2026-09,12
+3303.03,Caton Ave & Argyle Rd,2025-10,2026-09,12
+3306.03,5 Ave & 41 St,2025-10,2026-09,12
+3309.04,Church Ave & E 42 St,2025-10,2026-09,12
+3312.07,Prospect Ave & Greenwood Ave,2025-10,2026-09,12
+3315.05,44 St & 3 Ave,2025-10,2026-09,12
+3318.05,E 34 St & Church Ave,2025-10,2026-09,12
+3327.01,Lott St & Erasmus St,2025-10,2026-09,12
+3335.09,Caton Ave & St. Pauls Pl,2025-09,2026-09,13
+3341.06,Church Ave & E 45 St,2025-10,2026-09,12
+3344.02,Park Circle & East Dr,2025-10,2026-09,12
+3347.03,41 St & 4 Ave,2025-10,2026-09,11
+3350.04,E 38 St & Church Ave,2025-10,2026-09,12
+3353.04,Greenwood Ave & E 4 St,2025-10,2026-09,12
+3356.05,44 St & 2 Ave,2025-10,2026-09,12
+3359.01,Church Ave & Nostrand Ave,2025-10,2026-09,12
+3359.03,Linden Blvd & Nostrand Ave,2025-10,2026-09,12
+3368.04,Caton Ave & Bedford Ave,2025-10,2026-09,12
+3373.01,E 51 St & Linden Blvd,2025-10,2026-09,12
+3376.02,Parade Pl & Crooke Ave,2025-09,2026-09,13
+3376.04,Parkside Ave & Parade Pl,2025-10,2026-09,12
+3379.03,5 Ave & 37 St,2025-10,2026-09,12
+3382.04,Troy Ave & Linden Blvd,2025-10,2026-09,12
+3385.06,Prospect Park SW & Greenwood Ave,2025-10,2026-09,12
+3388.02,41 St & 3 Ave,2025-10,2026-09,12
+3388.03,40 St & 3 Ave,2025-10,2026-09,12
+3391.10,E 34 St & Linden Blvd,2025-09,2026-09,13
+3394.03,McDonald Ave & Vanderbilt St,2025-10,2026-09,12
+3398.02,Linden Blvd & Church Ave,2026-08,2026-09,2
+3400.04,Rogers Ave & Lenox Rd,2025-10,2026-09,12
+3408.05,Ocean Ave & Crooke Ave,2025-09,2026-09,13
+3420.01,36 St & 4 Ave,2025-09,2026-09,13
+3423.10,Clarkson Ave & E 40 St,2025-10,2026-09,12
+3426.02,Prospect Ave & Vanderbilt St,2025-09,2026-09,13
+3428.02,42 St & 1 Ave,2025-10,2026-09,12
+3429.01,Linden Blvd & Rockaway Pkwy,2026-08,2026-09,2
+3429.05,Hegeman Ave & Amboy St,2026-08,2026-09,2
+3431.02,New York Ave & Lenox Rd,2025-10,2026-09,12
+3437.03,Linden Blvd & E 91 St,2026-08,2026-09,2
+3439.03,Bedford Ave & Clarkson Ave,2025-09,2026-07,11
+3439.04,Bedford Ave & Lenox Rd,2026-08,2026-09,2
+3445.05,E 54 St & Linden Blvd,2026-07,2026-09,3
+3448.02,Parkside Ave & Ocean Ave,2025-09,2026-09,13
+3451.01,34 St & 5 Ave,2025-10,2026-09,12
+3454.01,Clarkson Ave & Troy Ave,2025-10,2026-09,12
+3457.03,Prospect Park SW & Vanderbilt St,2025-10,2026-09,12
+3460.01,2 Ave & 36 St,2025-10,2026-08,11
+3460.02,36 St & 3 Ave,2025-10,2026-09,12
+3461.04,Osborn St & Linden BLvd,2026-08,2026-08,1
+3461.04,Osborn St & Linden Blvd,2026-09,2026-09,1
+3463.01,Clarkson Ave & E 37 St,2025-10,2026-09,12
+3470.04,Rockaway Pkwy & Church Ave,2026-08,2026-09,2
+3472.03,Clarkson Ave & Nostrand Ave,2025-10,2026-09,12
+3478.04,Lenox Rd & Remsen Ave,2026-08,2026-09,2
+3480.04,Parkside Ave & Flatbush Ave,2025-10,2026-09,12
+3486.02,Clarkson Ave & Utica Ave,2025-10,2026-09,12
+3492.04,34 St & 4 Ave,2026-08,2026-09,2
+3493.02,Hegeman Ave & Powell St,2026-08,2026-09,2
+3495.08,Lenox Rd & E 43 St,2025-10,2026-09,12
+3498.09,Prospect Park SW & 16 St,2025-10,2026-09,12
+3501.01,39 St & 2 Ave,2025-10,2026-09,12
+3504.02,New York Ave & Hawthorne St,2026-01,2026-09,9
+3507.04,Prospect Park W & 20 St,2025-10,2026-09,11
+3510.06,Willmohr St & Rockaway Pkwy,2026-09,2026-09,1
+3512.03,Winthrop St & Rogers Ave,2025-10,2026-09,12
+3515.01,7 Ave & 22 St,2025-10,2026-09,12
+3518.04,Clarkson Ave & E 91 St,2026-07,2026-09,3
+3520.01,Flatbush Ave & Fenimore St,2025-10,2026-09,12
+3523.06,29 St & 5 Ave,2025-10,2026-09,11
+3524.04,Hinsdale St & Linden Blvd,2026-09,2026-09,1
+3526.04,Winthrop St & Schenectady Ave,2025-10,2026-09,12
+3532.02,2 Ave & 32 St,2025-10,2026-09,12
+3533.02,Mother Gaston Blvd & Lott Ave,2026-08,2026-09,2
+3535.03,Winthrop St & Albany Ave,2025-10,2026-09,12
+3538.09,11 Ave & Prospect Ave,2025-10,2026-09,12
+3542.05,Herzl St & Newport St,2026-08,2026-09,2
+3544.02,Winthrop St & Nostrand Ave,2025-10,2026-09,12
+3547.04,19 St & 8 Ave,2025-10,2026-09,12
+3550.05,Kings Hwy & E 94 St,2026-08,2026-09,2
+3552.09,Bedford Ave & Fenimore St,2025-10,2026-09,12
+3555.04,24 St & 5 Ave,2025-10,2026-09,12
+3556.05,Sheffield Ave & Linden Blvd,2026-09,2026-09,1
+3558.01,E 52 St & Winthrop St,2026-07,2026-09,3
+3564.04,30 St & 4 Ave,2025-10,2026-09,11
+3565.07,New Lots Ave & Van Sinderen Ave,2026-09,2026-09,1
+3567.05,Rutland Rd & E 45 St,2025-10,2026-09,12
+3574.04,Lott Ave & Rockaway Ave,2026-08,2026-09,2
+3576.1,Rutland Rd & Brooklyn Ave,2025-10,2026-06,9
+3579.04,Windsor Pl & Howard Pl,2025-10,2026-09,11
+3583.04,Riverdale Ave & E 98 St,2026-07,2026-09,3
+3585.06,Nostrand Ave & Rutland Rd,2025-10,2026-09,12
+3588.01,7 Ave & 20 St,2025-10,2026-09,12
+3591.05,E 93 St & Winthrop St,2026-07,2026-09,3
+3593.01,Maple St & Flatbush Ave,2025-10,2026-09,12
+3593.1,Flatbush Ave & Lincoln Rd,2025-10,2026-09,12
+3596.04,4 Ave & 26 St,2025-10,2026-09,12
+3597.04,Georgia Ave & New Lots Ave,2026-09,2026-09,1
+3606.04,Mother Gaston Blvd & Newport St,2026-08,2026-09,2
+3608.06,Maple St & Albany Ave,2025-10,2026-09,12
+3611.02,Prospect Park SW & 10 Ave,2025-09,2026-09,13
+3615.04,Riverdale Ave & Thomas S. Boyland St,2026-08,2026-09,2
+3617.02,Maple St & New York Ave,2025-10,2026-09,12
+3620.02,Windsor Pl & 8 Ave,2025-10,2026-09,12
+3623.03,Kings Hwy & E 98 St,2026-07,2026-09,3
+3625.04,Bedford Ave & Maple St,2025-10,2026-09,12
+3625.07,Rogers Ave & Lincoln Rd,2025-10,2026-09,12
+3628.11,6 Ave & 21 St,2025-10,2026-09,11
+3629.07,Hegeman Ave & Vermont St,2026-09,2026-09,1
+3631.05,E 92 St & Rutland Rd,2026-07,2026-09,3
+3633.08,Lincoln Rd & Ocean Ave,2025-10,2026-09,12
+3637.06,Hinsdale St & Newport St,2026-09,2026-09,1
+3639.04,Schenectady Ave & Maple St,2025-10,2026-09,12
+3646.04,Riverdale Ave & Osborn St,2026-08,2026-09,2
+3648.08,Kingston Ave & E New York Ave,2025-10,2026-09,12
+3651.04,West Drive & Prospect Park West,2025-10,2026-09,12
+3655.06,Livonia Ave & Saratoga Ave,2026-07,2026-09,3
+3657.06,Sterling St & Nostrand Ave,2025-09,2026-09,13
+3660.07,7 Ave & 17 St,2025-09,2026-09,13
+3661.01,Van Siclen Ave & Linden Blvd,2026-09,2026-09,1
+3663.01,Rockaway Pkwy & Winthrop St,2026-07,2026-09,3
+3665.06,Sterling St & Bedford Ave,2025-10,2026-09,12
+3668.04,21 St & 4 Ave,2025-10,2026-09,12
+3671.01,E New York Ave & Utica Ave,2025-10,2026-09,12
+3671.02,Utica Ave & E New York Ave,2026-07,2026-09,3
+3680.04,E New York Ave & Troy Ave,2025-10,2026-09,12
+3686.02,Livonia Ave & Rockaway Ave,2026-08,2026-09,2
+3688.06,Brooklyn Ave & Lefferts Ave,2025-10,2026-09,12
+3694.08,Legion St & Blake Ave,2026-08,2026-09,2
+3696.05,Rogers Ave & Sterling St,2025-10,2026-09,12
+3699.07,17 St & 5 Ave,2025-10,2026-09,12
+3700.07,Riverdale Ave & New Lots Ave,2026-09,2026-09,1
+3702.07,E 95 St & Rutland Rd,2026-07,2026-09,3
+3704.01,Washington Ave & Empire Blvd,2025-10,2026-09,12
+3704.04,Flatbush Ave & Ocean Ave,2025-09,2026-09,13
+3707.01,23 St & 3 Ave,2025-10,2026-09,12
+3708.09,Livonia Ave & Williams Ave,2026-09,2026-09,1
+3710.07,Lefferts Ave & Schenectady Ave,2025-10,2026-09,12
+3717.01,Livonia Ave & Mother Gaston Blvd,2026-08,2026-09,2
+3719.02,Lefferts Ave & Albany Ave,2025-10,2026-09,12
+3722.04,Prospect Park West & 8 St,2025-09,2026-09,13
+3726.02,Dumont Ave & Thomas S. Boyland St,2026-08,2026-09,2
+3728.04,Empire Blvd & New York Ave,2025-10,2026-09,12
+3728.05,New York Ave & Montgomery St,2025-10,2026-09,12
+3731.11,14 St & 7 Ave,2025-09,2026-09,13
+3732.02,Warwick St & Hegeman Ave,2026-09,2026-09,1
+3734.07,Howard Ave & Blake Ave,2026-08,2026-09,2
+3736.03,Bedford Ave & Montgomery St,2025-10,2026-09,12
+3739.06,4 Ave & 17 St,2025-10,2026-09,12
+3740.04,Livonia Ave & Wyona St,2026-09,2026-09,1
+3742.11,Carroll St & Rochester Ave,2025-10,2026-09,12
+3749.01,Livonia Ave & Van Sinderen Ave,2026-09,2026-09,1
+3751.05,Crown St & Troy Ave,2025-10,2026-09,12
+3759.07,Kingston Ave & Montgomery St,2025-10,2026-09,12
+3762.08,10 St & 7 Ave,2025-09,2026-09,12
+3766.02,Blake Ave & Herzl St,2026-08,2026-09,2
+3768.02,Crown St & Rogers Ave,2025-10,2026-09,12
+3771.06,14 St & 5 Ave,2025-09,2026-09,13
+3772.03,Livonia Ave & Schenck Ave,2026-09,2026-09,1
+3774.06,Rockaway Pkwy & Rutland Rd,2026-07,2026-09,3
+3776.05,Montgomery St & Franklin Ave,2025-10,2026-09,12
+3776.10,McKeever Pl & Sullivan Pl,2025-10,2026-09,12
+3779.02,3 Ave & 17 St,2025-10,2026-09,12
+3780.06,Dumont Ave & New Jersey Ave,2026-09,2026-09,1
+3782.03,Carroll St & Utica Ave,2025-10,2026-09,12
+3789.03,Powell St & Blake Ave,2026-08,2026-09,2
+3791.02,Albany Ave & Carroll St,2025-10,2026-09,12
+3798.04,Rockaway Ave & Blake Ave,2026-08,2026-09,2
+3803.05,6 Ave & 12 St,2025-10,2026-09,12
+3803.09,6 Ave & 9 St,2025-10,2026-09,12
+3804.01,New Lots Ave & Ashford St,2026-09,2026-09,1
+3806.03,Sutter Ave & Grafton St,2026-08,2026-09,2
+3811.05,16 St & 4 Ave,2025-10,2026-09,12
+3812.06,Bradford St & Dumont Ave,2026-09,2026-09,1
+3814.01,Buffalo Ave & E New York Ave,2025-10,2026-09,12
+3820.07,Blake Ave & Hinsdale St,2026-09,2026-09,1
+3822.08,Schenectady Ave & President St,2025-10,2026-09,12
+3829.05,Christopher Ave & Sutter Ave,2026-08,2026-09,2
+3831.03,Kingston Ave & Carroll St,2025-09,2026-09,13
+3834.1,6 St & 7 Ave,2026-08,2026-08,1
+3834.10,6 St & 7 Ave,2025-10,2026-09,12
+3837.04,Thomas S. Boyland St & Sutter Ave,2026-08,2026-09,2
+3839.02,President St & Nostrand Ave,2025-10,2026-09,12
+3842.08,10 St & 5 Ave,2025-10,2026-09,12
+3843.02,Dumont Ave & Barbey St,2026-09,2026-09,1
+3845.05,Eastern Pkwy & Ralph Ave,2025-10,2026-09,12
+3847.04,Carroll St & Franklin Ave,2025-10,2026-09,12
+3850.03,3 Ave & 14 St,2025-10,2026-09,12
+3851.03,Blake Ave & Pennsylvania Ave,2026-09,2026-09,1
+3853.02,Eastern Pkwy & Rochester Ave,2025-10,2026-09,12
+3856.03,Flatbush Ave & Eastern Pkwy,2025-09,2026-09,13
+3860.06,Sutter Ave & Junius St,2026-08,2026-09,2
+3862.07,Eastern Pkwy & Troy Ave,2025-10,2026-09,12
+3865.05,3 St & Prospect Park West,2025-10,2026-09,12
+3871.02,Eastern Pkwy & Brooklyn Ave,2025-10,2026-09,12
+3874.01,5 St & 6 Ave,2025-10,2026-09,12
+3877.04,Pitkin Ave & Grafton St,2025-10,2026-09,12
+3879.04,Union St & Bedford Ave,2025-09,2026-09,13
+3882.01,12 St & 4 Ave,2025-10,2026-09,12
+3883.06,Blake Ave & Schenck Ave,2026-09,2026-09,1
+3885.06,Buffalo Ave & St John's Pl,2025-09,2026-09,13
+3887.03,Carroll St & Washington Ave,2025-10,2026-09,12
+3891.02,Sutter Ave & Sheffield Ave,2026-09,2026-09,1
+3893.03,Eastern Pkwy & Schenectady Ave,2025-10,2026-09,12
+3900.07,Powell St & Belmont Ave,2026-08,2026-09,2
+3902.06,Eastern Pkwy & Kingston Ave,2025-09,2026-09,13
+3905.15,3 St & 7 Ave,2025-10,2026-09,12
+3909.01,Bristol St & Pitkin Ave,2026-08,2026-09,2
+3911.05,Eastern Pkwy & Nostrand Ave,2025-10,2026-09,12
+3914.02,7 St & 5 Ave,2025-09,2026-09,13
+3917.03,St Johns Pl & Howard Ave,2025-10,2026-09,12
+3919.07,Eastern Pkwy & Franklin Ave (NE Corner),2025-09,2026-09,13
+3919.12,Eastern Pkwy & Franklin Ave (SW Corner),2025-09,2026-09,13
+3922.02,10 St & 2 Ave,2025-10,2026-09,12
+3923.07,Bradford St & Sutter Ave,2026-09,2026-09,1
+3925.03,Sterling Pl & Rochester Ave,2025-10,2026-09,12
+3928.08,Eastern Pkwy & Washington Ave,2025-10,2026-09,12
+3931.09,Bay St & Court St,2025-10,2026-05,8
+3932.02,Williams Ave & Pitkin Ave,2026-09,2026-09,1
+3934.06,Sterling Pl & Schenectady Ave,2025-10,2026-09,12
+3934.07,Troy Ave & Park Pl,2025-10,2026-09,12
+3940.04,Sigourney St & Columbia St,2025-10,2026-09,12
+3941.05,Mother Gaston Blvd & Glenmore Ave,2026-08,2026-09,2
+3941.08,Pitkin Ave & Watkins St,2026-08,2026-09,2
+3943.03,St Johns Pl & Kingston Ave,2025-10,2026-09,12
+3946.07,1 St & 6 Ave,2025-10,2026-09,12
+3950.03,Park Pl & Thomas S. Boyland St,2025-10,2026-09,12
+3952.07,Lincoln Pl & Nostrand Ave,2025-10,2026-09,12
+3955.05,4 Ave & 9 St,2025-10,2026-09,12
+3956.05,Sutter Ave & Jerome St,2026-09,2026-09,1
+3958.02,Sterling Pl & Ralph Ave,2025-10,2026-09,12
+3960.01,Lincoln Pl & Classon Ave,2025-10,2026-09,12
+3964.04,Pennsylvania Ave & Pitkin Ave,2026-09,2026-09,1
+3966.01,St Johns Pl & Utica Ave,2025-10,2026-09,12
+3966.03,Park Pl & Utica Ave,2025-10,2026-09,12
+3972.01,Clinton St & Bay St,2026-08,2026-09,2
+3972.08,Henry St & Bay St,2025-10,2026-09,12
+3973.03,Hinsdale St & Glenmore Ave,2026-09,2026-09,1
+3975.02,Albany Ave & Park Pl,2025-10,2026-09,12
+3978.13,Garfield Pl & 8 Ave,2025-09,2026-09,12
+3981.1,Dwight St & Van Dyke St,2026-08,2026-08,1
+3981.10,Dwight St & Van Dyke St,2025-10,2026-09,12
+3982.01,Eastern Pkwy & St Marks Ave,2025-10,2026-09,12
+3984.02,Sterling Pl & New York Ave,2025-10,2026-09,12
+3987.06,5 Ave & 3 St,2025-10,2026-09,12
+3991.04,Prospect Pl & Howard Ave,2025-10,2026-09,12
+3993.03,Sterling Pl & Bedford Ave,2025-10,2026-09,12
+3996.01,7 St & 3 Ave,2025-09,2026-09,13
+3997.09,Pitkin Ave & Van Siclen Ave,2026-09,2026-09,1
+3999.06,Park Pl & Buffalo Ave,2025-10,2026-09,12
+4001.09,St Johns Pl & Washington Ave,2025-10,2026-09,12
+4005.05,Georgia Ave & Liberty Ave,2026-09,2026-09,1
+4007.01,Schenectady Ave & Prospect Pl,2025-10,2026-09,12
+4010.01,Plaza St East & Flatbush Ave,2025-10,2026-09,12
+4010.13,Plaza St West & Flatbush Ave,2025-10,2026-09,12
+4010.15,Grand Army Plaza & Plaza St West,2025-10,2026-09,12
+4013.08,Columbia St & Lorraine St,2025-10,2026-09,12
+4014.01,Pacific St & Sackman St,2025-10,2026-09,12
+4014.03,Liberty Ave & Sackman St,2026-08,2026-09,2
+4016.03,Kingston Ave & Park Pl,2025-10,2026-09,12
+4019.06,Carroll St & 6 Ave,2025-10,2026-09,12
+4023.01,St Marks Ave & Thomas S. Boyland St,2025-10,2026-09,12
+4023.05,Pacific St & Thomas S. Boyland St,2025-10,2026-09,12
+4025.02,Prospect Pl & Nostrand Ave,2025-09,2026-09,13
+4028.03,3 St & 3 Ave,2025-10,2026-09,12
+4028.04,4 Ave & 3 St,2025-10,2026-09,12
+4029.06,Pitkin Ave & Jerome St,2026-09,2026-09,1
+4031.05,St Marks Ave & Ralph Ave,2025-10,2026-09,12
+4033.16,Sterling Pl & Franklin Ave,2025-10,2026-04,7
+4033.18,Sterling Pl & Classon Ave,2025-10,2026-09,12
+4033.19,Park Pl & Franklin Ave,2026-04,2026-09,6
+4037.02,Bradford St & Liberty Ave,2026-09,2026-09,1
+4039.04,St Marks Ave & Rochester Ave,2025-10,2026-09,12
+4042.08,Underhill Ave & Lincoln Pl,2025-09,2026-09,13
+4045.01,Clinton St & Centre St,2025-10,2026-09,12
+4048.03,Bergen St & Troy Ave,2025-10,2026-09,12
+4051.01,Berkeley Pl & 7 Ave,2025-10,2026-09,12
+4054.06,Dwight St & Dikeman St,2025-10,2026-09,12
+4055.04,Bergen St & Mother Gaston Blvd,2025-10,2026-09,12
+4057.04,Brooklyn Ave & Prospect Pl,2025-10,2026-09,12
+4060.09,Carroll St & 5 Ave,2025-10,2026-09,12
+4064.03,Bergen St & Saratoga Ave,2025-10,2026-09,12
+4066.15,Bedford Ave & Bergen St,2025-09,2026-09,13
+4070.04,Schenck Ave & Liberty Ave,2026-09,2026-09,1
+4072.02,Bergen St & Buffalo Ave,2025-10,2026-09,12
+4074.14,Classon Ave & St Marks Ave,2025-09,2026-09,12
+4077.04,Smith St & 9 St,2025-09,2026-09,13
+4077.07,Court St & Huntington St,2025-11,2026-09,11
+4078.01,Pennsylvania Ave & Atlantic Ave,2026-09,2026-09,1
+4080.01,Schenectady Ave & Pacific St,2025-10,2026-09,12
+4083.13,Park Pl & Vanderbilt Ave,2025-09,2026-09,13
+4086.05,Columbia St & W 9 St,2025-10,2026-09,12
+4086.06,Henry St & W 9 St,2025-10,2026-09,12
+4087.01,Van Sinderen Ave & Atlantic Ave,2025-10,2026-09,12
+4087.06,Atlantic Ave & Snediker Ave,2026-08,2026-09,2
+4089.01,Bergen St & Kingston Ave,2025-10,2026-09,12
+4095.03,Van Brunt St & Wolcott St,2025-10,2026-09,12
+4095.10,Van Brunt St & Van Dyke St,2025-10,2026-09,12
+4096.08,Dean St & Rockaway Ave,2025-10,2026-09,12
+4098.06,New York Ave & St Marks Ave,2025-10,2026-09,12
+4101.17,President St & 4 Ave,2025-10,2026-05,8
+4101.18,President St & 4 Ave,2026-07,2026-09,3
+4102.03,Cleveland St & Liberty Ave,2026-09,2026-09,1
+4105.01,Pacific St & Ralph Ave,2025-10,2026-09,12
+4107.05,Franklin Ave & St Marks Ave,2025-09,2026-09,13
+4107.13,Dean St & Franklin Ave,2025-10,2026-09,12
+4110.10,3 St & Hoyt St,2025-10,2026-09,11
+4111.04,Fulton St & Van Siclen Ave,2026-08,2026-09,2
+4113.01,Pacific St & Rochester Ave,2025-10,2026-09,12
+4116.08,Prospect Pl & Underhill Ave,2025-10,2026-09,12
+4116.09,Washington Ave & Park Pl,2025-10,2026-09,12
+4119.04,Clinton St & 4 Place,2025-10,2026-09,12
+4120.02,Fulton St & Williams Ave,2025-10,2026-09,12
+4120.03,Georgia Ave & Fulton St,2026-09,2026-09,1
+4122.03,Pacific St & Troy Ave,2025-10,2026-09,12
+4125.07,7 Ave & Park Pl,2025-10,2026-09,12
+4125.13,Park Pl & Carlton Ave,2025-10,2026-09,12
+4128.08,Pioneer St & Richards St,2025-10,2026-09,12
+4129.10,Herkimer St & Eastern Pkwy,2025-10,2026-09,12
+4131.03,Brooklyn Ave & Dean St,2025-10,2026-09,12
+4134.06,Berkeley Pl & 6 Ave,2025-10,2026-09,12
+4137.1,Coffey St & Conover St,2026-08,2026-08,1
+4137.10,Coffey St & Conover St,2025-10,2026-09,12
+4137.14,Coffey St & Ferris St,2025-10,2026-09,12
+4138.04,Thomas S. Boyland St & Fulton St,2025-10,2026-09,12
+4140.03,Pacific St & Nostrand Ave,2025-10,2026-09,12
+4143.02,Union St & Nevins St,2026-09,2026-09,1
+4143.04,3 Ave & Carroll St,2025-10,2026-09,12
+4146.02,Columbus Pl & Atlantic Ave,2025-10,2026-09,12
+4148.07,Pacific St & Classon Ave,2025-10,2026-09,12
+4151.01,Smith St & 3 St,2025-10,2026-09,12
+4154.02,Pacific St & Utica Ave,2025-10,2026-09,12
+4157.1,Bergen St & Vanderbilt Ave,2026-08,2026-09,2
+4157.10,Bergen St & Vanderbilt Ave,2025-09,2026-09,13
+4157.15,Prospect Pl & Vanderbilt Ave,2025-10,2026-09,12
+4161.01,Van Sinderen Ave & Truxton St,2025-10,2026-09,12
+4166.08,Prospect Pl & 6 Ave,2025-10,2026-09,12
+4169.04,Pioneer St & Van Brunt St,2025-09,2026-09,13
+4170.08,Somers St & Rockaway Ave,2025-10,2026-09,12
+4172.04,Herkimer St & New York Ave,2025-10,2026-09,12
+4175.14,Douglass St & 4 Ave,2025-10,2026-09,12
+4175.15,Union St & 4 Ave,2025-09,2026-09,13
+4179.03,Fulton St & Saratoga Ave,2025-10,2026-09,12
+4181.1,Brevoort Pl & Bedford Ave,2026-09,2026-09,1
+4181.10,Brevoort Pl & Bedford Ave,2025-10,2026-09,12
+4184.07,Carroll St & Bond St,2026-07,2026-09,3
+4184.08,President St & Hoyt St,2025-10,2026-07,10
+4185.02,Barbey St & Fulton St,2026-08,2026-09,2
+4187.04,Sumpter St & Fulton St,2025-10,2026-09,12
+4190.06,Grand Ave & Bergen St,2025-09,2026-09,13
+4193.14,1 Pl & Clinton St,2025-10,2026-09,12
+4194.01,New Jersey Ave & Jamaica Ave,2026-08,2026-09,2
+4196.01,Lewis Ave & Fulton St,2025-10,2026-09,12
+4196.05,Chauncey St & Stuyvesant Ave,2025-10,2026-09,12
+4199.12,Carlton Ave & Dean St,2025-10,2026-09,12
+4202.04,Richards St & Delavan St,2025-10,2026-09,12
+4203.04,Somers St & Broadway,2025-10,2026-09,12
+4205.06,Kingston Ave & Herkimer St,2025-10,2026-09,12
+4208.01,Sterling Pl & 5 Ave,2025-10,2026-09,12
+4212.01,MacDougal St & Rockaway Ave,2025-10,2026-09,12
+4214.03,Macon St & Nostrand Ave,2025-10,2026-09,12
+4214.04,Verona Pl & Fulton St,2025-10,2026-09,12
+4217.02,Douglass St & 3 Ave,2025-10,2026-09,12
+4217.06,Degraw St & 3 Ave,2025-10,2026-09,12
+4218.01,Cleveland St & Fulton St,2026-08,2026-09,2
+4220.02,Ralph Ave & Fulton St,2025-10,2026-09,12
+4222.02,Lefferts Pl & Franklin Ave,2025-10,2026-09,12
+4225.14,Carroll St & Smith St,2025-10,2026-09,12
+4226.04,Van Siclen Ave & Arlington Ave,2026-08,2026-09,2
+4228.02,Fulton St & Utica Ave,2025-10,2026-09,11
+4228.06,Chauncey St & Malcolm X Blvd,2025-09,2026-09,13
+4231.04,Underhill Ave & Pacific St,2025-10,2026-09,12
+4237.01,Lewis Ave & Decatur St,2025-10,2026-09,12
+4237.02,Albany Ave & Fulton St,2025-10,2026-09,12
+4243.01,Commerce St & Van Brunt St,2025-10,2026-09,12
+4244.06,Broadway & Furman Ave,2025-10,2026-09,12
+4246.02,MacDonough St & Marcy Ave,2025-09,2026-09,13
+4249.01,St Marks Pl & 4 Ave,2025-10,2026-09,12
+4253.02,Thomas S. Boyland St & Marion St,2025-10,2026-09,12
+4255.05,Hancock St & Bedford Ave,2025-10,2026-09,12
+4258.07,Degraw St & Hoyt St,2025-09,2026-09,13
+4259.02,Arlington Ave & Warwick St,2026-09,2026-09,1
+4261.03,Patchen Ave & Bainbridge St,2025-10,2026-09,12
+4263.12,Fulton St & Irving Pl,2025-10,2026-09,12
+4266.03,Clinton St & Union St,2025-10,2026-09,12
+4278.03,Marcus Garvey Blvd & Macon St,2025-09,2026-09,13
+4281.08,Bergen St & Flatbush Ave,2025-10,2026-09,12
+4285.09,Rockaway Ave & Bainbridge St,2025-10,2026-09,12
+4290.06,Wyckoff St & 3 Ave,2025-10,2026-09,12
+4291.04,Shepherd Ave & Fulton St,2026-08,2026-09,2
+4293.05,Chauncey St & Howard Ave,2025-09,2026-09,13
+4298.05,Degraw St & Smith St,2025-10,2026-09,12
+4299.01,Highland Blvd & Bulwer Pl,2026-08,2026-09,2
+4301.04,Macon St & Patchen Ave,2025-10,2026-09,12
+4301.07,MacDonough St & Malcolm X Blvd,2025-10,2026-09,12
+4307.13,President St & Henry St,2025-10,2026-09,12
+4310.06,Macon St & Lewis Ave,2025-09,2026-09,13
+4317.05,Bushwick Ave & Furman Ave,2025-10,2026-09,12
+4319.07,Halsey St & Tompkins Ave,2025-10,2026-09,12
+4322.06,Bergen St & 4 Ave,2025-10,2026-09,12
+4325.03,Thomas S. Boyland St & Macon St,2025-10,2026-09,12
+4327.09,Putnam Ave & Nostrand Ave,2025-10,2026-09,12
+4330.09,Hoyt St & Warren St,2025-10,2026-09,12
+4331.04,Jamaica Ave & Elton St,2026-08,2026-09,2
+4334.02,Halsey St & Ralph Ave,2025-10,2026-09,12
+4336.01,Monroe St & Classon Ave,2025-10,2026-09,12
+4339.01,Butler St & Court St,2025-10,2026-09,12
+4342.04,Hancock St & Malcolm X Blvd,2025-10,2026-09,12
+4345.11,Fulton St & Waverly Ave,2025-10,2026-09,12
+4348.07,Carroll St & Columbia St,2025-10,2026-09,12
+4354.05,S Portland Ave & Hanson Pl,2025-10,2026-09,12
+4354.07,Atlantic Ave & Fort Greene Pl,2025-10,2026-09,12
+4357.01,Moffat St & Bushwick,2025-10,2026-09,12
+4362.04,Pacific St & Nevins St,2025-09,2026-09,13
+4366.01,Halsey St & Broadway,2025-10,2026-09,12
+4366.10,Decatur St & Saratoga Ave,2025-10,2026-09,12
+4368.05,Monroe St & Bedford Ave,2025-10,2026-09,12
+4371.01,Warren St & Smith St,2025-10,2026-09,12
+4372.02,Highland Blvd & Vermont Pl,2026-08,2026-09,2
+4374.01,Picnic Point,2025-10,2026-09,12
+4375.02,Jefferson Ave & Patchen Ave,2025-10,2026-09,12
+4377.04,Cambridge Pl & Gates Ave,2025-10,2026-09,12
+4380.08,Henry St & Degraw St,2025-10,2026-09,12
+4383.06,Hancock St & Stuyvesant Ave,2025-10,2026-09,12
+4386.05,Fulton St & Clermont Ave,2025-10,2026-09,12
+4386.07,Carlton Ave & Greene Ave,2025-09,2026-09,13
+4392.04,Putnam Ave & Throop Ave,2025-10,2026-09,12
+4395.07,Hanson Pl & Ashland Pl,2025-10,2026-09,12
+4399.03,Eldert St & Bushwick Ave,2025-10,2026-09,12
+4401.04,Marcy Ave & Gates Ave,2025-10,2026-09,12
+4404.10,Bond St & Bergen St,2025-10,2026-09,12
+4408.07,Macon St & Howard Ave,2025-10,2026-09,12
+4410.02,Franklin Ave & Quincy St,2025-10,2026-09,12
+4413.08,Warren St & Court St,2025-10,2026-09,12
+4416.1,Madison St & Malcolm X Blvd,2026-08,2026-08,1
+4416.10,Madison St & Malcolm X Blvd,2025-10,2026-09,12
+4419.03,Washington Ave & Greene Ave,2025-10,2026-09,12
+4422.04,Columbia St & Degraw St,2025-10,2026-09,12
+4422.05,Columbia St & Kane St,2025-10,2026-09,12
+4425.02,Lewis Ave & Madison St,2025-10,2026-09,12
+4428.02,Cumberland St & Lafayette Ave,2025-10,2026-09,12
+4432.10,Central Ave & Decatur St,2025-10,2026-09,12
+4434.06,Monroe St & Tompkins Ave,2025-10,2026-09,12
+4437.01,3 Ave & Schermerhorn St,2025-10,2026-09,12
+4437.09,Nevins St & Schermerhorn St,2025-10,2026-09,12
+4440.02,Yankee Ferry Terminal,2025-10,2026-09,12
+4441.06,Broadway & Hancock St,2025-10,2026-09,12
+4446.01,Bergen St & Smith St,2025-09,2026-09,13
+4446.03,Pacific St & Smith St,2025-10,2026-09,12
+4446.05,Dean St & Hoyt St,2025-10,2026-09,12
+4450.06,Putnam Ave & Ralph Ave,2025-10,2026-09,12
+4452.03,Lexington Ave & Classon Ave,2025-10,2026-09,12
+4455.1,Congress St & Clinton St,2026-08,2026-08,1
+4455.10,Congress St & Clinton St,2025-09,2026-09,12
+4455.11,Kane St & Clinton St,2025-10,2026-09,12
+4458.06,Stuyvesant Ave & Gates Ave,2025-10,2026-09,12
+4461.01,Clermont Ave & Lafayette Ave,2025-10,2026-09,12
+4461.04,DeKalb Ave & Vanderbilt Ave,2025-09,2026-09,13
+4467.03,Monroe St & Marcus Garvey Blvd,2025-10,2026-09,12
+4470.09,Lafayette Ave & Ft Greene Pl,2025-10,2026-09,12
+4474.01,Halsey St & Evergreen Ave,2025-10,2026-09,12
+4476.03,Marcy Ave & Lafayette Ave,2025-09,2026-09,13
+4479.06,Bond St & Fulton St,2025-09,2026-09,13
+4479.1,Schermerhorn St & Hoyt St,2026-08,2026-08,1
+4479.10,Schermerhorn St & Hoyt St,2025-10,2026-09,12
+4483.1,Broadway & Madison St,2026-08,2026-08,1
+4483.10,Broadway & Madison St,2025-10,2026-09,12
+4485.10,Clifton Pl & Bedford Ave,2025-09,2026-09,12
+4488.1,Amity St & Court St,2026-08,2026-08,1
+4488.10,Amity St & Court St,2025-10,2026-09,12
+4491.09,Monroe St & Patchen Ave,2025-09,2026-09,13
+4494.04,Lafayette Ave & St James Pl,2025-10,2026-09,12
+4497.09,Congress St & Hicks St,2025-10,2026-09,12
+4500.07,Lexington Ave & Stuyvesant Ave,2025-10,2026-09,12
+4507.07,Wilson Ave & Moffat St,2025-10,2026-09,12
+4510.04,Greene Ave & Throop Ave,2025-10,2026-09,12
+4513.06,DeKalb Ave & Hudson Ave,2025-10,2026-09,12
+4513.09,Ashland Pl & Dekalb Ave,2025-10,2026-09,12
+4517.03,Jefferson Ave & Evergreen Ave,2025-10,2026-09,12
+4519.02,Greene Ave & Nostrand Ave,2025-09,2026-09,13
+4519.04,Kosciuszko St & Nostrand Ave,2025-10,2026-09,12
+4522.07,State St & Smith St,2025-10,2026-09,12
+4526.01,Grove St & Broadway,2025-10,2026-09,12
+4528.01,DeKalb Ave & Franklin Ave,2025-09,2026-04,8
+4528.03,Lafayette Ave & Franklin Ave,2025-09,2026-09,13
+4531.05,Henry St & Atlantic Ave,2025-09,2026-09,11
+4534.06,Lexington Ave & Patchen Ave,2025-09,2026-09,13
+4543.07,Lewis Ave & Greene Ave,2025-10,2026-09,12
+4546.05,Washington Park,2025-09,2026-09,13
+4546.06,DeKalb Ave & S Portland Ave,2025-10,2026-09,12
+4550.05,Central Ave & Covert St,2025-09,2026-09,13
+4553.04,Kosciuszko St & Tompkins Ave,2025-10,2026-09,12
+4560.01,Madison St & Evergreen Ave,2025-10,2026-09,12
+4562.02,DeKalb Ave & Bedford Ave,2025-10,2026-05,8
+4565.07,Schermerhorn St & Court St,2025-10,2026-09,12
+4568.01,Van Buren St & Broadway,2025-09,2026-09,13
+4576.11,Lafayette Ave & Stuyvesant Ave,2025-10,2026-09,12
+4582.08,Knickerbocker Ave & Moffat St,2025-10,2026-09,12
+4587.02,Willoughby St & Ashland Pl,2025-10,2026-09,12
+4591.04,Central Ave & Weirfield St,2025-10,2026-09,12
+4593.05,Marcy Ave & Hart St,2025-10,2026-09,12
+4596.05,Duffield St & Willoughby St,2025-09,2026-09,13
+4596.09,Lawrence St & Willoughby St,2025-10,2026-09,12
+4600.09,Bushwick Ave & Linden St,2025-09,2026-09,13
+4605.04,Clinton St & Joralemon St,2025-10,2026-09,12
+4608.01,Broadway & Kosciuszko St,2025-10,2026-09,12
+4611.03,Willoughby Ave & Hall St,2025-10,2026-09,12
+4614.04,Atlantic Ave & Furman St,2025-09,2026-09,13
+4615.01,Wyckoff Ave & Cooper Ave,2025-10,2026-09,12
+4617.01,Lewis Ave & Kosciuszko St,2025-09,2026-09,12
+4620.02,Adelphi St & Myrtle Ave,2025-10,2026-09,12
+4623.02,Knickerbocker Ave & Halsey St,2025-10,2026-09,12
+4625.01,Pulaski St & Throop Ave,2025-10,2026-09,12
+4628.05,Willoughby St & Fleet St,2025-09,2026-09,13
+4628.07,Myrtle Ave & Fleet Pl,2025-09,2026-09,13
+4631.02,Soissons Landing,2025-10,2026-09,12
+4632.1,Central Ave & Woodbine St,2026-09,2026-09,1
+4632.10,Central Ave & Woodbine St,2025-10,2026-09,12
+4634.02,Willoughby Ave & Walworth St,2025-10,2026-09,12
+4637.06,Fulton St & Adams St,2025-10,2026-09,12
+4640.01,Bushwick Ave & Harman St,2025-10,2026-09,12
+4645.04,Henry St & Remsen St,2025-10,2026-09,11
+4648.03,Malcolm X Blvd & DeKalb Ave,2025-10,2026-09,12
+4651.02,Clinton Ave & Myrtle Ave,2025-09,2026-09,13
+4654.01,Norman St & Wyckoff Ave,2025-10,2026-09,12
+4656.03,Pulaski St & Marcus Garvey Blvd,2025-10,2026-09,12
+4659.02,Myrtle Ave & St Edwards St,2025-10,2026-09,12
+4663.02,Knickerbocker Ave & Hancock St,2025-09,2026-09,13
+4663.06,Putnam Ave & Knickerbocker Ave,2025-10,2026-09,12
+4665.02,Willoughby Ave & Tompkins Ave,2025-10,2026-09,12
+4668.08,Johnson St & Gold St,2025-10,2026-09,12
+4672.01,Menahan St & Central Ave,2025-10,2026-09,12
+4677.01,Cadman Plaza E & Tillary St,2025-10,2026-09,12
+4677.06,Montague St & Clinton St,2025-10,2026-09,12
+4680.05,Bushwick Ave & Dekalb Ave,2025-09,2026-09,13
+4683.02,Emerson Pl & Myrtle Ave,2025-09,2026-09,13
+4687.03,Cypress Ave & St Felix Ave,2025-10,2026-09,12
+4689.03,Suydam St & Broadway,2025-10,2026-09,12
+4689.08,Stuyvesant Ave & Hart St,2025-10,2026-09,12
+4692.01,Clermont Ave & Park Ave,2025-10,2026-09,12
+4695.04,Irving Ave & Halsey St,2025-09,2026-09,13
+4697.01,Throop Ave & Myrtle Ave,2025-10,2026-09,12
+4700.06,Park Ave & St Edwards St,2025-10,2026-09,12
+4707.03,Myrtle Ave & Marcy Ave,2025-10,2026-09,12
+4707.04,Nostrand Ave & Myrtle Ave,2025-10,2026-09,12
+4710.06,Jay St & Tech Pl,2025-10,2026-09,12
+4713.01,Central Ave & Himrod St,2025-09,2026-09,13
+4715.01,Franklin Ave & Myrtle Ave,2025-10,2026-09,12
+4718.08,Pierrepont St & Monroe Pl,2025-10,2026-09,12
+4718.11,Montague St & Hicks St,2025-10,2026-09,12
+4719.04,St Felix Ave & 61 St,2025-10,2026-09,12
+4721.01,Cedar St & Evergreen Ave,2025-10,2026-09,12
+4724.03,Washington Ave & Park Ave,2025-09,2026-09,13
+4727.06,Summerfield St & Cypress Ave,2025-10,2026-09,12
+4729.01,Myrtle Ave & Lewis Ave,2025-09,2026-09,13
+4732.04,Carlton Ave & Park Ave,2025-10,2026-09,12
+4732.08,Carlton Ave & Flushing Ave,2025-10,2026-09,12
+4735.03,Putnam Ave & Wyckoff Ave,2025-09,2026-09,13
+4735.16,Hancock St & Wyckoff Ave,2025-10,2026-09,12
+4743.04,Linden St & Knickerbocker Ave,2025-10,2026-09,11
+4748.07,Clinton St & Tillary St,2025-09,2026-09,13
+4751.01,Cedar St & Myrtle Ave,2025-09,2026-09,12
+4756.04,Brooklyn Bridge Park - Pier 2,2025-09,2026-09,13
+4757.06,Seneca Ave & Decatur St,2025-10,2026-09,12
+4759.02,Willoughby Ave & Myrtle Ave,2025-09,2026-09,13
+4762.04,Clinton Ave & Flushing Ave,2025-10,2026-05,8
+4762.05,Flushing Ave & Vanderbilt Ave,2025-09,2026-09,13
+4765.07,Cypress Ave & George St,2025-10,2026-09,12
+4768.02,Park Ave & Marcus Garvey Blvd,2025-10,2026-09,12
+4771.07,N Portland Ave & Flushing Ave,2025-10,2026-09,12
+4775.01,Irving Ave & Palmetto St,2025-10,2026-09,11
+4778.03,Park Ave & Marcy Ave,2025-10,2026-09,12
+4781.03,Concord St & Bridge St,2025-09,2026-09,13
+4781.05,Nassau St & Duffield St,2025-09,2026-09,13
+4784.02,Greene Ave & Myrtle Ave,2025-10,2026-09,12
+4789.03,Clark St & Henry St,2025-10,2026-09,12
+4792.03,Central Ave & Starr St,2025-10,2026-09,12
+4798.02,Forest Ave & Summerfield St,2025-09,2026-09,13
+4798.10,Stephen St & Seneca Ave,2025-10,2026-09,12
+4801.04,Melrose St & Broadway,2025-09,2025-10,2
+4801.10,Arion Pl & Broadway,2025-11,2026-09,11
+4804.02,Dock 72 Way & Market St,2025-10,2026-09,12
+4804.03,Flushing Ave & Clermont Ave,2026-05,2026-09,5
+4807.02,Madison St & Cypress Ave,2025-10,2026-09,12
+4812.02,Nassau St & Navy St,2025-10,2026-09,12
+4812.04,Sands St Gate,2025-10,2026-09,12
+4816.02,Myrtle Ave & Linden St,2025-10,2026-09,12
+4816.05,Myrtle Ave & Grove St,2025-10,2026-09,12
+4818.02,Nostrand Ave & Flushing Ave,2025-10,2026-09,12
+4818.03,Union Ave & Wallabout St,2025-10,2026-09,12
+4821.03,Sands St & Jay St,2025-10,2026-09,12
+4821.06,Cadman Plaza E & Red Cross Pl,2025-09,2026-09,13
+4821.1,Adams St & Prospect St,2026-08,2026-08,1
+4821.10,Adams St & Prospect St,2025-10,2026-09,12
+4824.03,Stockholm St & Wilson Ave,2025-10,2026-09,12
+4826.04,Wallabout St & Kent Ave,2025-09,2026-09,13
+4829.01,Columbia Heights & Cranberry St,2026-01,2026-09,9
+4830.02,61 St & 60 Ln,2025-10,2026-09,12
+4832.07,Central Ave & Melrose St,2025-09,2026-09,13
+4837.03,Centre St & Seneca Ave,2025-10,2026-09,12
+4840.06,Beaver St & Fayette St,2025-10,2026-09,12
+4843.01,5 St & Market St,2025-10,2026-09,12
+4846.01,South St & Whitehall St,2025-09,2026-09,13
+4847.03,Wyckoff Ave & Gates Ave,2025-10,2026-09,12
+4850.04,Tompkins Ave & Hopkins St,2025-10,2026-09,12
+4853.06,Bridge St & York St,2025-10,2026-09,12
+4856.05,Irving Ave & Harman St,2025-10,2026-09,12
+4861.05,Henry St & Middagh St,2025-09,2026-09,11
+4862.04,Myrtle Ave & 65 St,2025-10,2026-09,12
+4862.07,Cooper Ave & 65 Pl,2025-10,2026-09,12
+4864.09,Wilson Ave & Troutman St,2025-09,2026-09,13
+4871.02,71 Ave & Myrtle Ave,2025-10,2026-09,12
+4873.08,Evergreen Ave & Noll St,2025-10,2026-09,12
+4880.11,Madison St & Seneca Ave,2025-10,2026-09,12
+4883.03,Broadway & Whipple St,2025-10,2026-09,12
+4889.06,Bus Slip & State St,2025-10,2026-09,12
+4890.11,Menahan St & Wyckoff Ave,2025-10,2026-09,12
+4892.02,Lorimer St & Harrison Ave,2025-10,2026-09,12
+4895.03,Front St & Jay St,2025-09,2026-09,13
+4895.09,Jay St & York St,2025-10,2026-09,12
+4895.15,Pearl St & York St,2025-10,2026-09,12
+4898.02,Irving Ave & DeKalb Ave,2025-10,2026-09,12
+4903.08,Old Fulton St,2025-10,2026-09,12
+4903.09,Dock St & Front St,2025-10,2026-09,12
+4904.03,Cypress Hills St & Otto Rd,2025-10,2026-09,12
+4906.07,George St & Wilson Ave,2025-09,2026-09,13
+4912.10,Catalpa Ave & Woodward Ave,2025-10,2026-09,12
+4914.03,Bushwick Ave & Forrest St,2025-10,2026-09,12
+4920.13,South St & Broad St,2025-10,2026-09,12
+4921.04,Cypress Ave & Palmetto St,2025-10,2026-09,12
+4927.04,Front St & Gold St,2025-10,2026-09,12
+4931.05,Wyckoff Ave & Stanhope St,2025-09,2026-09,13
+4933.03,Marcy Ave & Lynch St,2025-10,2026-09,12
+4933.04,Marcy Ave & Rutledge St,2025-10,2026-09,12
+4936.01,Front St & Washington St,2025-10,2026-09,12
+4936.21,Main St & Plymouth St,2025-10,2026-09,12
+4937.03,65 Pl & Central Ave,2025-11,2026-09,11
+4939.07,Suydam St & Knickerbocker Ave,2025-10,2026-09,12
+4945.06,Fresh Pond Rd & 69 Ave,2025-09,2026-09,13
+4947.04,Central Ave & Flushing Ave,2025-10,2026-09,12
+4953.04,South St & Gouverneur Ln,2025-10,2026-09,12
+4953.08,Front St & Pine St,2025-10,2026-09,12
+4954.07,Madison St & Woodward Ave,2025-10,2026-09,12
+4956.09,Seigel St & Humboldt St,2025-10,2026-09,12
+4962.01,Broadway & Battery Pl,2025-10,2026-09,12
+4962.08,Broad St & Bridge St,2025-10,2026-09,12
+4962.09,Pearl St & Whitehall St,2025-10,2026-09,12
+4963.13,Menahan St & Seneca Ave,2025-10,2026-09,12
+4965.01,Lorimer St & Broadway,2025-10,2026-09,12
+4968.03,Bridge St & Front St,2025-09,2026-09,13
+4971.01,Hart St & Wyckoff Ave,2025-09,2026-09,13
+4977.03,65 St & Otto Rd,2025-10,2026-09,12
+4979.07,Knickerbocker Ave & George St,2025-10,2026-09,12
+4982.02,Taylor St & Bedford Ave,2025-10,2026-09,12
+4985.09,60 Pl & 67 Ave,2025-10,2026-09,12
+4987.06,White St & Moore St,2025-10,2026-09,12
+4990.02,Railroad Ave & Kay Ave,2025-10,2026-09,12
+4993.02,Pearl St & Hanover Square,2025-09,2026-09,13
+4993.13,Old Slip & South St,2025-10,2026-09,12
+4993.15,Water St & Gouverneur Ln,2025-10,2026-09,12
+4994.10,Onderdonk Ave & Gates Ave,2025-09,2026-09,13
+4996.08,McKibbin St & Manhattan Ave,2025-10,2026-09,11
+5001.08,Little West St & 1 Pl,2025-09,2026-09,13
+5002.09,Harman St & Seneca Ave,2025-10,2026-09,12
+5004.02,Boerum St & Broadway,2025-10,2026-09,12
+5010.02,Willoughby Ave & Wyckoff Ave,2025-10,2026-09,12
+5018.06,Knickerbocker Ave & Thames St,2025-10,2026-09,12
+5021.05,Kent Ave & Division Ave,2025-09,2026-09,13
+5024.1,Water St & Fletcher St,2026-08,2026-08,1
+5024.10,Water St & Fletcher St,2025-10,2026-09,12
+5025.02,Madison St & Forest Ave,2025-10,2026-09,12
+5027.02,Bushwick Ave & McKibbin St,2025-09,2026-09,13
+5033.01,Broadway & Morris St,2025-09,2026-09,13
+5034.03,Menahan St & Onderdonk Ave,2025-10,2026-09,12
+5036.06,Leonard St & Boerum St,2025-10,2026-09,12
+5043.06,Suydam St & St Nicholas Ave,2025-10,2026-09,10
+5045.05,Division Ave & Hooper St,2025-10,2026-09,12
+5051.01,Wyckoff Ave & Jefferson St,2025-10,2026-09,12
+5051.02,Irving Ave & Jefferson St,2025-10,2026-09,12
+5053.01,Lee Ave & Taylor St,2025-10,2026-09,12
+5057.07,67 Ave & Fresh Pond Rd,2025-11,2026-09,11
+5057.09,64 St & Woodbine St,2025-10,2026-09,12
+5059.02,McKibbin St & Bogart St,2025-10,2026-09,12
+5065.04,John St & William St,2026-03,2026-09,7
+5065.1,Maiden Ln & Pearl St,2026-08,2026-08,1
+5065.10,Maiden Ln & Pearl St,2025-09,2026-09,13
+5065.12,William St & Pine St,2025-10,2026-09,11
+5065.14,Cliff St & Fulton St,2025-10,2026-09,12
+5066.03,Fairview Ave & Linden St,2025-12,2026-09,10
+5068.02,Montrose Ave & Bushwick Ave,2025-09,2026-09,13
+5073.07,Greenwich St & Rector St,2025-10,2026-05,8
+5073.08,Greenwich St & Rector St,2026-05,2026-09,5
+5074.08,Woodward Ave & Harman St,2025-11,2026-09,11
+5076.04,Scholes St & Lorimer St,2025-10,2026-09,12
+5082.08,Jefferson St & Cypress Ave,2025-10,2026-09,12
+5084.03,Division Ave & Marcy Ave,2025-10,2026-09,12
+5090.06,Harrison Pl & Porter Ave,2025-10,2026-09,12
+5093.01,Bedford Ave & S 9 St,2025-10,2026-09,12
+5096.12,Peck Slip & South St,2025-09,2026-09,13
+5097.02,60 Pl & Linden St,2025-10,2026-09,12
+5099.02,Waterbury St & Stagg St,2025-10,2026-09,12
+5099.03,White St & Johnson Ave,2025-10,2026-09,12
+5105.01,Liberty St & Broadway,2025-10,2026-09,12
+5105.09,Liberty St & Nassau St,2025-10,2026-09,12
+5106.04,Greene Ave & Grandview Ave,2025-11,2026-09,11
+5108.01,Scholes St & Manhattan Ave,2025-09,2026-09,13
+5114.06,West Thames St,2025-10,2026-09,12
+5114.08,South End Ave & Albany St,2025-10,2026-09,12
+5115.01,Onderdonk Ave & Dekalb Ave,2025-10,2026-09,12
+5115.05,Willoughby Ave & Onderdonk Ave,2025-10,2026-09,12
+5117.05,Stagg St & Union Ave,2025-10,2026-09,12
+5123.07,Stewart Ave & Johnson Ave,2025-10,2026-09,12
+5125.03,S 5 Pl & S 5 St,2025-10,2026-09,12
+5125.07,Broadway & Roebling St,2025-10,2026-09,12
+5128.04,Catherine St & Monroe St,2025-10,2026-09,12
+5129.01,Palmetto St & Traffic Ave,2025-10,2026-09,12
+5134.09,Broadway & Kent Ave,2025-10,2026-09,12
+5137.1,Spruce St & Nassau St,2026-08,2026-08,1
+5137.10,Spruce St & Nassau St,2025-09,2026-09,13
+5137.11,Fulton St & William St,2025-10,2026-09,12
+5137.12,Gold St & Frankfort St,2025-10,2026-09,12
+5138.03,60 Pl & Bleecker St,2025-10,2026-09,12
+5140.06,Bushwick Ave & Stagg St,2025-10,2026-09,12
+5145.02,Albany St & Greenwich St,2025-10,2026-09,12
+5146.03,Stanhope St & Fairview Ave,2025-10,2026-09,12
+5148.03,Leonard St & Maujer St,2025-10,2026-09,12
+5156.05,S 4 St & Rodney St,2025-10,2026-09,12
+5159.04,Pike St & Monroe St,2025-09,2026-09,13
+5159.07,South St & Pike St,2025-09,2026-09,13
+5160.01,Metropolitan Ave & 65 Ln,2025-10,2026-09,12
+5164.05,Broadway & Berry St,2025-09,2026-09,13
+5167.06,St James Pl & Pearl St,2025-10,2026-09,12
+5168.04,Grove St & Fresh Pond Rd,2025-10,2026-09,12
+5170.01,Stagg St & Morgan Ave,2025-10,2026-09,12
+5175.08,Fulton St & Broadway,2025-10,2026-09,12
+5176.04,Bleecker St & Forest Ave,2025-10,2026-09,12
+5178.06,Graham Ave & Grand St,2025-10,2026-09,12
+5181.04,Cherry St,2025-10,2026-09,12
+5184.08,West St & Liberty St,2025-09,2026-09,13
+5187.03,Hope St & Union Ave,2025-09,2026-09,13
+5190.07,Madison St & Clinton St,2025-10,2026-09,12
+5190.09,Clinton St & Cherry St,2025-09,2026-09,13
+5195.06,S 4 St & Roebling St,2025-10,2026-09,12
+5198.04,Market St & Cherry St,2025-10,2026-09,12
+5199.01,65 Ln & Metropolitan Ave,2025-10,2026-09,12
+5204.05,S 4 St & Wythe Ave,2025-09,2026-09,13
+5207.01,Centre St & Chambers St,2025-09,2026-09,13
+5210.01,Powers St & Olive St,2025-09,2026-09,13
+5216.04,Barclay St & Church St,2025-10,2026-09,12
+5216.06,Vesey St & Church St,2025-10,2026-03,6
+5216.07,Vesey St & Greenwich St,2025-10,2026-02,5
+5217.03,Amory Ct & Metropolitan Ave,2025-10,2026-09,12
+5219.05,Manhattan Ave & Devoe St,2025-10,2026-09,12
+5225.02,Flushing Ave & Woodward Ave,2025-10,2026-09,12
+5225.04,Metropolitan Ave & Flushing Ave,2025-10,2026-09,12
+5230.02,Rutgers St & Henry St,2025-09,2026-09,13
+5235.05,S 3 St & Bedford Ave,2025-09,2026-09,13
+5235.10,Driggs Ave & S 2 St,2025-09,2026-09,13
+5238.05,St James Pl & Oliver St,2025-10,2026-09,12
+5241.02,Metropolitan Ave & Vandervoort Ave,2025-10,2026-09,12
+5247.1,Reade St & Broadway,2026-08,2026-08,1
+5247.10,Reade St & Broadway,2025-10,2026-09,12
+5248.05,Eliot Ave & 60 Ln,2025-10,2026-09,12
+5250.05,Bushwick Ave & Powers St,2025-09,2026-09,13
+5256.06,Vesey St & West St,2026-01,2026-07,7
+5257.01,53 St & Flushing Ave,2025-10,2026-09,12
+5259.06,Devoe St & Lorimer St,2025-09,2026-09,13
+5262.09,Madison St & Montgomery St,2025-10,2026-09,12
+5267.08,Grand St & Havemeyer St,2025-10,2026-09,12
+5267.09,Roebling St & N 4 St,2025-10,2026-09,12
+5270.05,Pike St & E Broadway,2025-09,2026-09,13
+5270.07,Forsyth St & Canal St,2025-09,2026-09,13
+5270.09,Market St & Henry St,2025-10,2026-09,12
+5273.01,Metropolitan Ave & Stewart Ave,2025-10,2026-09,12
+5276.04,S 2 St & Kent Ave,2025-09,2026-09,13
+5279.03,Centre St & Worth St,2025-09,2026-09,13
+5280.03,Fresh Pond Rd & Eliot Ave,2025-10,2026-09,12
+5282.02,Devoe St & Morgan Ave,2025-10,2026-09,12
+5283.02,78 Ave & Queens Blvd S,2026-07,2026-09,3
+5288.08,Park Pl & Church St,2025-10,2026-09,12
+5288.09,Warren St & W Broadway,2025-09,2026-09,13
+5288.12,Murray St & Greenwich St,2025-09,2026-09,13
+5289.05,56 St & Arnold Ave,2025-10,2026-09,12
+5291.05,Graham Ave & Conselyea St,2025-09,2026-09,13
+5294.04,Henry St & Grand St,2025-09,2026-09,13
+5297.02,Vesey Pl & River Terrace,2025-09,2026-09,13
+5300.05,Metropolitan Ave & Meeker Ave,2025-09,2026-09,13
+5300.06,Union Ave & Jackson St,2025-10,2026-09,12
+5303.06,Clinton St & Grand St,2025-10,2026-09,12
+5303.06_,Clinton St & Grand St,2025-10,2026-09,12
+5303.08,Canal St & Rutgers St,2025-09,2026-09,13
+5308.04,Metropolitan Ave & Bedford Ave,2025-09,2026-09,13
+5308.04_,Metropolitan Ave & Bedford Ave ,2025-10,2026-09,12
+5311.08,Division St & Bowery,2025-10,2026-09,12
+5321.08,60 Ave & Fresh Pond Rd,2025-10,2026-09,12
+5323.06,Sharon St & Olive St,2025-10,2026-09,12
+5324.03,Austin St & 76 Ave,2026-07,2026-09,3
+5326.06,Stanton St & Mangin St,2025-10,2026-09,12
+5329.03,West St & Chambers St,2025-09,2026-01,5
+5329.08,Murray St & West St,2025-09,2026-08,12
+5329.09,Murray St & West St (NW Corner),2026-07,2026-09,3
+5329.13,Murray St & West St (NE Corner),2026-08,2026-09,2
+5332.10,Jackson St & Leonard St,2025-10,2026-09,12
+5335.03,Bialystoker Pl & Delancey St,2025-10,2026-09,12
+5335.07,Grand St & Samuel Dickstein Plaza,2025-10,2026-09,12
+5340.01,N 7 St & Driggs Ave,2025-10,2026-09,12
+5343.1,Allen St & Hester St,2026-08,2026-08,1
+5343.10,Allen St & Hester St,2025-09,2026-09,13
+5343.11,Orchard St & Grand St,2025-09,2026-09,13
+5348.06,Kent Ave & N 3 St,2025-10,2026-09,12
+5348.1,Grand St & Wythe Ave,2026-08,2026-08,1
+5348.10,Grand St & Wythe Ave,2026-03,2026-09,7
+5351.03,Bayard St & Baxter St,2025-09,2026-09,13
+5351.07,Walker St & Baxter St,2025-09,2026-09,13
+5354.01,Morgan Ave & Maspeth Ave,2025-10,2026-09,12
+5355.06,Queens Blvd N & 78 Ave,2026-07,2026-09,3
+5359.1,Hudson St & Reade St,2026-08,2026-08,1
+5359.10,Hudson St & Reade St,2025-09,2026-09,13
+5359.11,Leonard St & Church St,2025-09,2026-09,13
+5359.12,Duane St & Hudson St,2025-10,2026-09,12
+5359.13,Church St & Worth St,2025-09,2026-09,13
+5360.02,60 St & 60 Rd,2025-09,2026-09,13
+5362.08,Withers St & Kingsland Ave,2025-10,2026-09,12
+5365.02,Columbia St & Rivington St,2025-10,2026-09,12
+5368.03,River Ter & Warren St,2025-10,2026-09,12
+5369.01,Grand Ave & 55 St,2025-10,2026-09,12
+5371.07,Frost St & Meeker Ave,2025-09,2026-09,13
+5374.01,Norfolk St & Broome St,2025-09,2026-09,13
+5379.09,Berry St & N 8 St,2025-10,2026-09,12
+5379.1,N 6 St & Bedford Ave,2026-09,2026-09,1
+5379.10,N 6 St & Bedford Ave,2025-10,2026-09,12
+5382.06,Grand St & Elizabeth St,2025-09,2026-09,13
+5382.07,Forsyth St & Grand St,2025-09,2026-09,13
+5388.01,Kent Ave & Grand St,2025-10,2026-09,12
+5391.06,Lispenard St & Broadway,2025-09,2026-09,13
+5392.04,63 St & 59 Dr,2025-10,2026-09,12
+5395.08,Queens Blvd S & 76 Rd,2026-07,2026-09,3
+5400.05,Harrison St & Hudson St,2025-10,2026-09,12
+5401.03,59 St & 59 Rd,2025-10,2026-09,12
+5403.04,Graham Ave & Withers St,2025-09,2026-09,13
+5403.05,Graham Ave & Herbert St,2025-09,2026-09,13
+5406.02,Rivington St & Ridge St,2025-09,2026-09,13
+5406.04,Pitt St & Stanton St,2025-10,2026-09,12
+5409.02,Page Pl & Grand Ave,2025-10,2026-09,12
+5411.07,Union Ave & N 12 St,2025-10,2026-07,10
+5411.08,Driggs Ave & N 9 St,2025-09,2026-09,13
+5411.1,Driggs Ave & N 12 St,2026-08,2026-08,1
+5411.10,Driggs Ave & N 12 St,2026-08,2026-09,2
+5414.06,Allen St & Rivington St,2025-09,2026-09,13
+5414.07,Delancey St & Eldridge St,2025-10,2026-09,12
+5419.04,N 5 St & Wythe Ave,2025-09,2026-09,13
+5422.04,Howard St & Lafayette St,2025-10,2026-09,12
+5422.09,Lafayette St & Grand St,2025-09,2026-09,13
+5430.08,Franklin St & W Broadway,2025-10,2026-09,12
+5430.10,6 Ave & Walker St,2025-10,2026-09,12
+5431.01,60 Pl & Flushing Ave,2025-10,2026-09,12
+5433.03,Richardson St & N Henry St,2025-09,2026-09,13
+5433.04,Frost St & Debevoise Ave,2025-10,2026-09,12
+5434.07,Queens Blvd N & 72 Rd,2026-06,2026-09,4
+5434.08,Queens Blvd N & 75 Ave,2026-07,2026-09,3
+5436.09,Ave D & E 3 St,2025-10,2026-09,12
+5436.11,E Houston St & Columbia St,2025-10,2026-09,12
+5440.05,57 St & Grand Ave,2025-10,2026-09,12
+5442.05,Bayard St & Leonard St,2025-09,2026-09,13
+5442.09,Manhattan Ave & Leonard St,2025-10,2026-09,12
+5443.02,Austin St & 70 Rd,2026-06,2026-09,4
+5445.02,Suffolk St & Stanton St,2025-10,2026-09,12
+5445.07,Stanton St & Norfolk St,2025-10,2026-09,12
+5450.01,N 10 St & Berry St,2025-09,2026-09,13
+5450.04,N 12 St & Bedford Ave,2025-09,2026-09,13
+5453.01,Rivington St & Chrystie St,2025-09,2026-09,13
+5453.05,Forsyth St & Broome St,2025-10,2026-09,12
+5453.06,Kenmare St & Elizabeth St,2025-09,2026-09,13
+5458.02,N 5 St & Northside Piers,2025-09,2026-09,13
+5470.1,Greenwich St & Hubert St,2026-08,2026-09,2
+5470.10,Greenwich St & Hubert St,2025-10,2026-09,12
+5470.12,North Moore St & Greenwich St,2025-10,2026-09,12
+5470.13,Hudson St & N Moore St,2025-10,2026-09,12
+5471.04,Grand Ave & 58 Ave,2025-10,2026-09,12
+5473.03,Engert Ave & McGuinness Blvd,2025-10,2026-09,12
+5473.06,Monitor St & Meeker Ave,2025-10,2026-09,12
+5474.06,Queens Blvd N & 71 Ave,2026-06,2026-09,4
+5476.03,E 2 St & Ave C,2025-10,2026-09,12
+5481.04,Driggs Ave & Lorimer St,2025-10,2026-09,12
+5484.09,Allen St & Stanton St,2025-10,2026-09,12
+5489.03,Kent Ave & N 7 St,2025-09,2026-09,13
+5489.04,N 11 St & Kent Ave,2025-09,2026-09,13
+5489.06,N 9 St & Wythe Ave,2025-09,2026-09,13
+5492.05,Cleveland Pl & Spring St,2025-10,2026-09,12
+5500.02,Grand St & Greene St,2025-10,2026-09,12
+5501.06,Fresh Pond Rd & Flushing Ave,2025-10,2026-09,12
+5503.01,Morgan Ave & Lombardy St,2025-10,2026-09,12
+5504.05,72 Rd & 113 St,2026-07,2026-09,3
+5506.1,Ave D & E 8 St,2026-08,2026-08,1
+5506.10,Ave D & E 8 St,2025-10,2026-09,12
+5506.14,E 6 St & Ave D,2025-10,2026-09,12
+5509.02,Washington St & Laight St,2025-10,2026-09,12
+5510.02,57 Rd & 59 St,2025-10,2026-09,12
+5510.05,57 Rd & 58 St,2025-10,2026-09,12
+5513.11,Queens Blvd S & 71 Ave,2026-06,2026-09,4
+5515.02,E 2 St & Ave B,2025-09,2026-09,13
+5515.08,E 4 St & Ave B,2025-09,2026-09,13
+5520.09,N 15 St & Wythe Ave,2025-10,2026-09,12
+5523.02,Stanton St & Chrystie St,2025-10,2026-09,12
+5532.01,Mercer St & Spring St,2025-09,2026-09,13
+5539.06,Laight St & Hudson St,2025-10,2026-09,12
+5539.08,Varick St & Watts St,2025-10,2026-09,12
+5540.06,56 Dr & 61 St,2025-10,2026-09,12
+5542.04,Driggs Ave & N Henry St,2025-10,2026-09,12
+5543.03,71 Ave & 110 St,2026-06,2026-09,4
+5543.05,70 Rd & 112 St,2026-07,2026-09,3
+5545.01,E 7 St & Ave C,2025-09,2026-09,13
+5545.04,E 5 St & Ave C,2025-10,2026-09,12
+5548.01,58 St & 56 Dr,2025-10,2026-09,12
+5550.05,Bedford Ave & Nassau Ave,2025-10,2026-09,12
+5550.09,Leonard St & Nassau Ave,2025-09,2026-09,13
+5551.12,69 Ave & Queens Blvd N,2026-06,2026-09,4
+5551.14,Queens Blvd S & Yellowstone Blvd,2026-06,2026-09,4
+5553.03,E 3 St & 1 Ave,2025-09,2026-09,13
+5553.1,E 2 St & Ave A,2026-08,2026-08,1
+5553.10,E 2 St & Ave A,2025-09,2026-09,13
+5558.04,Wythe Ave & N 13 St,2025-09,2026-09,13
+5561.04,Mott St & Prince St,2025-09,2026-09,13
+5561.06,Lafayette St & Jersey St,2025-09,2026-06,10
+5561.08,Lafayette St & Jersey St,2026-07,2026-09,3
+5569.06,W Broadway & Spring St,2025-10,2026-09,12
+5569.07,W Broadway & Watts St,2025-09,2026-09,13
+5570.04,Grand Ave & Remsen Pl,2025-09,2026-09,13
+5572.07,Van Dam St & Meeker Ave,2025-10,2026-09,12
+5575.08,Ave D & E 12 St,2025-10,2026-09,12
+5575.13,Ave D & E 10 St,2025-09,2026-09,13
+5578.02,Watts St & Greenwich St,2025-09,2026-09,13
+5579.02,56 Dr & 59 St,2025-10,2026-09,12
+5579.04,55 Dr & Maurice Ave,2025-10,2026-09,12
+5581.01,Nassau Ave & Russell St,2025-09,2026-09,13
+5582.06,108 St & Jewel Ave,2026-06,2026-09,4
+5584.04,E 6 St & Ave B,2025-09,2026-09,13
+5584.05,E 7 St & Ave B,2025-10,2026-09,12
+5591.08,Booth St & 68 Dr,2026-06,2026-09,4
+5593.01,E 1 St & 1 Ave,2025-09,2026-09,13
+5593.02,E 2 St & 2 Ave,2025-10,2026-09,12
+5593.04,E 4 St & 2 Ave,2025-09,2026-09,13
+5600.01,Austin St & 66 Ave,2026-06,2026-09,4
+5602.06,Greene St & Prince St,2025-10,2026-09,12
+5610.09,6 Ave & Broome St,2025-10,2026-09,12
+5611.04,61 St & Borden Ave,2025-10,2026-08,11
+5611.05,63 St & Borden Ave,2025-10,2026-09,12
+5613.04,Kingsland Ave & Nassau Ave,2025-10,2026-09,11
+5614.03,113 St & Jewel Ave,2026-06,2026-09,4
+5616.01,E 9 St & Ave C,2025-09,2026-09,13
+5616.08,E 12 St & Ave C,2025-10,2026-09,12
+5623.03,Nassau Ave & Newell St,2025-09,2026-09,13
+5626.06,E 5 St & Ave A,2025-09,2026-09,13
+5626.07,E 7 St & Ave A,2025-09,2026-09,13
+5626.13,St Marks Pl & 1 Ave,2025-09,2026-09,12
+5626.15,1 Ave & E 6 St,2025-09,2026-09,13
+5633.04,Banker St & Meserole Ave,2025-10,2026-09,12
+5634.01,67 Ave & Queens Blvd S,2026-06,2026-09,4
+5634.03,Queens Blvd N & 67 Rd,2026-06,2026-09,4
+5636.11,Great Jones St,2025-09,2026-09,13
+5636.13,E 1 St & Bowery,2025-09,2026-09,13
+5644.05,W Broadway & W Houston St,2025-09,2026-09,13
+5653.12,Spring St & Hudson St,2025-09,2026-09,13
+5656.03,N Henry St & Norman Ave,2025-10,2026-09,11
+5657.06,68 Dr & 112 St,2026-06,2026-09,4
+5659.05,E 10 St & Ave A,2025-09,2026-09,13
+5659.11,E 11 St & Ave B,2025-10,2026-09,12
+5666.04,Meserole Ave & Manhattan Ave,2025-10,2026-09,12
+5666.11,Norman Ave & Leonard St,2025-10,2026-09,12
+5667.03,Yellowstone Blvd & 67 Rd,2026-06,2026-09,4
+5667.08,Yellowstone Blvd & 68 Ave,2026-06,2026-09,4
+5669.1,St Marks Pl & 2 Ave,2026-08,2026-08,1
+5669.10,St Marks Pl & 2 Ave,2025-09,2026-09,13
+5669.12,E 6 St & 2 Ave,2025-10,2026-09,12
+5676.04,Calyer St & West St,2025-10,2026-09,12
+5677.04,Queens Blvd S & 65 Rd,2026-06,2026-09,4
+5679.05,Mercer St & Bleecker St,2025-10,2026-09,12
+5679.08,Bleecker St & Crosby St,2025-10,2026-09,12
+5685.06,Austin St & 63 Dr,2026-07,2026-09,3
+5687.04,MacDougal St & Prince St,2025-09,2026-09,13
+5687.11,King St & Varick St,2025-10,2026-09,12
+5688.02,64 St & 53 Dr,2025-10,2026-09,12
+5696.03,Pier 40 - Hudson River Park,2025-10,2026-09,12
+5701.01,110 St & 68 Ave,2026-06,2026-09,4
+5703.13,Ave A & E 11 St,2025-10,2026-09,12
+5709.04,Lorimer St & Calyer St,2025-10,2026-09,12
+5710.04,66 Rd & 102 St,2026-06,2026-09,4
+5712.03,Cooper Square & Astor Pl,2025-09,2026-09,13
+5712.1,Lafayette St & Astor Pl,2026-09,2026-09,1
+5712.10,Lafayette St & Astor Pl,2026-07,2026-09,3
+5712.12,E 5 St & Cooper Sq,2025-09,2026-09,13
+5721.01,Sullivan St & Washington Sq,2025-09,2026-09,13
+5721.07,Thompson St & Bleecker St,2025-09,2026-09,13
+5721.14,LaGuardia Pl & W 3 St,2025-09,2026-09,13
+5730.08,Greenwich St & W Houston St,2025-09,2026-09,13
+5731.03,Maurice Ave & 53 Dr,2025-10,2026-09,12
+5736.09,E 14 St & Ave B,2025-10,2026-09,11
+5743.02,Calyer St & Jewel St,2025-10,2026-09,12
+5744.07,108 St & 66 Rd,2026-06,2026-09,4
+5746.02,E 10 St & 2 Ave,2025-09,2026-09,11
+5746.14,E 11 St & 1 Ave,2025-09,2026-09,13
+5752.07,Milton St & Franklin St,2025-10,2026-09,12
+5752.09,Greenpoint Ave & West St,2025-09,2026-09,12
+5753.02,99 St & 65 Rd,2026-06,2026-09,4
+5755.01,Washington Pl & Broadway,2025-09,2026-09,13
+5755.14,University Pl & E 8 St,2025-09,2026-09,13
+5755.15,Washington Pl & Greene St,2025-10,2026-09,12
+5761.05,Queens Blvd N & 63 Rd,2026-06,2026-09,4
+5761.06,63 Dr & Booth St,2026-06,2026-09,4
+5763.03,Carmine St & 6 Ave,2025-09,2026-09,13
+5764.02,65 Pl & 53 Ave,2025-10,2026-08,11
+5769.06,Ave C & E 16 St,2025-10,2026-09,12
+5772.05,Morton St & Greenwich St,2025-09,2026-09,13
+5777.03,112 St & 67 Rd,2026-06,2026-09,4
+5779.08,1 Ave & E 16 St,2025-10,2026-09,12
+5779.09,E 13 St & Ave A,2025-09,2026-09,13
+5779.1,E 14 St & 1 Ave,2026-08,2026-08,1
+5779.10,E 14 St & 1 Ave,2025-10,2026-09,12
+5779.11,Ave A & E 14 St,2025-09,2026-09,13
+5785.05,Greenpoint Ave & Manhattan Ave,2025-10,2026-09,11
+5785.10,Kent St & McGuinness Blvd,2025-10,2026-09,12
+5786.02,Yellowstone Blvd & 65 Ave,2026-06,2026-09,4
+5788.12,E 12 St & 3 Ave,2025-10,2026-09,12
+5788.13,Lafayette St & E 8 St,2025-10,2026-04,7
+5788.15,4 Ave & E 12 St,2025-10,2026-09,10
+5788.16,E 11 St & 3 Ave,2025-09,2026-09,13
+5794.05,India St Pier,2025-10,2026-09,12
+5795.07,98 St & 64 Rd,2026-06,2026-09,4
+5797.01,MacDougal St & Washington Sq,2025-10,2026-09,12
+5803.03,62 Ave & Queens Blvd,2026-06,2026-09,4
+5805.05,Barrow St & Hudson St,2025-10,2026-09,12
+5805.07,7 Ave S & Bleecker St,2025-09,2026-09,13
+5806.01,53 Ave & 62 St,2025-10,2026-09,12
+5818.07,110 St & 66 Rd,2026-06,2026-09,4
+5820.08,E 13 St & 2 Ave,2025-09,2026-09,13
+5826.02,India St & Manhattan Ave,2025-10,2026-09,12
+5827.01,63 Dr & 102 St,2026-06,2026-09,4
+5829.12,E 11 St & Broadway,2026-03,2026-09,7
+5836.08,62 Dr & 97 St,2026-06,2026-09,4
+5836.09,62 Dr & 97 Pl,2026-06,2026-09,4
+5838.09,Washington Pl & 6 Ave,2025-09,2026-09,13
+5845.02,Woodhaven Blvd & Hoffman Dr,2025-10,2026-09,12
+5847.01,Christopher St & Greenwich St,2025-09,2026-06,10
+5847.06,W 10 St & Washington St,2026-04,2026-09,6
+5847.08,Washington St & Barrow St,2025-09,2026-09,13
+5847.09,Washington St & W 10 St,2025-09,2026-04,8
+5847.10,Greenwich St & Christopher St,2026-07,2026-09,3
+5851.01,Greenpoint Ave & Monitor St,2025-10,2026-09,12
+5854.09,1 Ave & E 18 St,2025-09,2026-09,13
+5854.10,Stuyvesant Walk & 1 Ave Loop,2025-10,2026-09,12
+5860.02,Green St & McGuinness Blvd,2025-10,2026-09,12
+5861.04,64 Ave & 108 St,2026-06,2026-09,4
+5863.07,E 15 St & 3 Ave,2025-09,2026-09,13
+5869.04,Huron St & Franklin St,2025-10,2026-09,11
+5870.05,63 Ave & 99 St,2026-06,2026-09,4
+5872.08,E 10 St & 5 Ave,2025-09,2026-09,13
+5872.10,E 9 St & 5 Ave,2025-09,2026-03,7
+5878.02,60 Ave & Junction Blvd,2025-10,2026-09,12
+5880.02,W 4 St & 7 Ave S,2025-09,2026-09,13
+5881.01,Tyler Ave & Maurice Ave,2025-10,2026-09,12
+5883.08,Review Ave & Greenpoint Ave,2025-10,2026-09,12
+5886.13,E 20 St & FDR Dr,2025-09,2026-09,13
+5887.03,Queens Blvd & 56 Ave,2025-10,2026-09,12
+5894.01,64 Rd & Grand Central Pkwy,2026-06,2026-09,4
+5896.01,E 17 St & 2 Ave,2025-09,2026-09,13
+5902.07,Eagle St & Manhattan Ave,2025-10,2026-09,12
+5903.06,108 St & 62 Dr,2026-06,2026-09,4
+5905.12,Broadway & E 14 St,2025-10,2026-09,12
+5905.14,University Pl & E 14 St,2025-09,2026-09,13
+5914.03,W 11 St & 6 Ave,2025-09,2026-09,13
+5914.08,Greenwich Ave & Charles St,2025-10,2026-09,12
+5917.02,Bradley Ave & Greenpoint Ave,2025-10,2026-09,12
+5920.03,94 St & 57 Ave,2025-10,2026-09,12
+5922.04,Greenwich St & Perry St,2025-10,2026-09,12
+5922.07,Perry St & Bleecker St,2025-10,2026-09,12
+5922.08,Bank St & Hudson St,2025-10,2026-09,12
+5923.02,51 Ave & 61 St,2025-10,2026-09,12
+5929.01,E 23 St & 1 Ave,2025-09,2026-09,13
+5929.07,E 23 St & FDR Dr,2025-10,2026-09,12
+5930.02,Queens Blvd & Broadway,2025-09,2026-09,13
+5936.06,62 Dr & 110 St,2026-06,2026-09,4
+5938.01,E 19 St & 3 Ave,2025-09,2026-09,13
+5938.11,E 16 St & Irving Pl,2025-10,2026-09,12
+5944.01,Franklin St & Dupont St,2025-10,2026-09,12
+5945.01,60 Ave & Otis Ave,2025-10,2026-09,12
+5945.03,62 Ave & 102 St,2026-06,2026-09,4
+5947.04,W 13 St & 5 Ave,2025-09,2026-09,13
+5947.06,E 15 St & 5 Ave,2025-09,2026-09,13
+5953.03,97 St & 57 Ave,2025-10,2026-09,12
+5955.12,Perry St & Greenwich Ave,2025-09,2026-09,13
+5956.04,64 St & 51 Ave,2025-10,2026-09,12
+5956.05,50 Ave & 65 St,2025-10,2026-09,12
+5962.04,56 Ave & 92 St,2025-09,2026-09,13
+5964.01,Bank St & Washington St,2025-10,2026-09,12
+5971.08,E 20 St & 2 Ave,2025-09,2026-09,13
+5971.09,E 22 St & 2 Ave,2025-09,2026-09,13
+5977.01,McGuinness Blvd & Eagle St,2025-09,2026-09,13
+5980.1,E 17 St & Broadway,2026-08,2026-08,1
+5980.10,E 17 St & Broadway,2025-10,2026-09,12
+5980.11,Broadway & E 19 St,2025-10,2026-09,12
+5983.04,43 St & 50 Ave,2025-10,2026-09,12
+5987.03,99 St & 58 Ave,2025-10,2026-09,12
+5989.02,W 15 St & 6 Ave,2025-09,2026-09,13
+5992.02,36 St & Hunters Point Ave,2025-10,2026-09,12
+5995.07,56 Ave & Junction Blvd,2025-10,2026-09,12
+5997.10,W 12 St & Hudson St,2025-10,2026-09,12
+5998.09,61 St & Laurel Hill Blvd,2025-10,2026-09,12
+6001.01,Borden Ave & Review Ave,2025-10,2026-09,12
+6004.06,E 27 St & 1 Ave,2025-09,2026-09,13
+6004.07,E 25 St & 1 Ave,2025-10,2026-09,12
+6005.04,55 Ave & 90 St,2025-10,2026-09,12
+6011.04,Grand Central Pkwy & 62 Dr,2026-06,2026-09,4
+6013.12,Gramercy Park N & Gramercy Park E,2025-10,2026-09,12
+6014.01,St James Ave & 51 Ave,2025-10,2026-09,12
+6016.06,48 St & 50 Ave,2025-10,2026-09,12
+6019.04,Ash St & Manhattan Ave,2025-10,2026-06,9
+6019.08,Manhattan Ave & Commercial St,2026-08,2026-09,2
+6020.02,Waldron St & 108 St,2025-10,2026-09,12
+6022.04,E 16 St & 5 Ave,2025-10,2026-09,12
+6025.08,39 St & 50 Ave,2025-10,2026-09,12
+6028.01,57 Ave & 98 Pl,2025-10,2026-09,12
+6030.04,W 13 St & 7 Ave,2025-10,2026-09,12
+6030.06,W 15 St & 7 Ave,2025-10,2026-06,9
+6033.01,31 Pl & Hunters Point Ave,2025-10,2026-09,12
+6037.02,53 Ave & 94 St,2025-10,2026-09,12
+6039.06,Washington St & Gansevoort St,2025-10,2026-09,12
+6046.02,E 25 St & 2 Ave,2025-09,2026-09,13
+6047.03,51 Ave & Van Loon St,2025-10,2026-09,12
+6053.01,Corona Ave & 111 St,2025-10,2026-09,12
+6055.08,E 20 St & Park Ave,2025-09,2026-09,13
+6056.02,Queens Blvd & Albion Ave,2025-10,2026-09,12
+6058.08,44 St & 48 Ave,2025-10,2026-09,12
+6062.03,103 St & Martense Ave,2025-10,2026-09,12
+6064.08,W 18 St & 6 Ave,2025-10,2026-09,12
+6067.01,48 Ave & 37 St,2025-10,2026-09,12
+6070.05,55 Ave & 97 Pl,2025-10,2026-09,12
+6072.06,Greenwich Ave & 8 Ave,2025-10,2026-09,12
+6072.11,8 Ave & W 16 St,2025-10,2026-09,12
+6072.16,Gansevoort St & Hudson St,2025-10,2026-09,12
+6076.02,30 St & 48 Ave,2025-10,2026-09,12
+6079.03,1 Ave & E 30 St,2025-10,2026-09,12
+6080.07,90 St & 51 Ave,2025-10,2026-09,12
+6086.02,Borden Ave & 25 St,2025-10,2026-09,12
+6089.07,Lexington Ave & E 24 St,2025-09,2026-09,13
+6089.08,Lexington Ave & E 26 St,2025-09,2026-09,13
+6089.11,E 26 St & 3 Ave,2025-09,2026-09,13
+6090.03,South Railroad Ave & Broadway,2025-10,2026-09,12
+6092.01,47 Ave & 48 St,2025-10,2026-09,12
+6096.01,Van Cleef St & 108 St,2025-10,2026-09,12
+6098.02,W 20 St & 5 Ave,2025-10,2026-09,11
+6098.1,Broadway & E 21 St,2026-08,2026-08,1
+6098.10,Broadway & E 21 St,2025-10,2026-09,12
+6099.02,76 St & 45 Ave,2025-10,2026-09,12
+6101.11,48 Ave & 41 St,2025-10,2026-09,12
+6104.01,55 Ave & Center Blvd,2025-10,2026-09,12
+6105.02,100 St & Lewis Ave,2025-10,2026-09,12
+6107.08,W 17 St & 7 Ave,2025-09,2026-09,13
+6108.03,69 St & 43 Ave,2025-10,2026-09,12
+6110.01,34 St & 48 Ave,2025-10,2026-09,12
+6113.07,51 Ave & Junction Blvd,2025-10,2026-09,12
+6115.06,Hudson St & W 13 St,2025-10,2026-09,12
+6115.09,W 15 St & 10 Ave,2025-10,2026-05,8
+6116.03,61 St & Queens Blvd,2025-10,2026-09,12
+6119.01,49 Ave & 27 St,2025-10,2026-09,12
+6122.09,2 Ave & E 29 St,2025-09,2026-09,13
+6123.02,Corona Ave & 90 St,2026-01,2026-09,9
+6128.04,49 Ave & 21 St,2025-10,2026-09,12
+6131.1,E 24 St & Park Ave S,2025-10,2026-09,12
+6131.12,Madison Ave & E 26 St,2025-10,2026-09,12
+6131.13,E 27 St & Park Ave S,2025-09,2026-09,13
+6132.01,82 St & Broadway,2025-10,2026-09,6
+6134.03,Greenpoint Ave & 47 St,2025-10,2026-09,12
+6134.13,44 St & Greenpoint Ave,2025-10,2026-09,12
+6137.04,5 St & 51 Ave,2025-10,2026-09,12
+6138.02,Martense Ave & 108 St,2025-10,2026-09,12
+6138.07,108 St & 52 Ave,2025-10,2026-09,12
+6140.05,W 21 St & 6 Ave,2025-09,2026-09,13
+6141.02,72 St & Woodside Ave,2025-09,2026-09,13
+6143.01,36 St & 47 Ave,2025-10,2026-09,12
+6143.05,39 St & 47 Ave,2025-10,2026-09,12
+6146.01,99 St & 50 Ave,2025-10,2026-09,12
+6148.02,W 17 St & 8 Ave,2025-09,2026-09,13
+6149.02,65 Pl & Woodside Ave,2025-10,2026-09,12
+6151.03,47 Ave & 31 St,2025-10,2026-09,12
+6155.03,Corona Ave & 92 St,2025-10,2026-09,12
+6157.04,10 Ave & W 14 St,2025-09,2026-09,13
+6158.02,Queens Blvd & 56 St,2025-10,2026-09,12
+6158.06,57 St & 43 Ave,2025-10,2026-09,12
+6164.09,Lexington Ave & E 29 St,2025-09,2026-09,13
+6165.06,Whitney Ave & Ketcham Pl,2025-10,2026-09,12
+6167.03,51 St & Queens Blvd,2025-10,2026-09,12
+6170.02,Vernon Blvd & 50 Ave,2025-10,2026-09,12
+6170.09,Jackson Ave & 49 Ave,2025-09,2026-04,8
+6170.1,Jackson Ave & 50 Ave,2026-09,2026-09,1
+6170.10,Jackson Ave & 50 Ave,2026-06,2026-09,4
+6171.02,111 St & 53 Ave,2025-10,2026-09,12
+6173.08,Broadway & W 25 St,2025-10,2026-09,12
+6174.03,79 St & Woodside Ave,2025-10,2026-09,12
+6176.11,40 St & Queens Blvd,2025-10,2026-09,12
+6179.07,Center Blvd & 51 Ave,2025-10,2026-09,12
+6180.05,51 Ave & Alstyne Ave,2025-10,2026-03,6
+6182.02,W 20 St & 7 Ave,2025-10,2026-09,12
+6183.03,Woodside Ave & 69 St,2025-10,2026-09,12
+6185.04,33 St & 47 Ave,2025-10,2026-09,12
+6185.07,33 St & Queens Blvd,2025-10,2026-09,12
+6188.04,Corona Ave & 98 St,2025-10,2026-09,12
+6190.03,W 18 St & 9 Ave,2025-10,2026-09,11
+6190.08,9 Ave & W 18 St,2025-09,2026-09,11
+6191.04,62 St & 43 Ave,2025-10,2026-09,12
+6191.06,61 St & Woodside Ave,2025-10,2026-09,12
+6194.06,29 St & Skillman Ave,2025-10,2026-09,12
+6197.08,E 33 St & 1 Ave,2025-09,2026-09,13
+6197.11,2 Ave & E 31 St,2025-09,2026-09,13
+6198.03,Forley St & Lamont Ave,2025-10,2026-09,11
+6200.03,53 St & Roosevelt Ave,2025-10,2026-09,10
+6203.02,Jackson Ave & 46 Rd,2025-10,2026-09,12
+6206.08,E 30 St & Park Ave S,2025-10,2026-09,12
+6207.06,Judge St & Britton Ave,2025-10,2026-09,12
+6209.05,43 Ave & 47 St,2025-10,2026-09,12
+6209.08,46 St & Queens Blvd,2025-10,2026-09,12
+6212.04,48 Ave & 5 St,2025-10,2026-09,12
+6212.08,Vernon Blvd & 47 Rd,2025-10,2026-09,12
+6215.04,W 25 St & 6 Ave,2025-10,2026-09,12
+6215.07,W 27 St & 6 Ave,2025-10,2026-09,12
+6216.01,74 St & Woodside Ave,2025-10,2026-09,12
+6218.04,39 St & Queens Blvd,2025-10,2026-09,12
+6222.04,Corona Ave & 102 St,2025-10,2026-09,12
+6224.03,W 22 St & 8 Ave,2025-09,2026-09,13
+6224.05,W 20 St & 8 Ave,2025-09,2026-09,13
+6224.06,8 Ave & W 24 St,2025-09,2026-09,13
+6225.03,41 Ave & 67 St,2025-10,2026-09,12
+6227.02,31 St & Thomson Ave,2025-09,2026-09,13
+6230.02,1 Ave & E 38 St,2025-10,2026-09,12
+6230.04,FDR Drive & E 35 St,2025-10,2026-09,12
+6231.01,46 Ave & Junction Blvd,2025-10,2026-09,12
+6233.04,Pier 61 at Chelsea Piers,2025-10,2026-09,12
+6233.05,W 16 St & The High Line,2025-09,2026-09,13
+6233.10,10 Ave & W 18 St,2026-09,2026-09,1
+6233.11,W 19 St & 11 Ave,2026-07,2026-09,3
+6234.03,Woodside Ave & Roosevelt Ave,2025-10,2026-09,12
+6234.04,Woodside Ave & 60 St,2025-10,2026-09,12
+6237.01,47 Ave & Skillman Ave,2025-10,2026-09,12
+6239.08,E 31 St & 3 Ave,2025-10,2026-09,12
+6240.05,Elmhurst Ave & Forley St,2025-10,2026-09,12
+6242.10,51 St & 43 Ave,2025-10,2026-09,12
+6245.08,46 Rd & 11 St,2025-09,2026-09,13
+6248.08,5 Ave & E 30 St,2025-10,2026-09,12
+6249.02,41 Ave & 80 St,2025-10,2026-09,12
+6251.06,43 Ave & 42 St,2026-04,2026-09,6
+6254.06,Center Blvd & 48 Ave,2025-10,2026-09,12
+6255.02,49 Ave & 108 St,2025-10,2026-09,12
+6257.03,W 24 St & 7 Ave,2025-10,2026-09,12
+6257.06,W 27 St & 7 Ave,2025-10,2026-09,12
+6258.02,72 St & Broadway,2025-10,2026-09,12
+6258.03,72 St & 41 Ave,2025-10,2026-09,12
+6260.04,36 St & Queens Blvd,2025-10,2026-09,12
+6264.06,National St & 45 Ave,2025-10,2026-09,12
+6266.06,9 Ave & W 22 St,2025-10,2026-09,9
+6267.08,65 St & Roosevelt Ave,2025-10,2026-09,12
+6273.03,Case St & 94 St,2025-10,2026-09,12
+6276.02,Woodside Ave & 55 St,2025-10,2026-09,12
+6276.05,Skillman Ave & 54 St,2025-10,2026-09,12
+6278.05,Davis St & Jackson Ave,2025-09,2026-09,13
+6280.12,E 32 St & Park Ave,2025-10,2026-09,12
+6280.13,E 33 St & Park Ave,2026-04,2026-09,6
+6281.01,Gleane St & Britton Ave,2025-10,2026-09,12
+6283.05,48 St & Skillman Ave,2025-10,2026-09,12
+6286.02,46 Ave & 5 St,2025-10,2026-09,12
+6287.02,111 St & 49 Ave,2025-10,2026-09,12
+6289.06,Broadway & W 29 St,2025-09,2026-09,13
+6290.06,41 Ave & 77 St,2025-10,2026-09,12
+6290.13,79 St & Roosevelt Ave,2025-10,2026-09,12
+6292.03,43 Ave & 40 St,2025-10,2026-09,10
+6295.07,47 Ave & 104 St,2025-10,2026-09,11
+6297.02,W 26 St & 8 Ave,2026-07,2026-09,3
+6297.07,8 Ave & W 27 St,2025-09,2026-09,13
+6297.08,W 25 St & 8 Ave,2025-10,2026-07,10
+6298.04,69 St & 38 Ave,2025-10,2026-09,12
+6300.04,Skillman Ave & 43 Ave,2025-10,2026-09,11
+6303.02,1 Ave & E 42 St,2025-10,2026-09,12
+6304.04,98 St & 41 Ave,2025-10,2026-09,12
+6306.01,W 20 St & 10 Ave,2025-09,2026-09,13
+6306.06,W 22 St & 10 Ave,2025-09,2026-09,13
+6306.07,W 20 St & 11 Ave,2025-10,2026-07,10
+6307.07,61 St & 39 Ave,2025-10,2026-09,12
+6310.06,27 St & Hunter St,2025-09,2026-09,13
+6313.1,Lexington Ave & E 36 St,2026-08,2026-09,2
+6313.10,Lexington Ave & E 36 St,2025-10,2026-09,12
+6314.02,Elmhurst Ave & Roosevelt Ave,2025-10,2026-09,12
+6314.09,Benham St & Roosevelt Ave,2025-10,2026-09,12
+6316.05,39 Dr & 52 St,2025-10,2026-09,12
+6319.01,45 Rd & 11 St,2025-09,2026-09,13
+6319.03,44 Dr & 21 St,2025-10,2026-09,12
+6319.04,11 St & 44 Rd,2025-10,2026-09,12
+6319.07,45 Ave & 21 St,2025-10,2026-09,12
+6322.01,E 33 St & 5 Ave,2025-10,2026-09,12
+6323.04,84 St & Roosevelt Ave,2025-09,2026-09,13
+6323.11,Ithaca St & Baxter Ave,2025-10,2026-09,12
+6325.01,43 St & Skillman Ave,2025-10,2026-09,7
+6329.06,47 Ave & 109 St,2025-10,2026-09,12
+6331.01,W 31 St & 7 Ave,2025-09,2026-09,13
+6332.06,74 St & 37 Ave,2025-09,2026-09,13
+6332.09,75 St & Roosevelt Ave,2026-08,2026-09,2
+6332.10,Broadway & 74 St,2025-09,2026-08,12
+6334.03,Skillman Ave & Honeywell St,2025-10,2026-09,11
+6337.09,103 St & 41 Ave,2025-10,2026-09,12
+6339.06,W 25 St & 9 Ave,2025-10,2026-09,12
+6340.09,37 Ave & 63 St,2025-10,2026-09,12
+6345.08,E 39 St & 2 Ave,2026-09,2026-09,1
+6346.07,Warren St & Roosevelt Ave,2025-10,2026-09,12
+6349.03,39 Ave & 56 St,2025-10,2026-09,12
+6352.01,44 Dr & Jackson Ave,2025-10,2026-09,12
+6356.01,87 St & Roosevelt Ave,2025-10,2026-09,12
+6358.05,48 St & Barnett Ave,2025-10,2026-09,12
+6361.03,9 St & 44 Rd,2025-10,2026-09,12
+6364.07,6 Ave & W 33 St,2025-10,2026-09,12
+6364.10,6 Ave & W 34 St,2025-09,2026-09,13
+6365.1,79 St & 37 Ave,2026-08,2026-08,1
+6365.10,79 St & 37 Ave,2025-10,2026-09,12
+6371.03,42 Ave & 108 St,2025-10,2026-09,12
+6373.07,W 30 St & 8 Ave,2025-10,2026-09,12
+6374.05,71 St & 37 Ave,2025-10,2026-09,12
+6379.03,1 Ave & E 44 St,2025-09,2026-09,13
+6380.10,39 Ave & 99 St,2025-10,2026-09,12
+6382.05,W 26 St & 10 Ave,2025-10,2026-09,12
+6383.06,60 St & 37 Ave,2025-10,2026-09,12
+6389.09,E 39 St & Lexington Ave,2025-10,2026-09,12
+6390.05,93 St & Roosevelt Ave,2025-10,2026-09,12
+6392.02,39 Ave & 54 St,2025-10,2026-09,12
+6395.01,21 St & 43 Ave,2025-10,2026-09,12
+6398.06,W 37 St & 5 Ave,2025-10,2026-09,12
+6398.08,E 35 St & Madison Ave,2025-10,2026-09,12
+6399.06,86 St & 37 Ave,2025-10,2026-09,12
+6401.01,43 St & 37 Ave,2025-10,2026-09,12
+6401.03,39 Ave & 45 St,2025-10,2026-09,12
+6405.03,43 Ave & 111 St,2025-10,2026-09,12
+6408.08,75 St & 35 Ave,2025-10,2026-09,12
+6414.07,Roosevelt Ave & 104 St,2025-10,2026-09,12
+6416.06,W 29 St & 9 Ave,2025-10,2026-09,12
+6417.04,65 St & 35 Ave,2025-10,2026-09,11
+6417.11,65 St & Broadway,2025-09,2026-09,13
+6422.08,E 43 St & 2 Ave,2025-09,2026-09,13
+6422.09,E 44 St & 2 Ave,2025-09,2026-09,13
+6423.03,99 St & 38 Ave,2025-10,2026-09,12
+6425.04,11 Ave & W 27 St,2025-10,2026-09,12
+6426.05,57 St & 37 Ave,2025-10,2026-09,12
+6429.01,Queens Plaza N & Crescent St,2026-08,2026-09,2
+6429.01,Queens Plaza North & Crescent St,2025-09,2026-07,11
+6432.08,Park Ave & E 41 St,2025-10,2026-09,12
+6432.09,Park Ave & E 42 St,2025-09,2026-09,13
+6432.11,E 40 St & Park Ave,2025-10,2026-09,12
+6432.15,Park Ave & E 40 St,2025-10,2026-09,12
+6433.01,92 St & 37 Ave,2025-10,2026-09,12
+6435.02,48 St & 37 Ave,2025-10,2026-09,12
+6435.03,50 St & Barnett Ave,2025-10,2026-09,12
+6438.05,11 St & 43 Ave,2025-10,2026-09,12
+6441.02,Broadway & W 37 St,2025-10,2026-09,12
+6441.06,W 37 St & Broadway,2025-10,2026-09,12
+6441.11,Broadway & W 36 St,2026-05,2026-09,5
+6442.08,81 St & 35 Ave,2025-10,2026-09,12
+6448.07,111 St & Roosevelt Ave,2025-10,2026-09,12
+6450.05,8 Ave & W 31 St,2025-09,2026-09,13
+6450.12,8 Ave & W 33 St,2025-09,2026-09,13
+6451.07,34 Ave & 74 St,2025-10,2026-09,12
+6453.02,34 St & 38 Ave,2025-10,2026-09,12
+6457.06,104 St & 38 Ave,2025-10,2026-09,12
+6459.04,10 Ave & W 28 St,2025-10,2026-09,12
+6459.07,W 30 St & 10 Ave,2025-09,2026-09,13
+6460.06,62 St & 34 Ave,2025-10,2026-09,12
+6462.05,40 Ave & Crescent St,2025-10,2026-09,12
+6462.19,28 St & 41 Ave,2025-10,2026-09,12
+6464.08,E 45 St & 3 Ave,2025-10,2026-09,12
+6464.09,E 44 St & Lexington Ave,2025-09,2026-09,13
+6465.04,95 St & 35 Ave,2025-10,2026-09,12
+6468.01,54 St & 37 Ave,2025-10,2026-09,12
+6471.02,21 St & Queens Plaza N,2026-08,2026-09,2
+6471.02,21 St & Queens Plaza North,2025-10,2026-07,10
+6474.11,E 40 St & 5 Ave,2025-10,2026-09,12
+6475.07,86 St & 35 Ave,2025-10,2026-09,12
+6483.06,W 36 St & 7 Ave,2025-10,2026-09,12
+6486.07,38 St & Northern Blvd,2025-10,2026-09,12
+6490.02,108 St & 39 Ave,2025-10,2026-09,12
+6492.04,W 33 St & 10 Ave,2025-09,2026-09,13
+6492.08,9 Ave & W 33 St,2025-09,2026-09,13
+6493.03,34 Ave & 71 St,2025-10,2026-09,12
+6495.17,31 St & Northern Blvd,2025-09,2026-09,13
+6498.09,E 47 St & 1 Ave,2025-09,2026-09,13
+6498.1,E 47 St & 2 Ave,2026-08,2026-09,2
+6498.10,E 47 St & 2 Ave,2025-09,2026-09,13
+6499.06,100 St & 37 Ave,2025-10,2026-09,12
+6502.01,55 St & Northern Blvd,2025-10,2026-09,12
+6505.01,24 St & 41 Ave,2025-10,2026-09,12
+6509.07,92 St & 35 Ave,2025-10,2026-08,11
+6511.03,50 St & Northern Blvd,2025-09,2026-09,13
+6514.08,Vernon Blvd & 41 Rd,2025-10,2026-09,12
+6515.01,Mets Plaza at Citi Field,2025-09,2026-09,13
+6517.08,W 42 St & 6 Ave,2025-10,2026-09,12
+6517.08_,W 42 St & 6 Ave,2025-10,2026-09,11
+6518.13,34 Ave & 83 St,2025-10,2026-09,12
+6520.06,43 St & 35 Ave,2025-10,2026-09,12
+6520.07,42 Pl & Northern Blvd,2025-10,2026-09,12
+6524.01,114 St & 39 Ave,2025-10,2026-09,12
+6524.09,37 Ave & 113 St,2025-10,2026-09,12
+6526.01,W 35 St & 8 Ave,2025-10,2026-09,12
+6526.05,8 Ave & W 38 St,2025-09,2026-09,13
+6527.07,75 St & Northern Blvd,2025-10,2026-09,12
+6529.02,37 Ave & 35 St,2025-10,2026-09,12
+6532.06,E 51 St & 1 Ave,2025-09,2026-09,13
+6533.02,37 Ave & 106 St,2025-10,2026-09,12
+6535.04,W 34 St & Hudson Blvd E,2025-10,2026-09,12
+6535.05,10 Ave & W 34 St,2026-01,2026-09,9
+6536.02,62 St & Northern Blvd,2025-10,2026-09,12
+6538.11,38 Ave & 29 St,2025-10,2026-09,12
+6541.03,E 48 St & 3 Ave,2025-10,2026-09,11
+6542.05,99 St & 35 Ave,2025-10,2026-09,12
+6545.07,Broadway & 51 St,2025-10,2026-09,12
+6551.02,W 44 St & 5 Ave,2025-10,2026-09,12
+6551.11,E 43 St & Madison Ave,2025-09,2026-09,13
+6551.16,E 46 St & Madison Ave,2025-10,2026-09,12
+6552.07,34 Ave & 89 St,2025-10,2026-09,12
+6554.05,34 Ave & 48 St,2025-09,2026-09,13
+6560.01,Broadway & W 41 St,2025-11,2026-09,10
+6560.14,W 40 St & 7 Ave,2025-10,2026-09,12
+6560.15,Broadway & W 38 St,2025-09,2026-09,13
+6561.01,81 St & 34 Ave,2025-10,2026-09,12
+6563.12,35 Ave & 37 St,2025-09,2026-09,13
+6566.01,Southpoint Park,2025-10,2026-09,12
+6567.03,111 St & 37 Ave,2025-10,2026-09,12
+6569.07,W 36 St & 9 Ave,2025-09,2026-09,13
+6569.09,W 35 St & 9 Ave,2025-10,2026-09,12
+6569.09_,W 35 St & 9 Ave,2025-10,2026-09,12
+6570.06,72 St & Northern Blvd,2025-10,2026-09,12
+6572.08,36 Ave & 31 St,2025-10,2026-09,12
+6575.03,E 51 St & 2 Ave,2025-09,2026-09,10
+6576.07,102 St & 34 Ave,2025-10,2026-09,12
+6578.01,W 34 St & 11 Ave,2025-10,2026-09,12
+6579.03,58 St & 32 Ave,2025-10,2026-09,12
+6581.14,24 St & 38 Ave,2025-10,2026-09,5
+6584.12,E 47 St & Park Ave,2025-10,2026-09,12
+6585.04,94 St & Northern Blvd,2026-08,2026-09,2
+6585.11,34 Ave & Junction Blvd,2025-10,2026-09,12
+6587.04,Broadway & 49 St,2025-10,2026-09,12
+6593.14,W 43 St & 6 Ave,2025-10,2026-09,12
+6593.15,6 Ave & W 45 St,2025-10,2026-09,12
+6594.02,85 St & Northern Blvd,2025-10,2026-09,12
+6596.10,34 Ave & 45 St,2025-09,2026-09,13
+6599.01,Roosevelt Island Tramway,2025-09,2026-09,13
+6602.03,W 41 St & 8 Ave,2025-09,2026-09,13
+6602.05,W 42 St & 8 Ave,2025-09,2026-09,13
+6603.06,32 Ave & 77 St,2025-10,2026-09,12
+6603.07,78 St & Northern Blvd,2025-10,2026-09,12
+6605.08,34 St & 35 Ave,2025-10,2026-09,12
+6608.09,E 54 St & 1 Ave,2025-09,2026-09,13
+6609.03,34 Ave & 108 St,2025-10,2026-09,12
+6611.02,W 37 St & 10 Ave,2025-10,2026-09,12
+6611.07,Hudson Blvd W & W 36 St,2025-10,2026-09,12
+6612.09,71 St & 32 Ave,2025-10,2026-09,12
+6614.01,28 St & 36 Ave,2025-10,2026-09,12
+6617.02,E 53 St & 3 Ave,2025-10,2026-09,12
+6617.09,E 53 St & Lexington Ave,2025-10,2026-09,12
+6618.02,100 St & Northern Blvd,2025-10,2026-09,12
+6621.06,31 Ave & 57 St,2025-10,2026-09,12
+6626.01,E 48 St & 5 Ave,2025-10,2026-09,12
+6626.11,W 48 St &  Rockefeller Plaza,2025-10,2026-07,10
+6626.11,W 48 St & Rockefeller Plaza,2026-08,2026-09,2
+6627.12,93 St & Northern Blvd,2025-10,2026-07,10
+6629.06,48 St & Broadway,2025-09,2026-09,13
+6633.01,Shea Rd & Boat Basin Pl,2025-10,2026-09,12
+6636.04,32 Ave & 84 St,2025-10,2026-09,12
+6638.08,34 Ave & 38 St,2025-09,2026-09,13
+6642.08,34 Ave & 113 St,2025-10,2026-09,12
+6644.04,W 39 St & 9 Ave,2026-01,2026-09,9
+6644.07,W 42 St & Dyer Ave,2025-09,2026-09,13
+6644.08,9 Ave & W 39 St,2025-09,2026-01,5
+6645.06,32 Ave & 75 St,2025-10,2026-09,12
+6650.07,E 55 St & 2 Ave,2025-09,2026-09,13
+6651.01,104 St & Northern Blvd,2025-10,2026-09,12
+6654.05,31 Ave & 61 St,2025-10,2026-09,12
+6656.05,21 St & 38 Ave,2025-10,2026-09,12
+6659.01,E 51 St & Lexington Ave,2025-10,2026-09,12
+6659.03,E 53 St & Madison Ave,2025-10,2026-09,12
+6659.09,Madison Ave & E 51 St,2025-10,2026-09,12
+6659.1,E 50 St & Park Ave,2026-08,2026-08,1
+6659.10,E 50 St & Park Ave,2025-10,2026-09,12
+6660.05,99 St & 32 Ave,2025-10,2026-09,12
+6660.07,96 St & Northern Blvd,2025-10,2026-09,12
+6662.01,49 St & 31 Ave,2025-10,2026-09,12
+6662.09,51 St & Hobart St,2025-10,2026-09,12
+6664.05,40 Ave & 9 St,2025-10,2026-09,12
+6667.12,W 47 St & 6 Ave,2025-09,2026-09,13
+6668.06,90 St & 32 Ave,2025-10,2026-09,12
+6670.03,43 St & Broadway,2025-09,2026-09,13
+6676.02,W 45 St & 8 Ave,2025-09,2026-09,13
+6677.03,32 Ave & 81 St,2025-10,2026-09,12
+6679.11,35 St & 34 Ave,2025-10,2026-09,12
+6682.03,E 58 St & 1 Ave (NE Corner),2025-10,2026-09,12
+6682.08,E 60 St & York Ave,2025-09,2026-09,13
+6683.01,112 St & Northern Blvd,2025-10,2026-09,12
+6686.07,72 St & 31 Ave,2025-09,2026-09,13
+6688.01,Crescent St & 35 Ave,2025-10,2026-09,12
+6691.11,E 56 St & 3 Ave,2025-09,2026-09,13
+6692.03,104 St & 32 Ave,2025-10,2026-09,12
+6700.01,W 52 St & 5 Ave,2025-10,2026-09,12
+6700.14,W 51 St & Rockefeller Plaza,2025-10,2026-09,12
+6701.05,Jackson Mill Rd & 93 St,2025-10,2026-09,12
+6703.06,46 St & 30 Rd,2025-10,2026-09,12
+6708.04,Broadway & W 48 St,2025-10,2026-09,12
+6709.01,31 Ave & 84 St,2025-10,2026-09,12
+6709.05,31 Ave & 86 St,2025-10,2026-09,12
+6711.13,Steinway St & Broadway,2025-10,2026-09,12
+6717.01,W 44 St & 9 Ave,2026-06,2026-09,4
+6717.06,9 Ave & W 45 St,2025-10,2026-04,7
+6718.02,77 St & 31 Ave,2025-10,2026-09,12
+6720.07,34 Ave & 31 St,2025-09,2026-09,13
+6723.1,E 58 St & 1 Ave (NW Corner),2026-08,2026-08,1
+6723.10,E 58 St & 1 Ave (NW Corner),2025-10,2026-09,12
+6724.01,107 St & 32 Ave,2025-10,2026-09,12
+6726.01,11 Ave & W 41 St,2025-09,2026-09,13
+6727.02,30 Ave & 70 St,2025-10,2026-09,12
+6729.02,21 St & 36 Ave,2025-10,2026-09,12
+6732.01,E 56 St & Madison Ave,2025-10,2026-09,12
+6733.01,99 St & Astoria Blvd,2025-10,2026-09,12
+6735.03,50 St & 30 Ave,2025-10,2026-09,12
+6737.03,36 Ave & 10 St,2025-10,2026-09,12
+6740.01,W 52 St & 6 Ave,2025-09,2026-09,13
+6740.1,W 51 St & 6 Ave,2026-08,2026-08,1
+6740.10,W 51 St & 6 Ave,2025-10,2026-09,12
+6741.03,91 St & 31 Ave,2025-10,2026-09,12
+6743.06,Newton Rd & 44 St,2025-10,2026-09,12
+6747.06,W 49 St & 8 Ave,2025-10,2026-09,12
+6747.07,8 Ave & W 49 St,2025-09,2026-09,13
+6748.04,82 St & 30 Ave,2025-10,2026-09,12
+6750.16,35 St & Broadway,2025-10,2026-09,12
+6753.08,1 Ave & E 62 St,2025-10,2026-09,12
+6756.01,W 43 St & 10 Ave,2025-09,2026-09,13
+6756.05,W 44 St & 11 Ave,2025-10,2026-09,12
+6757.03,73 St & 25 Ave,2025-10,2026-09,12
+6759.15,Crescent St & 34 Ave,2025-10,2026-09,12
+6762.02,E 58 St & 3 Ave,2025-10,2026-09,12
+6763.08,31 Ave & 103 St,2025-10,2026-09,12
+6765.01,12 Ave & W 40 St,2025-10,2026-09,12
+6766.03,Bulova Ave & Brooklyn Queens Expressway W,2025-09,2026-09,13
+6771.13,W 54 St & 6 Ave,2025-10,2026-09,12
+6772.11,30 Ave & 96 St,2025-10,2026-09,12
+6774.13,30 Ave & 47 St,2025-10,2026-09,12
+6779.05,Broadway & W 53 St,2025-09,2026-09,13
+6779.07,W 51 St & 7 Ave,2025-10,2026-09,8
+6780.06,87 St & 30 Ave,2025-10,2026-09,12
+6782.01,31 Ave & Steinway St,2025-09,2026-09,13
+6786.02,W 47 St & 9 Ave,2025-09,2026-09,13
+6787.02,30 Ave & 80 St,2025-10,2026-09,12
+6789.08,Broadway & 31 St,2025-10,2026-09,12
+6793.01,Ditmars Blvd & 31 Dr,2025-11,2026-09,11
+6795.01,W 46 St & 11 Ave,2025-10,2026-09,12
+6798.01,34 Ave & 21 St,2025-10,2026-09,12
+6801.16,E 61 St & Madison Ave,2025-10,2026-09,12
+6804.01,49 St & 25 Ave,2025-10,2026-09,12
+6806.06,35 Ave & 10 St,2025-10,2026-09,12
+6809.07,W 56 St & 6 Ave,2025-09,2026-09,13
+6809.09,W 55 St & 6 Ave,2025-09,2026-09,13
+6810.01,92 St & Astoria Blvd,2025-10,2026-09,12
+6812.06,30 Ave & 41 St,2025-10,2026-09,12
+6814.01,Motorgate,2025-10,2026-09,12
+6816.07,8 Ave & W 52 St,2025-10,2026-09,12
+6817.15,25 Ave & 85 St,2025-10,2026-09,12
+6819.15,31 Ave & 34 St,2025-10,2026-09,12
+6822.09,1 Ave & E 68 St,2025-09,2026-09,13
+6824.07,W 47 St & 10 Ave,2025-09,2026-09,13
+6825.03,77 St & 24 Ave,2025-10,2026-09,12
+6827.11,Crescent St & Broadway,2025-10,2026-09,12
+6830.02,E 63 St & 3 Ave,2025-10,2026-09,12
+6830.04,3 Ave & E 62 St,2025-09,2026-09,13
+6836.07,34 Ave & 13 St,2025-10,2026-09,12
+6839.04,E 58 St & Madison Ave,2025-10,2026-09,12
+6839.15,Central Park S & Grand Army Plaza,2025-10,2026-09,10
+6840.02,98 St & 25 Ave,2025-10,2026-09,12
+6842.02,46 St & 28 Ave,2025-10,2026-09,12
+6847.02,Broadway & W 56 St,2025-10,2026-04,7
+6847.05,7 Ave & W 55 St,2025-10,2026-09,12
+6848.04,88 St & Astoria Blvd,2025-10,2026-09,12
+6850.01,38 St & 30 Ave,2025-09,2026-07,11
+6854.05,W 50 St & 9 Ave,2025-09,2026-09,13
+6855.02,81 St & 24 Ave,2025-09,2026-09,13
+6857.09,31 Ave & 30 St,2025-10,2026-09,12
+6860.12,E 65 St & 2 Ave,2025-10,2026-09,12
+6865.03,21 St & 31 Dr,2025-10,2026-09,12
+6869.06,Butler St & 27 Ave,2025-10,2026-09,12
+6869.10,Gillmore St & 27 Ave,2025-10,2026-09,12
+6873.01,34 Ave & Vernon Blvd,2025-10,2026-09,12
+6876.04,Central Park S & 6 Ave,2025-10,2026-09,12
+6877.05,Jackson Mill Rd & 24 Ave,2025-10,2026-09,12
+6877.06,25 Ave & 96 St,2025-10,2026-09,12
+6879.04,28 Ave & 44 St,2025-10,2026-09,12
+6884.03,W 56 St & 8 Ave,2025-09,2026-09,13
+6884.06,8 Ave & W 55 St,2026-04,2026-09,6
+6885.01,24 Ave & 87 St,2025-10,2026-09,12
+6887.03,35 St & 30 Ave,2025-10,2026-09,12
+6889.12,E 72 St & York Ave,2025-10,2026-09,12
+6890.01,W 53 St & 10 Ave,2025-10,2026-09,12
+6890.06,W 50 St & 10 Ave,2025-10,2026-09,12
+6893.1,31 Ave & Crescent St,2026-08,2026-08,1
+6893.10,31 Ave & Crescent St,2025-10,2026-09,12
+6896.16,E 68 St & 3 Ave,2025-10,2026-09,12
+6901.01,Broadway & 12 St,2025-09,2026-09,13
+6904.06,5 Ave & E 63 St,2025-10,2026-09,12
+6905.02,100 St & Humphreys St,2025-10,2026-09,12
+6907.03,46 St & 25 Ave,2025-10,2026-09,12
+6912.01,7 Ave & Central Park South,2025-09,2026-09,13
+6913.03,24 Ave & 92 St,2025-10,2026-08,11
+6915.02,Steinway St & 28 Ave,2025-09,2026-09,13
+6920.05,W 54 St & 9 Ave,2025-09,2026-09,13
+6921.04,23 Ave & 83 St,2025-10,2026-09,12
+6923.2,31 St & Newtown Ave,2026-08,2026-08,1
+6923.20,31 St & Newtown Ave,2025-10,2026-09,12
+6925.09,2 Ave & E 72 St,2025-10,2026-08,11
+6926.01,W 52 St & 11 Ave,2025-10,2026-09,12
+6927.03,Ditmars Blvd & 76 St,2025-10,2026-09,12
+6929.01,23 St & 31 Ave,2025-10,2026-09,11
+6932.14,E 67 St & Park Ave,2025-10,2026-09,12
+6932.15,E 68 St & Madison Ave,2025-10,2026-05,8
+6935.01,Ditmars Blvd & 48 St,2025-10,2026-09,12
+6937.07,Vernon Blvd & 10 St,2025-10,2026-09,8
+6941.03,97 St & 23 Ave,2025-10,2026-09,9
+6943.07,25 Ave & 41 St,2025-10,2026-09,12
+6948.10,Broadway & W 58 St,2025-09,2026-09,13
+6949.03,91 St & 23 Ave,2025-10,2026-08,11
+6951.03,28 Ave & 35 St,2025-10,2026-09,12
+6953.08,E 74 St & 1 Ave,2025-10,2026-09,12
+6955.01,W 56 St & 10 Ave,2025-10,2026-09,12
+6955.05,W 54 St & 11 Ave,2025-10,2026-09,12
+6958.06,Crescent St & 30 Ave,2025-10,2026-09,12
+6960.12,3 Ave & E 71 St,2025-09,2026-09,13
+6964.05,Ditmars Blvd & 73 St,2025-10,2026-09,12
+6966.04,31 Ave & 14 St,2025-10,2026-09,12
+6969.08,E 66 St & Madison Ave,2025-09,2026-09,13
+6970.02,Ditmars Blvd & 102 St,2025-09,2026-09,13
+6978.04,Ditmars Blvd & 94 St,2025-10,2026-09,12
+6981.16,37 St & 24 Ave,2025-10,2026-09,12
+6986.07,Columbus Ave & W 59 St,2025-09,2026-09,13
+6989.07,31 St & Astoria Blvd,2025-10,2026-09,12
+6991.12,E 75 St & 3 Ave,2025-10,2026-09,12
+6994.06,Ditmars Blvd & 79 St,2025-10,2026-09,12
+6996.01,30 Ave & 21 St,2025-10,2026-09,12
+6998.08,E 72 St & Park Ave,2025-09,2026-09,13
+7003.06,Vernon Blvd & 31 Ave,2025-10,2026-09,12
+7009.02,Steinway St & 23 Ave,2025-10,2026-09,12
+7009.06,43 St & 23 Ave,2025-10,2026-09,12
+7014.12,Broadway & W 61 St,2025-09,2026-09,13
+7018.01,31 St & Hoyt Ave N,2025-10,2026-09,12
+7020.02,E 77 St & 1 Ave,2025-09,2026-06,10
+7020.09,1 Ave & E 78 St,2026-06,2026-09,4
+7023.04,W 59 St & 10 Ave,2025-09,2026-09,13
+7026.08,Newtown Ave & 23 St,2025-10,2026-09,12
+7028.04,3 Ave & E 72 St,2025-09,2026-09,13
+7032.02,76 St & 21 Ave,2025-10,2026-09,12
+7032.06,Hazen St & 20 Ave,2025-10,2026-09,12
+7034.09,30 Ave & 12 St,2025-10,2026-09,12
+7036.07,E 70 St & Madison Ave,2026-05,2026-09,5
+7039.03,Ditmars Blvd & 43 St,2025-10,2026-09,12
+7047.07,35 St & 23 Ave,2025-10,2026-09,12
+7049.04,E 82 St & East End Ave,2025-10,2026-09,12
+7052.01,W 63 St & Broadway,2025-09,2026-09,13
+7057.07,E 78 St & 2 Ave,2025-10,2026-09,12
+7059.01,11 Ave & W 59 St,2025-10,2026-09,12
+7059.08,West End Ave & W 60 St,2025-09,2026-09,13
+7060.02,21 Ave & 80 St,2025-10,2026-09,12
+7062.07,18 St & 27 Ave,2025-09,2026-08,12
+7066.01,20 Ave & 48 St,2025-10,2026-09,12
+7068.07,8 St & Astoria Blvd,2025-10,2026-09,12
+7074.01,Steinway St & Ditmars Blvd,2025-10,2026-09,12
+7079.06,Central Park W & W 68 St,2025-09,2026-09,13
+7082.08,23 Ave & 31 St,2025-10,2026-09,12
+7082.14,23 Rd & 31 St,2025-10,2026-09,12
+7084.12,E 81 St & York Ave,2025-10,2026-09,12
+7092.06,E 77 St & 3 Ave,2025-09,2026-09,13
+7098.05,27 Ave & 9 St,2025-10,2026-09,12
+7100.07,5 Ave & E 72 St,2025-10,2026-09,12
+7111.1,36 St & Ditmars Blvd,2026-08,2026-08,1
+7111.10,36 St & Ditmars Blvd,2025-10,2026-09,12
+7113.08,East End Ave & E 86 St,2025-10,2026-09,12
+7116.04,W 67 St & Broadway,2025-10,2026-09,12
+7119.04,24 Ave & 29 St,2025-10,2026-09,12
+7121.02,E 80 St & 2 Ave,2025-09,2026-08,12
+7123.04,W 64 St & Thelonious Monk Circle,2025-10,2026-09,12
+7126.01,21 St & Hoyt Ave S,2025-10,2026-09,12
+7128.08,E 76 St & Park Ave,2025-10,2026-09,12
+7132.08,27 Ave & 3 St,2025-10,2026-09,12
+7137.04,Steinway St & 21 Ave,2025-10,2026-09,12
+7141.07,Central Park W & W 72 St,2025-09,2026-09,13
+7144.02,31 St & Ditmars Blvd,2025-10,2026-09,12
+7146.04,E 85 St & York Ave,2025-11,2026-09,11
+7149.05,Amsterdam Ave & W 66 St,2025-10,2026-09,12
+7152.10,24 Ave & 26 St,2025-10,2026-09,12
+7154.1,3 Ave & E 82 St,2026-08,2026-08,1
+7154.10,3 Ave & E 82 St,2025-10,2026-09,12
+7159.08,Astoria Park S & Shore Blvd,2025-10,2026-09,12
+7161.08,5 Ave & E 78 St,2025-09,2026-09,13
+7163.07,20 Ave & 42 St,2025-10,2026-09,12
+7165.01,26 Ave & 2 St,2025-10,2026-09,12
+7170.04,35 St & 21 Ave,2025-10,2026-09,12
+7175.05,Columbus Ave & W 72 St,2025-09,2026-09,13
+7178.02,23 Ave & 27 St,2025-10,2026-09,12
+7180.02,E 84 St & 1 Ave,2025-10,2026-09,12
+7183.03,Riverside Blvd & W 67 St,2025-10,2026-09,12
+7186.15,19 St & 24 Ave,2025-10,2026-09,12
+7188.10,E 81 St & Park Ave,2025-10,2026-08,11
+7188.13,Madison Ave & E 82 St,2025-10,2026-09,12
+7196.04,20 Ave & 38 St,2025-10,2026-09,12
+7202.07,31 St & 21 Ave,2025-10,2026-09,12
+7204.08,E 89 St & York Ave,2025-10,2026-09,12
+7207.08,W 70 St & Amsterdam Ave,2025-09,2026-09,13
+7210.07,21 St & 23 Ave,2025-10,2026-09,12
+7212.05,E 85 St & 3 Ave,2025-10,2026-09,12
+7220.01,Steinway St & 19 Ave,2025-10,2026-09,12
+7230.1,W 74 St & Columbus Ave,2026-08,2026-09,2
+7230.10,W 74 St & Columbus Ave,2025-10,2026-09,12
+7233.05,Crescent St & Ditmars Blvd,2025-10,2026-09,12
+7235.13,E 88 St & 1 Ave,2025-10,2026-09,12
+7243.04,E 84 St & Park Ave,2025-11,2026-09,11
+7253.04,Central Park W & W 76 St,2025-10,2026-09,12
+7256.01,20 Ave & 31 St,2025-10,2026-09,10
+7260.09,Amsterdam Ave & W 73 St,2025-09,2026-09,13
+7265.10,E 89 St & 3 Ave,2025-10,2026-09,12
+7271.01,Shore Blvd & Astoria Park,2025-10,2026-09,12
+7281.09,W 76 St & Columbus Ave,2025-11,2026-09,11
+7284.01,21 Ave & Crescent St,2025-10,2026-09,12
+7286.01,E 91 St & 2 Ave,2025-10,2026-09,12
+7286.02,E 93 St & 2 Ave,2025-10,2026-09,12
+7286.05,1 Ave & E 94 St,2025-10,2026-09,12
+7288.04,Riverside Dr & W 72 St,2025-10,2026-09,12
+7291.06,Ditmars Blvd & 19 St,2025-10,2026-09,12
+7293.1,E 88 St & Park Ave,2026-09,2026-09,1
+7293.10,E 88 St & Park Ave,2025-10,2026-09,12
+7304.08,W 82 St & Central Park W,2025-10,2026-09,12
+7311.02,Amsterdam Ave & W 79 St,2025-10,2026-09,12
+7311.07,W 78 St & Broadway,2025-10,2026-09,12
+7314.03,21 St & 21 Ave,2025-10,2026-09,12
+7323.09,5 Ave & E 87 St,2025-10,2026-09,11
+7327.01,Wards Meadow Comfort Station,2025-10,2026-09,12
+7338.02,2 Ave & E 96 St,2025-10,2026-09,12
+7340.06,Riverside Dr & W 78 St,2025-10,2026-09,12
+7342.01,21 Ave & Shore Blvd,2025-10,2026-09,12
+7344.01,E 94 St & Madison Ave,2025-10,2026-09,12
+7344.05,E 91 St & Park Ave,2025-10,2026-09,12
+7354.01,Central Park W & W 85 St,2025-10,2026-09,12
+7360.1,Amsterdam Ave & W 82 St,2026-09,2026-09,1
+7360.10,Amsterdam Ave & W 82 St,2025-09,2026-09,13
+7363.03,21 St & 20 Ave,2025-10,2026-07,10
+7363.04,20 Ave & 21 St,2026-07,2026-09,3
+7365.08,E 97 St & 3 Ave,2025-10,2026-09,12
+7365.13,E 95 St & 3 Ave,2025-10,2026-09,12
+7382.04,W 84 St & Columbus Ave,2025-10,2026-07,10
+7386.10,2 Ave & E 99 St,2025-10,2026-09,12
+7388.1,Riverside Dr & W 82 St,2026-08,2026-09,2
+7388.10,Riverside Dr & W 82 St,2025-09,2026-09,13
+7391.02,20 Ave & Shore Blvd,2025-10,2026-09,12
+7393.09,E 97 St & Madison Ave,2025-09,2026-09,12
+7407.13,E 102 St & 1 Ave,2025-09,2026-09,13
+7409.04,W 84 St & Amsterdam Ave,2025-09,2026-09,13
+7409.08,W 84 St & Broadway,2026-07,2026-09,3
+7414.17,3 Ave & E 100 St,2025-10,2026-09,12
+7432.09,W 89 St & Columbus Ave,2025-10,2026-09,12
+7436.16,E 103 St & 2 Ave,2025-10,2026-09,12
+7443.01,Madison Ave & E 99 St,2025-10,2026-09,12
+7443.17,E 98 St & Park Ave,2025-10,2026-09,12
+7453.01,Central Park W & W 91 St,2025-10,2026-09,4
+7453.08,W 94 St & Central Park W,2025-10,2026-07,10
+7456.03,E 106 St & 1 Ave,2025-10,2026-09,12
+7458.03,W 87 St & Amsterdam Ave,2025-10,2026-09,12
+7458.09,W 90 St & Amsterdam Ave,2025-09,2026-09,13
+7463.09,E 103 St & Lexington Ave,2025-09,2026-09,13
+7484.05,W 87 St & West End Ave,2025-10,2026-09,12
+7488.24,E 102 St & Park Ave,2025-10,2026-09,12
+7502.01,W 92 St & Broadway,2025-10,2026-09,12
+7504.18,E 106 St & Lexington Ave,2025-10,2026-09,12
+7504.19,3 Ave & E 109 St,2025-10,2026-09,12
+7511.19,5 Ave & E 103 St,2025-09,2026-09,13
+7514.06,Icahn Stadium Plaza,2025-10,2026-09,12
+7520.07,Columbus Ave & W 95 St,2025-09,2026-09,13
+7522.02,1 Ave & E 110 St,2025-10,2026-09,12
+7524.09,West End Ave & W 94 St,2025-10,2026-09,12
+7524.16,Riverside Dr & W 91 St,2025-10,2026-09,12
+7528.31,E 106 St & Madison Ave,2025-10,2026-09,12
+7538.14,W 100 St & Manhattan Ave,2025-12,2026-09,10
+7538.18,Central Park W & W 97 St,2025-10,2026-09,12
+7540.02,E 114 St & 1 Ave,2025-10,2026-09,12
+7540.05,Pleasant Ave & E 116 St,2025-09,2026-09,13
+7541.01,W 95 St & Broadway,2025-11,2026-09,11
+7543.15,3 Ave & E 112 St,2025-10,2026-09,12
+7563.06,E 116 St & 2 Ave,2025-10,2026-03,6
+7563.07,E 116 St & 1 Ave,2026-03,2026-09,6
+7567.06,Lexington Ave & E 111 St,2025-10,2026-09,12
+7571.01,Sunken Meadow Comfort Station,2025-10,2026-09,12
+7577.27,Central Park W & W 103 St,2025-09,2026-09,13
+7579.01,Pleasant Ave & E 120 St,2025-10,2026-09,12
+7580.01,W 100 St & Broadway,2025-11,2026-09,11
+7587.16,W 111 St & 5 Ave,2025-09,2026-09,13
+7595.17,Columbus Ave & W 103 St,2025-10,2026-09,12
+7596.11,1 Ave & E 118 St,2025-10,2026-09,12
+7599.02,E 115 St & Madison Ave,2025-10,2026-09,12
+7599.09,E 115 St & Lexington Ave,2025-10,2026-09,12
+7602.05,Lenox Ave & W 111 St,2025-09,2026-09,13
+7606.01,W 106 St & Central Park W,2025-10,2026-09,12
+7610.13,W 104 St & Amsterdam Ave,2025-10,2026-09,12
+7611.02,E 118 St & 3 Ave,2025-10,2026-09,12
+7613.04,E 134 St & Walnut Ave,2025-10,2026-09,12
+7617.07,Central Park North & Adam Clayton Powell Blvd,2025-09,2026-09,13
+7618.01,Bronx Shore Comfort Station,2025-10,2026-09,12
+7619.05,W 107 St & Columbus Ave,2025-10,2026-09,12
+7622.12,2 Ave & E 122 St,2025-09,2026-09,13
+7623.13,Riverside Dr & W 104 St,2025-10,2026-08,11
+7625.18,E 118 St & Park Ave,2025-10,2026-02,5
+7625.22,E 118 St & Park Ave,2026-03,2026-09,7
+7626.02,Willow Ave & E 133 St,2025-09,2026-09,13
+7627.10,Lenox Ave & W 115 St,2025-10,2026-09,12
+7631.23,Frederick Douglass Blvd & W 112 St,2025-10,2026-09,12
+7634.01,W 106 St & Amsterdam Ave,2025-10,2026-09,12
+7636.05,E 123 St & Lexington Ave,2025-10,2026-09,12
+7639.06,Walnut Ave & E 136 St,2025-10,2026-09,12
+7640.04,E 118 St & Madison Ave,2025-10,2026-09,12
+7642.04,E 133 St & Cypress Pl,2025-10,2026-09,12
+7643.18,Adam Clayton Powell Blvd & W 115 St,2025-10,2026-09,12
+7646.04,W 110 St & Amsterdam Ave,2025-10,2026-09,12
+7648.16,2 Ave & E 125 St,2025-10,2026-09,12
+7650.05,West End Ave & W 107 St,2025-10,2026-09,12
+7652.04,Lexington Ave & E 120 St,2025-10,2026-09,12
+7654.04,E 138 St & Willow Ave,2025-10,2026-09,12
+7655.22,Lenox Ave & W 117 St,2025-09,2026-09,11
+7657.03,St Ann's Ave & Bruckner Blvd,2025-10,2026-09,12
+7658.13,Frederick Douglass Blvd & W 115 St,2025-10,2026-09,12
+7662.13,Lexington Ave & E 127 St,2025-10,2026-09,12
+7667.04,Madison Ave & E 120 St,2025-10,2026-09,12
+7669.1,E 138 St & Cypress Ave,2026-09,2026-09,1
+7669.10,E 138 St & Cypress Ave,2025-10,2026-09,12
+7670.09,Adam Clayton Powell Blvd & W 118 St,2025-10,2026-09,12
+7680.03,Cathedral Pkwy & Broadway,2025-10,2026-09,12
+7682.01,Park Ave & E 124 St,2025-10,2026-09,12
+7685.14,Mt Morris Park W & W 120 St,2025-10,2026-09,12
+7687.05,E 135 St & St Ann's Ave,2025-10,2026-09,12
+7688.12,Frederick Douglass Blvd & W 117 St,2025-10,2026-09,12
+7691.05,Willis Ave & Bruckner Blvd,2025-10,2026-09,12
+7692.11,W 116 St & Amsterdam Ave,2025-10,2026-09,12
+7696.07,E 128 St & 3 Ave,2025-10,2026-09,12
+7701.21,5 Ave & W 126 St,2025-10,2026-09,12
+7703.14,E 141 St & Jackson Ave,2025-09,2026-09,13
+7704.04,Adam Clayton Powell Blvd & W 123 St,2025-10,2026-09,12
+7707.08,Brook Ave & E 138 St,2025-10,2026-09,12
+7712.04,Alexander Ave & E 134 St,2025-10,2026-09,12
+7712.06,Lincoln Ave & E 134 St,2025-10,2026-09,12
+7713.01,W 113 St & Broadway,2025-10,2026-09,12
+7713.11,W 116 St & Broadway,2025-09,2026-09,13
+7716.19,Lexington Ave & E 128 St,2025-10,2026-09,12
+7719.13,Southern Blvd & E 142 St,2025-10,2026-09,12
+7720.03,Lenox Ave & W 126 St,2025-10,2026-09,11
+7722.06,E 141 St & St Ann's Ave,2025-10,2026-09,12
+7723.01,St Nicholas Ave & Manhattan Ave,2025-10,2026-09,12
+7726.02,Willis Ave & E 137 St,2025-10,2026-09,12
+7727.07,Amsterdam Ave & W 119 St,2025-10,2026-09,12
+7735.05,5 Ave & W 131 St,2025-10,2026-09,12
+7735.23,E 128 St & Madison Ave,2025-10,2026-09,12
+7737.06,St Mary's St & Jackson Ave,2025-10,2026-09,12
+7738.04,Adam Clayton Powell Blvd & W 126 St,2025-10,2026-09,12
+7740.08,Brook Ave & E 141 St,2025-10,2026-09,12
+7741.01,Morningside Ave & W 123 St,2025-10,2026-09,12
+7741.04,Morningside Dr & Amsterdam Ave,2025-09,2026-09,13
+7744.06,Lincoln Ave & E 138 St,2025-10,2026-09,12
+7745.07,W 120 St & Claremont Ave,2025-10,2026-09,12
+7748.02,E 132 St & Madison Ave,2025-10,2026-09,12
+7751.05,Wales Ave & E 147 St,2025-10,2026-09,12
+7753.13,Lenox Ave & W 130 St,2025-10,2026-09,12
+7755.03,St Ann's Ave & E 144 St,2025-10,2026-09,12
+7756.1,St Nicholas Ave & W 126 St,2026-08,2026-08,1
+7756.10,St Nicholas Ave & W 126 St,2025-09,2026-09,12
+7759.08,Willis Ave & E 141 St,2025-10,2026-09,12
+7767.06,Southern Blvd & Ave St John,2025-09,2026-09,13
+7769.06,5 Ave & E 135 St,2025-10,2026-09,12
+7774.02,Adam Clayton Powell Blvd & W 130 St,2025-10,2026-09,11
+7777.02,E 144 St & Brook Ave,2025-10,2026-09,12
+7781.1,E 142 St & 3 Ave,2026-08,2026-08,1
+7781.10,E 142 St & 3 Ave,2025-10,2026-09,12
+7783.18,Broadway & W 122 St,2025-09,2026-09,13
+7788.13,Southern Blvd & E 149 St,2025-09,2026-09,13
+7790.04,Lenox Ave & W 133 St,2025-10,2026-09,12
+7793.02,E 149 St & Eagle Ave,2025-10,2026-09,12
+7795.09,Frederick Douglass Blvd & W 129 St,2025-10,2026-09,12
+7798.02,Willis Ave & E 143 St,2025-10,2026-09,12
+7800.03,Amsterdam Ave & W 125 St,2025-10,2026-09,12
+7803.02,E 138 St & Park Ave,2025-10,2026-09,12
+7803.08,E 138 St & Grand Concourse,2025-10,2026-09,12
+7807.04,Beck St & Leggett Ave,2025-10,2026-09,12
+7809.13,E 138 St & 5 Ave,2025-10,2026-09,12
+7812.01,E 149 St & Jackson Ave,2025-10,2026-09,12
+7814.01,Adam Clayton Powell Blvd & W 132 St,2025-09,2026-09,13
+7816.14,Brook Ave & E 148 St,2025-10,2026-09,12
+7818.17,W 129 St & Convent Ave,2025-10,2026-09,12
+7820.05,Hunts Point Ave & Bryant Ave,2025-10,2026-09,12
+7821.01,Morris Ave & E 142 St,2025-10,2026-09,12
+7823.03,Broadway & Moylan Pl,2025-10,2026-09,12
+7830.03,Prospect Ave & E 151 St,2025-10,2026-09,12
+7832.04,W 135 St & Lenox Terrace Pl,2025-10,2026-09,12
+7835.10,St Ann's Ave & Westchester Ave,2025-09,2026-09,13
+7837.3,St Nicholas Ave & W 134 St,2026-08,2026-09,2
+7837.30,St Nicholas Ave & W 134 St,2025-10,2026-09,12
+7840.05,Courtlandt Ave & E 149 St,2025-10,2026-09,12
+7840.11,E 147 St & Bergen Ave,2025-09,2026-09,13
+7842.16,Amsterdam Ave & W 131 St,2025-10,2026-09,12
+7844.05,Barry St & Tiffany St,2025-10,2026-09,12
+7845.06,Grand Concourse & E 144 St,2025-10,2026-09,12
+7849.10,Longwood Ave & Southern Blvd,2025-10,2026-09,12
+7851.04,5 Ave & W 139 St,2025-10,2026-09,12
+7853.01,Westchester Ave & Jackson Ave,2025-09,2026-09,13
+7855.03,Adam Clayton Powell Blvd & W 138 St,2025-10,2026-09,12
+7858.02,Bergen Ave & E 152 St,2025-10,2026-09,12
+7860.08,Convent Ave & W 135 St,2025-10,2026-09,12
+7863.03,E 149 St & Morris Ave,2025-10,2026-09,12
+7865.09,Broadway & W 131 St,2025-10,2026-09,12
+7867.04,Southern Blvd & Tiffany St,2025-10,2026-09,12
+7868.05,Gerard Ave & E 146 St,2025-10,2026-09,12
+7870.02,Prospect Ave & Longwood Ave,2025-10,2026-09,12
+7872.03,Lenox Ave & W 140 St,2025-09,2026-09,13
+7876.07,Frederick Douglass Blvd & W 139 St,2025-10,2026-09,11
+7879.01,Melrose Ave & E 150 St,2025-10,2026-09,12
+7881.09,Old Broadway & W 133 St,2025-10,2026-09,12
+7883.06,Lafayette Ave & Hunts Point Ave,2025-10,2026-09,10
+7883.09,Seneca Ave & Irvine St,2025-10,2026-09,12
+7884.04,E 149 St & Park Ave,2025-10,2026-09,12
+7886.02,12 Ave & W 125 St,2025-10,2026-09,12
+7888.10,Dawson St & Intervale Ave,2025-10,2026-09,12
+7891.06,Westchester Ave & E 156 St,2025-10,2026-09,12
+7893.05,Adam Clayton Powell Blvd & W 141 St,2025-10,2026-09,12
+7896.11,E 156 St & Brook Ave,2025-10,2026-09,12
+7898.03,St Nicholas Ave & W 137 St,2025-10,2026-09,12
+7901.04,Morris Ave & E 153 St,2025-10,2026-09,12
+7903.02,Broadway & W 133 St,2025-10,2026-09,12
+7905.05,Garrison Ave & Manida St,2025-10,2026-09,12
+7909.07,Westchester Ave & Longwood Ave,2025-10,2026-09,12
+7910.01,Lenox Ave & W 144 St,2025-09,2026-09,13
+7910.10,Lenox Ave & W 146 St,2025-10,2026-09,12
+7913.15,Cauldwell Ave & E 158 St,2025-10,2026-09,12
+7915.11,Edgecombe Ave & W 141 St,2025-09,2026-09,13
+7918.12,Melrose Ave & E 154 St,2025-10,2026-09,12
+7920.05,Amsterdam Ave & W 136 St,2025-10,2026-09,12
+7922.01,Faile St & Garrison Ave,2025-10,2026-09,12
+7925.04,W 133 St & 12 Ave,2025-10,2026-09,12
+7927.08,E 163 St & Tiffany St,2025-10,2026-09,12
+7931.05,E 160 St & Tinton Ave,2025-10,2026-09,12
+7932.10,W 144 St & Adam Clayton Powell Blvd,2025-10,2026-09,12
+7935.07,Brook Ave & E 157 St,2025-10,2026-09,12
+7937.15,St Nicholas Terrace & Convent Ave,2025-10,2026-09,12
+7940.02,E 155 St & Courtlandt Ave,2025-10,2026-09,12
+7940.04,E 156 St & Courtlandt Ave,2025-10,2026-09,12
+7942.07,Broadway & W 138 St,2025-10,2026-09,12
+7942.21,Riverside Dr & W 138 St,2025-10,2026-09,12
+7944.12,Bruckner Blvd & Faile St,2026-06,2026-09,4
+7945.03,Walton Ave & E 151 St,2025-10,2026-09,12
+7945.07,Walton Ave & E 153 St,2025-10,2026-09,12
+7948.10,Intervale Ave & Westchester Ave,2025-09,2026-09,13
+7952.02,Cauldwell Ave & E 161 St,2025-10,2026-09,12
+7954.12,Frederick Douglass Blvd & W 145 St,2025-09,2026-09,13
+7957.11,E 158 St & Melrose Ave,2025-09,2026-09,13
+7959.18,Hamilton Pl & W 140 St,2025-10,2026-09,12
+7962.01,Concourse Village West & E 156 St,2025-10,2026-09,12
+7966.02,E 165 St & Fox St,2025-10,2026-09,12
+7967.04,River Ave & E 151 St,2025-10,2026-09,12
+7970.05,E 163 St & Union Ave,2025-10,2026-09,12
+7971.07,W 147 St & Adam Clayton Powell Blvd,2025-10,2026-09,12
+7974.01,3 Ave & E 163 St,2025-10,2026-09,12
+7976.08,Edgecombe Ave & W 145 St,2025-10,2026-09,12
+7979.17,E 161 St & Park Ave,2025-10,2026-09,12
+7981.16,Broadway & W 142 St,2025-09,2026-09,13
+7981.27,W 140 St & Riverside Dr,2025-10,2026-09,12
+7983.02,Longfellow Ave & Aldus St,2025-10,2026-06,9
+7983.04,Longfellow Ave & E 165 St,2025-10,2026-09,12
+7984.04,Grand Concourse & E 156 St,2025-10,2026-09,12
+7987.14,Rogers Pl & E 165 St,2025-10,2026-09,12
+7991.01,Tinton Ave & E 165 St,2025-09,2026-09,13
+7992.04,Bradhurst Ave & W 148 St,2025-10,2026-09,12
+7995.04,Washington Ave & E 163 St,2025-09,2026-09,13
+7997.08,W 145 St & Amsterdam Ave,2025-10,2026-09,12
+8000.02,Concourse Village East & E 158 St,2025-10,2026-09,12
+8004.03,Westchester Ave & Southern Blvd,2025-10,2026-09,12
+8005.03,E 157 St & River Ave,2025-09,2026-09,13
+8005.08,River Ave & E 153 St,2025-10,2026-09,12
+8008.03,Prospect Ave & E 167 St,2025-10,2026-09,12
+8009.05,Adam Clayton Powell Blvd & W 151 St,2025-10,2026-09,12
+8012.04,3 Ave & Franklin Ave,2025-10,2026-09,12
+8013.07,St Nicholas Ave & W 150 St,2025-09,2026-09,13
+8016.07,Park Ave & E 162 St,2025-10,2026-09,12
+8018.04,Riverside Dr & W 145 St,2025-10,2026-09,12
+8018.09,W 146 St & Broadway,2025-10,2026-09,12
+8020.01,Home St & Westchester Ave,2025-10,2026-09,12
+8021.11,Grand Concourse & E 161 St,2025-10,2026-09,12
+8024.05,E 169 St & Fox St,2025-10,2026-09,12
+8025.01,E 153 St & E 157 St,2025-10,2026-09,12
+8029.28,Macombs Pl & W 152 St,2025-10,2026-09,12
+8033.09,W 148 St & Amsterdam Ave,2025-10,2026-09,12
+8036.05,Morris Ave & E 163 St,2025-10,2026-09,12
+8040.03,E 167 St & Bryant Ave,2025-10,2026-09,12
+8041.07,E 161 St & River Ave,2025-10,2026-09,12
+8044.09,Intervale Ave & Kelly St,2025-09,2026-09,13
+8048.01,E 167 St & Franklin Ave,2025-10,2026-09,12
+8048.04,Boston Rd & E 167 St,2025-10,2026-09,12
+8049.05,Edgecombe Ave & W 150 St,2025-10,2026-09,12
+8049.10,Convent Ave & W 151 St,2025-10,2026-09,12
+8052.01,Webster Ave & E 166 St,2025-10,2026-09,12
+8052.02,E 165 St & Clay Ave,2025-10,2026-09,12
+8054.04,Riverside Dr & W 148 St,2025-10,2026-09,12
+8057.02,Grand Concourse & E 164 St,2025-10,2026-09,12
+8060.01,Freeman St & Southern Blvd,2025-10,2026-09,12
+8061.01,Jerome Ave & Anderson Ave,2025-10,2026-09,12
+8064.03,Union Ave & E 169 St,2025-10,2026-09,12
+8065.13,W 155 St & Frederick Douglass Blvd,2025-10,2026-09,12
+8068.01,Washington Ave & E 167 St,2025-10,2026-09,12
+8069.01,Amsterdam Ave & W 152 St,2025-10,2026-09,12
+8072.06,Sherman Ave & E 166 St,2025-10,2026-09,12
+8076.08,West Farms Rd & Boone Ave,2025-10,2026-09,12
+8077.07,Gerard Ave & E 164 St,2025-10,2026-09,12
+8080.01,Freeman St & Reverend James A Polite Ave,2025-10,2026-09,12
+8081.01,Jerome Ave & Ogden Ave,2025-10,2026-09,12
+8084.03,Fulton Ave & E 168 St,2025-10,2026-09,12
+8085.05,St Nicholas Ave & W 155 St,2025-10,2026-09,12
+8085.09,St Nicholas Ave & W 157 St,2025-10,2026-09,12
+8085.13,Harlem River Dr & W 155 St,2025-10,2026-09,12
+8088.01,E 167 St & Clay Ave,2025-10,2026-09,12
+8089.05,Broadway & W 153 St,2025-09,2026-09,13
+8092.06,Grand Concourse & E 166 St,2025-10,2026-09,12
+8095.06,Hoe Ave & Jennings St,2025-10,2026-09,12
+8096.02,Jerome Ave & E 164 St,2025-10,2026-09,12
+8096.03,Anderson Ave & W 164 St,2025-10,2026-09,7
+8099.04,Prospect Ave & Jennings St,2025-10,2026-09,12
+8100.01,Frederick Douglass Blvd & Harlem River Dr,2025-10,2026-09,12
+8103.05,3 Ave & E 169 St,2025-10,2026-09,12
+8104.10,Amsterdam Ave & W 156 St,2025-10,2026-09,12
+8107.10,Morris Ave & McClellan St,2025-10,2026-09,12
+8108.02,Riverside Dr & W 153 St,2025-10,2026-09,12
+8110.04,Boone Ave & E 172 St,2025-10,2026-09,12
+8111.04,Gerard Ave & E 165 St,2025-10,2026-09,12
+8111.07,River Ave & McClellan St,2025-10,2026-09,12
+8114.02,Louis Nine Blvd & Intervale Ave,2025-10,2026-09,12
+8115.01,Ogden Ave & W 164 St,2025-09,2026-09,13
+8118.02,Franklin Ave & E 169 St,2025-10,2026-09,12
+8119.05,W 159 St & Edgecombe Ave,2025-10,2026-09,12
+8122.04,E 169 St & Webster Ave,2025-10,2026-09,12
+8123.06,Broadway & W 157 St,2025-10,2026-09,12
+8126.07,Grand Concourse & E 167 St,2025-10,2026-09,12
+8129.02,Southern Blvd & E 172 St,2025-10,2026-09,12
+8130.02,E 165 St & Jerome Ave,2025-10,2026-09,12
+8133.08,Boston Rd & Prospect Ave,2025-10,2026-09,12
+8137.06,3 Ave & E 170 St,2025-10,2026-09,12
+8138.07,W 160 St & St Nicholas Ave,2025-10,2026-09,12
+8141.05,College Ave & E 169 St,2025-10,2026-09,12
+8142.03,Riverside Dr E & W 155 St,2025-10,2026-09,10
+8144.09,E 174 St & Longfellow Ave,2025-10,2026-09,12
+8145.03,Gerard Ave & McClellan St,2025-10,2026-09,12
+8149.09,Ogden Ave & W 165 St,2025-10,2026-09,12
+8152.03,Fulton Ave & St Paul's Pl,2025-10,2026-09,12
+8153.10,W 163 St & Edgecombe Ave,2025-10,2026-09,12
+8156.01,E 170 St & Clay Ave,2025-10,2026-09,12
+8156.03,E 170 St & Webster Ave,2025-10,2026-09,12
+8157.06,Broadway & W 160 St,2025-10,2026-09,12
+8160.03,Sheridan Ave & E 168 St,2025-10,2026-09,12
+8163.05,Southern Blvd & E 174 St,2025-10,2026-09,12
+8167.02,Wilkins Ave & Crotona Park E,2025-10,2026-09,12
+8167.04,Charlotte St & Boston Rd,2025-10,2026-09,12
+8171.06,E 171 St & 3 Ave,2025-10,2026-09,12
+8172.07,Amsterdam Ave & W 162 St,2025-10,2026-09,12
+8175.06,College Ave & E 170 St,2025-10,2026-09,12
+8176.01,W 160 St & Riverside Dr,2025-10,2026-09,12
+8179.03,Walton Ave & E 168 St,2025-10,2026-09,12
+8182.02,Crotona Park East & E 173 St,2025-10,2026-09,12
+8183.02,University Ave & W 168 St,2025-10,2026-09,12
+8183.08,Nelson Ave & 167 St,2025-10,2026-09,12
+8186.01,Fulton Ave & E 172 St,2025-10,2026-09,12
+8187.04,Edgecombe Ave & W 167 St,2025-10,2026-09,12
+8190.03,E 171 St & Webster Ave,2025-10,2026-09,12
+8191.01,Broadway & W 165 St,2025-10,2026-09,12
+8194.06,Grand Concourse & E 171 St,2025-10,2026-09,12
+8194.07,E 170 St & Sheridan Ave,2025-10,2026-09,12
+8196.02,Southern Blvd & E 175 St,2025-10,2026-09,11
+8198.05,Shakespeare Ave & W 169 St,2025-10,2026-09,12
+8205.05,3 Ave & E 172 St,2025-10,2026-09,12
+8206.17,Amsterdam Ave & W 167 St,2025-10,2026-09,12
+8209.01,Morris Ave & E 171 St,2025-10,2026-09,12
+8210.01,W 163 St & Riverside Dr,2025-10,2026-09,12
+8212.01,Boston Rd & West Farms Rd,2025-09,2026-09,13
+8213.01,Plaza Dr & W 170 St,2025-10,2026-09,12
+8216.02,Waterloo Pl & Crotona Park East,2025-10,2026-09,12
+8218.04,Ogden Ave & Merriam Ave,2025-10,2026-09,12
+8225.05,Clay Ave & Claremont Pkwy,2025-10,2026-09,12
+8226.05,W 165 St & Fort Washington Ave,2025-10,2026-09,12
+8226.06,Broadway & W 168 St,2025-10,2026-09,12
+8226.07,W 168 St & Fort Washington Ave,2025-09,2026-09,13
+8229.04,Sheridan Ave & E 172 St,2025-10,2026-09,12
+8231.09,Vyse Ave & Boston Rd,2026-03,2026-09,7
+8233.01,Inwood Ave & W 170 St,2025-10,2026-09,12
+8236.01,Crotona Park North & Prospect Ave,2025-10,2026-09,12
+8241.07,3 Ave & E 174 St,2025-09,2026-09,13
+8242.04,Amsterdam Ave & W 172 St,2025-10,2026-09,12
+8245.03,Mount Eden Pkwy & Eastburn Ave,2025-10,2026-09,12
+8248.05,Boston Rd & E 178 St,2025-10,2026-09,12
+8249.1,Walton Ave & E 171 St,2026-08,2026-08,1
+8249.10,Walton Ave & E 171 St,2025-09,2026-09,13
+8252.03,Crotona Pkwy & Elsmere Pl,2025-10,2026-09,12
+8254.01,W 170 St & University Ave,2025-10,2026-09,12
+8257.03,Crotona Ave & Crotona Park N,2025-10,2026-09,12
+8262.07,W 171 St & St Nicholas Ave,2025-10,2026-09,12
+8265.09,Grand Concourse & E Mount Eden Ave,2025-10,2026-09,12
+8268.08,E 179 St & Daly Ave,2025-10,2026-09,12
+8269.01,Goble Pl & Macombs Rd,2025-10,2026-09,12
+8272.05,Fairmount Pl & Prospect Ave,2025-10,2026-09,12
+8272.08,E 176 St & Clinton Ave,2025-10,2026-09,12
+8277.03,Washington Ave & E 174 St,2025-10,2026-09,12
+8278.05,Amsterdam Ave & W 175 St,2025-10,2026-09,12
+8281.06,Clay Ave & E 173 St,2025-10,2026-09,12
+8284.01,Bronx Park S & Bryant Ave,2025-10,2026-09,12
+8285.09,E 174 St & Walton Ave,2025-10,2026-09,12
+8285.11,Featherbed Ln & Jerome Ave,2025-10,2026-09,12
+8288.11,E 179 St & Southern Blvd,2025-10,2026-09,12
+8290.01,Nelson Ave & W 172 St,2025-10,2026-09,12
+8293.12,Arthur Ave & E Tremont Ave,2025-10,2026-09,12
+8299.03,Wadsworth Ave & W 175 St,2025-10,2026-09,12
+8303.06,Grand Concourse & E 175 St,2025-10,2026-09,12
+8306.03,Vyse Ave & E 181 St,2025-10,2026-09,12
+8307.05,Macombs Rd & Featherbed Ln,2025-10,2026-09,12
+8315.03,3 Ave & E Tremont Ave,2025-10,2026-09,12
+8316.02,Audubon Ave & W 179 St,2025-09,2026-09,13
+8319.01,Anthony Ave & E 175 St,2025-10,2026-09,12
+8320.01,Fort Washington Ave & W 173 St,2025-10,2026-09,12
+8323.05,Townsend Ave & E 175 St,2025-10,2026-09,12
+8325.08,Southern Blvd & E 180 St,2025-10,2026-09,12
+8325.12,Crotona Pkwy & Bronx Park S,2025-10,2026-09,12
+8327.15,Featherbed Ln & Nelson Ave,2025-10,2026-09,12
+8330.05,Crotona Ave & E 179 St,2025-10,2026-09,12
+8335.02,Park Ave & E Tremont Ave,2025-10,2026-09,12
+8336.02,Wadsworth Ave & W 179 St,2025-09,2026-09,13
+8340.01,Grand Concourse & E 176 St,2025-09,2026-09,13
+8344.04,Macombs Rd & W 175 St,2025-10,2026-09,12
+8344.09,University Ave & Macombs Rd,2025-10,2026-09,12
+8346.06,E 180 St & Prospect Ave,2025-10,2026-09,12
+8348.02,Popham Ave & W 174 St,2025-10,2026-09,12
+8351.06,E 178 St & Monterey Ave,2025-10,2026-09,12
+8353.02,Amsterdam Ave & W 180 St,2025-10,2026-09,12
+8353.09,Amsterdam Ave & W 183 St,2025-09,2026-09,13
+8356.02,E Tremont Ave & E 176 St,2025-10,2026-09,12
+8356.04,Anthony Ave & E Tremont Ave,2025-10,2026-09,12
+8358.03,W 180 St & Fort Washington Ave,2025-10,2026-09,12
+8358.10,Cabrini Blvd & W 177 St,2025-10,2026-09,12
+8362.02,Walton Ave & E 176 St,2025-10,2026-09,12
+8362.09,Jerome Ave & W 177 St,2025-10,2026-09,12
+8366.06,W 176 St & Montgomery Ave,2025-10,2026-09,12
+8366.07,University Ave & Brandt Pl,2025-10,2026-09,12
+8369.08,Hughes Ave & Oak Tree Pl,2025-10,2026-09,12
+8374.02,Park Ave & E 179 St,2025-09,2026-09,13
+8379.06,Echo Pl & Grand Concourse,2025-10,2026-09,12
+8381.04,W 181 St & Riverside Dr,2025-10,2026-03,6
+8384.03,W Tremont Ave & Grand Ave,2025-10,2026-09,12
+8384.04,University Ave & Morton Pl,2025-10,2026-09,12
+8387.03,Crotona Ave & E 183 St,2025-10,2026-09,12
+8392.02,E 180 St & Monterey Ave,2025-10,2026-09,12
+8394.15,Amsterdam Ave & W 186 St,2025-10,2026-09,12
+8397.02,E Burnside Ave & Ryer Ave,2025-10,2026-09,12
+8399.06,Fort Washington Ave & W 183 St,2025-10,2026-09,12
+8403.02,E Tremont Ave & Jerome Ave,2025-10,2026-09,12
+8407.03,W Tremont Ave & Montgomery Ave,2025-09,2026-09,13
+8410.10,E 182 St & Belmont Ave,2025-10,2026-09,12
+8415.01,E 181 St & Bathgate Ave,2025-10,2026-09,12
+8416.07,Broadway & W 185 St,2025-10,2026-09,12
+8416.10,W 186 St & St Nicholas Ave,2025-10,2026-09,12
+8421.03,W 181 St & Riverside Dr,2026-03,2026-09,7
+8427.05,Southern Blvd & E 187 St,2025-10,2026-09,12
+8428.04,W Tremont Ave & Matthewson Rd,2025-10,2026-09,12
+8428.05,Sedgwick Ave & W Tremont Ave,2025-09,2026-09,13
+8430.03,Arthur Ave & E 183 St,2025-10,2026-09,12
+8432.11,Amsterdam Ave & W 189 St,2025-10,2026-09,11
+8435.04,Valentine Ave & E 181 St,2025-09,2026-09,13
+8441.01,Morris Ave & E Burnside Ave,2025-10,2026-09,12
+8441.05,Davidson Ave & W Burnside Ave,2025-10,2026-09,12
+8447.07,Crescent Ave & Belmont Ave,2025-10,2026-09,12
+8451.07,E 182 St & Park Ave,2025-10,2026-09,12
+8453.14,W 190 St & St Nicholas Ave,2025-09,2026-09,13
+8456.05,Grand Concourse & E 181 St,2025-10,2026-09,12
+8458.03,Pinehurst Ave & W 187 St,2025-10,2026-09,12
+8462.09,University Ave & W Burnside Ave,2025-10,2026-09,12
+8465.01,Sedgwick Ave & W Burnside Ave,2025-10,2026-09,12
+8467.03,E 184 St & 3 Ave,2025-10,2026-09,12
+8469.05,Audubon Ave & W 192 St,2025-10,2026-09,12
+8472.06,Valentine Ave & E 183 St,2025-10,2026-09,12
+8472.08,Webster Ave & Ford St,2025-10,2026-09,12
+8474.02,W 190 St & Broadway,2025-10,2026-09,12
+8478.11,Jerome Ave & E 181 St,2025-10,2026-09,12
+8483.02,Andrews Ave S & W 179 St,2025-10,2026-09,12
+8485.01,E 188 St & Hughes Ave,2025-10,2026-09,12
+8489.06,E 187 St & 3 Ave,2025-10,2026-09,12
+8491.07,Audubon Ave & Fort George Ave,2025-10,2026-09,12
+8494.01,E 182 St & Morris Ave,2025-10,2026-09,12
+8494.07,E 182 St & Grand Concourse,2025-10,2026-09,12
+8496.01,Fort Washington Ave & W 190 St,2025-10,2026-09,12
+8500.01,Grand Ave & W 181 St,2025-10,2026-09,12
+8502.04,Crotona Ave & E Fordham Rd,2025-09,2026-09,13
+8505.08,E 189 St & Bathgate Ave,2025-10,2026-09,12
+8507.02,Dyckman St & 10 Ave,2025-10,2026-09,12
+8510.02,Tiebout Ave & E 184 St,2025-10,2026-09,12
+8511.08,Broadway & W 192 St,2025-09,2026-09,13
+8514.05,Walton Ave & E 183 St,2025-10,2026-09,12
+8520.01,Andrew Ave N & Hall of Fame Tce,2025-10,2026-09,12
+8526.03,3 Ave & E 189 St,2025-10,2026-09,12
+8528.05,Nagle Ave & Ellwood St,2025-10,2026-09,12
+8531.05,Grand Concourse & E 184 St,2025-10,2026-09,12
+8532.03,Margaret Corbin Plz & Ft Washington Ave,2025-10,2026-09,12
+8535.01,Buchanan Pl & Grand Ave,2025-10,2026-09,12
+8535.09,Aqueduct Ave & North St,2025-10,2026-09,12
+8539.02,Sedgwick Ave & Hall of Fame Terrace,2025-10,2026-09,11
+8541.04,E 191 St & Bathgate Ave,2025-10,2026-09,12
+8543.01,10 Ave & W 202 St,2025-10,2026-09,12
+8546.06,Tiebout Ave & E Fordham Rd,2025-10,2026-09,12
+8547.04,Broadway & Ellwood St,2025-10,2026-09,12
+8550.01,Jerome Ave & W 184 St,2025-10,2026-09,12
+8555.05,Loring Pl North & W 183 St,2025-10,2026-09,12
+8558.01,Southern Blvd & Xavier Way,2025-10,2026-09,12
+8559.04,9 Ave & W 204 St,2025-10,2026-09,12
+8563.06,Nagle Ave & Thayer St,2025-10,2026-09,12
+8566.05,E 188 St & Creston Ave,2025-10,2026-09,12
+8571.02,Grand Ave & W Fordham Rd,2025-10,2026-09,12
+8575.02,Cedar Ave & W Fordham Rd,2025-10,2026-04,7
+8579.03,W 204 St & Nagle Ave,2025-10,2026-09,12
+8579.05,Academy St & Nagle Ave,2025-10,2026-09,12
+8579.09,10 Ave & W 204 St,2025-10,2026-09,12
+8582.09,E Fordham Rd & Webster Ave,2025-10,2026-09,12
+8582.10,Bainbridge Ave & E 193 St,2025-10,2026-09,12
+8583.02,Sherman Ave & Thayer St,2025-10,2026-09,12
+8586.09,Jerome Ave & W Fordham Rd,2025-10,2026-09,12
+8590.01,W Fordham Rd & Loring Pl N,2025-10,2026-09,12
+8597.01,Decatur Ave & E 197 St,2025-10,2026-09,12
+8601.04,Grand Concourse & E 192 St,2025-12,2026-09,10
+8605.06,Aqueduct Ave & W 190 St,2025-10,2026-09,12
+8613.09,10 Ave & W 207 St,2025-10,2026-09,12
+8615.01,Bainbridge Ave & E 196 St,2025-10,2026-09,12
+8616.06,Riverside Dr & Broadway,2025-09,2026-09,13
+8619.02,Jerome Ave & W 193 St,2025-10,2026-09,12
+8624.01,Webb Ave & W 190 St,2025-10,2026-09,12
+8631.03,Decatur Ave & Oliver Pl,2025-11,2026-09,11
+8632.07,W 204 St & Vermilyea Ave,2025-10,2026-09,12
+8635.09,E 196 St & Valentine Ave,2025-11,2026-09,11
+8636.04,Dyckman St & Henshaw St,2025-10,2026-09,12
+8639.01,W 192 St & University Ave,2025-10,2026-09,12
+8643.01,Bailey Ave & Sedgwick Ave,2025-10,2026-09,12
+8646.02,Botanical Sq & Webster Ave,2025-09,2026-09,13
+8647.10,W 211 St & 10 Ave,2025-10,2026-09,12
+8649.03,Bainbridge Ave & E 198 St,2025-10,2026-09,12
+8650.11,Seaman Ave & Beak St,2025-10,2026-09,12
+8653.09,Jerome Ave & W 195 St,2025-10,2026-09,12
+8655.02,Dyckman St & Staff St,2025-10,2026-09,12
+8664.06,Decatur Ave & Bedford Park Blvd,2025-11,2026-09,11
+8665.02,Seaman Ave & Isham St,2025-10,2026-09,12
+8665.09,Isham St & Broadway,2025-10,2026-09,12
+8667.02,Valentine Ave & E 198 St,2025-10,2026-09,12
+8672.05,Eames Pl & Claflin Ave,2025-10,2026-09,12
+8676.01,Bailey Ave & W 193 St,2025-10,2026-09,11
+8679.03,10 Ave & W 215 St,2025-10,2026-09,12
+8682.06,Bainbridge Ave & Bedford Park Blvd,2025-10,2026-09,12
+8692.04,Sedgwick Ave & W 195 St,2025-10,2026-09,12
+8696.05,9 Ave & W 219 St,2025-10,2026-09,12
+8699.01,Marion Ave & Mosholu Pkwy,2025-09,2026-09,13
+8699.09,Hull Ave & E Mosholu Pkwy N,2026-02,2026-09,8
+8703.05,Grand Concourse & E 199 St,2025-10,2026-09,12
+8707.01,Goulden Ave & W 197 St,2025-10,2026-09,12
+8707.04,Strong St & University Ave,2025-10,2026-09,12
+8711.02,W 225 St & Exterior St,2025-10,2026-09,12
+8714.06,E 204 St & Webster Ave,2026-02,2026-09,8
+8715.01,Broadway & W 220 St,2025-10,2026-09,12
+8715.06,W 218 St & Broadway,2025-10,2026-09,12
+8717.07,E 201 St & Briggs Ave,2025-10,2026-09,12
+8720.02,Jerome Ave & E 198 St,2025-10,2026-09,12
+8731.09,Perry Ave & E 204 St,2026-02,2026-09,8
+8732.04,W 218 St & Indian Rd,2025-10,2026-09,12
+8734.02,Jerome Ave & Bedford Park Blvd E,2025-10,2026-09,12
+8734.04,Grand Concourse & E 203 St,2025-10,2026-09,12
+8738.01,Goulden Ave & Bedford Park Blvd,2025-10,2026-09,12
+8741.01,Bailey Ave & W 229 St,2025-10,2026-09,12
+8744.07,E 205 St & Webster Ave,2026-02,2026-09,8
+8745.01,Marble Hill Ave & W 225 St,2025-10,2026-09,12
+8748.02,E Mosholu Pkwy & E 204 St,2025-10,2026-09,12
+8752.01,Bedford Park Blvd & Paul Ave,2025-10,2026-09,12
+8756.03,Claflin Ave & Reservoir Ave,2025-10,2026-09,12
+8756.07,Sedgwick Ave & W 231 St,2025-10,2026-09,12
+8763.05,Bainbridge Ave & E 206 St,2026-02,2026-09,8
+8763.08,Reservoir Oval E & Bainbridge Ave,2026-02,2026-09,8
+8766.03,Grand Concourse & E 205 St,2025-10,2026-09,12
+8772.06,Kingsbridge Terrace & W 230 St,2025-10,2026-09,12
+8775.03,Hull Ave & E 209 St,2026-02,2026-09,8
+8776.02,Marble Hill Ave & W 227 St,2025-10,2026-09,12
+8778.01,E Mosholu Pkwy & Van Cortlandt Ave E,2025-10,2026-09,12
+8782.01,Paul Ave & W 205 St,2025-09,2026-09,13
+8786.01,Giles Pl & Fort Independence St,2025-10,2026-09,12
+8790.08,Verveelen Pl & Broadway,2025-10,2026-09,12
+8795.01,Jerome Ave & E Mosholu Pkwy S,2025-09,2026-09,13
+8795.03,Grand Concourse & E Mosholu Pkwy S,2025-10,2026-09,12
+8799.01,Goulden Ave & W 205 St,2025-09,2026-09,13
+8802.05,W 233 St & Albany Crescent,2025-10,2026-09,12
+8805.08,Hull Ave & E Gun Hill Rd,2026-03,2026-09,7
+8806.01,W 230 St & Marble Hill Ave,2025-10,2026-09,12
+8806.10,W 231 St & Tibbett Ave,2026-04,2026-09,6
+8808.02,Steuben Ave & E 210 St,2026-03,2026-09,7
+8809.04,Knolls Crescent & Kappock St,2026-05,2026-09,5
+8811.01,Paul Ave & Mosholu Pkwy,2025-10,2026-09,12
+8815.01,Sedgwick Ave & Giles Pl,2025-10,2026-09,12
+8819.05,Naples Terrace & Godwin Terrace,2025-10,2026-09,12
+8821.07,E Gun Hill Rd & Tryon Ave,2026-03,2026-09,7
+8824.02,Jerome Ave & E Mosholu Pkwy N,2026-02,2026-09,8
+8825.02,Kappock St & Independence Ave,2026-05,2026-09,5
+8828.02,Sedgwick Ave & Hillman Ave,2025-10,2026-09,12
+8831.03,Bailey Ave & W 234 St,2025-10,2026-09,12
+8835.05,Irwin Ave & W 232 St,2025-10,2026-09,12
+8837.06,Bainbridge Ave & E 211 St,2026-03,2026-09,7
+8838.06,Henry Hudson Pkwy E & W 231 St,2026-04,2026-09,6
+8841.03,W Mosholu Pkwy S & Sedgwick Ave,2025-10,2026-09,12
+8849.03,Broadway & W 234 St,2025-09,2026-09,13
+8855.07,Jerome Ave & E Gun Hill Rd,2026-03,2026-09,7
+8859.03,Van Cortlandt Park S & Dickinson Ave,2025-10,2026-09,12
+8862.05,Bailey Ave & W 238 St,2026-01,2026-09,9
+8866.01,Tibbett Ave & W 234 St,2025-10,2026-09,12
+8870.01,Netherland Ave & W 232 St,2026-04,2026-09,6
+8876.04,Van Cortlandt Park S & Gouverneur Ave,2025-10,2026-09,12
+8879.02,Broadway & Van Cortlandt Park S,2025-10,2026-09,12
+8879.03,Broadway & W 238 St,2025-09,2026-09,13
+8883.07,Johnson Ave & W 235 St,2026-05,2026-09,5
+8886.05,Jerome Ave & Bainbridge Ave,2026-03,2026-09,7
+8887.07,W 235 St & Independence Ave,2026-04,2026-09,6
+8897.05,W 238 St & Tibbett Ave,2025-10,2026-09,12
+8914.01,W 238 St & Riverdale Ave,2026-05,2026-09,5
+8918.08,W 237 St & Hudson Manor Terrace,2026-05,2026-09,5
+8927.01,Waldo Ave & Manhattan College Pkwy,2026-05,2026-09,5
+8940.01,Broadway & W 242 St,2026-04,2026-09,6
+8946.06,Independence Ave & W 240 St,2026-05,2026-09,5
+8978.03,Broadway & W 251 St,2026-05,2026-09,5
+8998.03,Post Rd & W 251 St,2026-05,2026-09,5
+9029.01,Broadway & Lakeview Pl,2026-05,2026-09,5
+9050.03,Riverdale Ave & W 254 St,2026-05,2026-09,5
+9068.04,Fieldston Rd & Mosholu Ave,2026-05,2026-09,5
+9074.06,David Sheridan Plaza & Broadway,2026-05,2026-09,5
+9075.05,Riverdale Ave & W 258 St,2026-05,2026-09,5
+9089.01,Broadway & W 261 St,2026-05,2026-09,5
+9091.04,Riverdale Ave & W 261 St,2026-05,2026-09,5
+9095.02,Riverdale Ave & W 263 St,2026-06,2026-09,4
+LA Metro Demo 2,LA Metro Demo 2,2025-12,2025-12,1
+LA Metro Demo 3,LA Metro Demo 3,2025-12,2025-12,1
+MTL-LAB-BKN,MTL-LAB-BKN,2026-04,2026-04,1
+SYS016,Morgan Bike Mechanics,2025-10,2026-09,12
+SYS033,Pier 40 X2,2025-10,2026-09,12
+SYS038,Morgan Loading Docks,2025-10,2026-09,12
+Shop Morgan ,Shop Morgan,2025-10,2026-09,12

@@ -1,0 +1,17 @@
+{
+ "busiest": "6233.04",
+ "second": "5905.12",
+ "median": "4237.01",
+ "quarter": "5076.04",
+ "renamed": "6471.02",
+ "old_name": "21 St & Queens Plaza North",
+ "new_name": "21 St & Queens Plaza N",
+ "after_month": "2026-08",
+ "shared_name": "3 Ave & E 82 St",
+ "n": 31,
+ "by_type": {
+  "answerable": 18,
+  "unanswerable": 9,
+  "stale_trap": 4
+ }
+}
