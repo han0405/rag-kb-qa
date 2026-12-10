@@ -1,0 +1,3 @@
+# Only for the LLM answer generator in llm/ and q3/llm_system.py. hw5_system.py does not import these.
+# Also needs Ollama (https://ollama.com) running locally with the model pulled: ollama pull qwen2.5:3b
+requests>=2.31

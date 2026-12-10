@@ -1,0 +1,5 @@
+system,n,accuracy,citation_precision,abstain_recall,abstain_rate_answerable,stale_answer_rate,errors,p50_ms,p95_ms,tool_choice_acc,n_tool_scored,first_tool_counts,mean_tool_calls
+"rule router, extractive (shipped)",31,0.967741935483871,1.0,1.0,0.0,0.0,0,0.8307000025524758,1.168100003269501,,,,
+"rule router, LLM answer (qwen2.5:3b)",31,0.8387096774193549,0.95,1.0,0.09090909090909091,0.25,0,2472.9082999983802,4709.099100000458,,,,
+"LangGraph agent (qwen2.5:3b), user question passed to tool",31,0.9354838709677419,1.0,1.0,0.0,0.0,0,2801.359800003411,5077.494299999671,0.8888888888888888,27.0,"{'stats_lookup': 24, 'retrieve': 3}",1.0
+"LangGraph agent (qwen2.5:3b), model-written tool query",31,0.8387096774193549,1.0,1.0,0.18181818181818182,0.0,0,2787.0364999980666,5068.416099999013,0.8888888888888888,27.0,"{'stats_lookup': 24, 'retrieve': 3}",1.037037037037037

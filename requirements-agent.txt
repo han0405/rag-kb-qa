@@ -1,0 +1,3 @@
+# Only for the LangGraph agent in agent/. Install requirements-llm.txt too, and run Ollama with the model pulled.
+langgraph>=1.0
+langchain-ollama>=1.0
