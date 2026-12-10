@@ -8,7 +8,7 @@ Built for EECS E6893 Big Data Analytics at Columbia University, Fall 2026.
 - **Ingestion.** A PySpark pipeline validates every record against a data contract and quarantines bad ones. It masks personal data in support tickets, splits articles into chunks by section, and writes partitioned Parquet. Update events are applied by content hash, so applying the same event twice changes nothing. One update takes about 0.7 s.
 - **Retrieval.** BM25 and dense vectors are combined with reciprocal rank fusion (RRF). Each article version is filtered by its effective date, so a question asked "as of" a date never sees a later or retired version. On the development set, Recall@1 rose from 0.759 (BM25) to 0.907, with a p95 latency of 10.4 ms.
 - **Answers.** The final system scores 0.970 accuracy on the 66 development questions. Build plus all 66 questions finish in 11 s on a laptop CPU.
-- **Citi Bike assistant.** Questions that need a statistic are routed to a table lookup, and the rest go to hybrid retrieval. On 124 test questions, accuracy rose from 45.2% with retrieval only to 96.8%, and citation precision rose to 1.0.
+- **Citi Bike assistant.** Questions that need a statistic are routed to a table lookup, and the rest go to hybrid retrieval. On 31 test questions, accuracy rose from 45.2% with retrieval only to 96.8%, and citation precision rose to 1.0.
 
 | Retrieval configuration (dev set) | Recall@1 | Recall@3 | p95 ms |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Built for EECS E6893 Big Data Analytics at Columbia University, Fall 2026.
 
 The shipped system uses TF-IDF + SVD vectors. MiniLM is about 10× slower for a small gain in Recall@1.
 
-| Citi Bike system (124 test questions) | Accuracy | Citation precision | p95 ms |
+| Citi Bike system (31 test questions) | Accuracy | Citation precision | p95 ms |
 |---|---|---|---|
 | BM25 baseline | 0.226 | 0.258 | 28.3 |
 | Hybrid + freshness + abstention | 0.452 | 0.458 | 92.7 |
